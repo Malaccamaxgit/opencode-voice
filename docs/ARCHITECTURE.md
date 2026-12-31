@@ -292,6 +292,10 @@ permission or form question, `setup ...` during Voice Setup), `paused` (a prompt
 
 ## Why these choices
 
+- **Goal: decent local voice on CPU, French first.** Speech runs on an ordinary Windows machine with no GPU
+  and no cloud speech keys. Phonon-2.5 for recognition and Phonon 40m for synthesis were selected for both
+  directions after benchmarking against the alternatives available with French support as of December 2026.
+  Those alternatives were similar. The recognition evaluation is in `docs/STT_VALIDATION.md`.
 - **One selected TTS engine, no fallback.** `daemon/tts/` holds the `SpeechSynthesizer` contract and a
   static registry. One selected engine runs at a time and there is no fallback engine, so a missing model
   is a clear error instead of a silent switch. The default adapter is Phonon 40m on CPU: three local model
