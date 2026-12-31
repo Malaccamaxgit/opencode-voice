@@ -1,0 +1,560 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "opencode-voice: one local voice turn",
+    "locale": "en",
+    "output": "architecture.html",
+    "quality_profile": "showcase",
+    "repository": {
+      "url": "http://opencode-voice.local/opencode-voice",
+      "revision": "7d786f6dbf7ee0c09c0d09042cfa0bdf7873a6a0",
+      "link_mode": "local-only"
+    },
+    "feedback_links": false
+  },
+  "layout": {
+    "mode": "auto"
+  },
+  "components": [
+    {
+      "id": "shells",
+      "type": "frontend",
+      "label": "TUI and Desktop shells",
+      "sublabel": "tui.tsx · gui/init.ts",
+      "detail": "Host calls, dialogs, drafts, toasts and trace. Both shells import the one shared core.",
+      "sources": [
+        {
+          "path": "tui.tsx",
+          "line": 56
+        },
+        {
+          "path": "gui/init.ts",
+          "line": 16
+        },
+        {
+          "path": "gui/voice_adapter.ts",
+          "line": 8
+        }
+      ]
+    },
+    {
+      "id": "core",
+      "type": "frontend",
+      "label": "Shared core",
+      "sublabel": "voice_core.ts · one copy",
+      "detail": "Turn state machine, draft keeping, confirmation and review prompts. No host imports.",
+      "sources": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 57
+        },
+        {
+          "path": "gui/voice_core.ts",
+          "line": 843
+        },
+        {
+          "path": "gui/voice_core.ts",
+          "line": 43
+        }
+      ]
+    },
+    {
+      "id": "client",
+      "type": "frontend",
+      "label": "Daemon client",
+      "sublabel": "voice_client.ts · voice_secure.ts",
+      "detail": "Finds the daemon, spawns it on demand, signs each call and verifies each answer.",
+      "sources": [
+        {
+          "path": "gui/voice_client.ts",
+          "line": 117
+        },
+        {
+          "path": "gui/voice_client.ts",
+          "line": 177
+        },
+        {
+          "path": "gui/voice_secure.ts",
+          "line": 149
+        }
+      ]
+    },
+    {
+      "id": "http",
+      "type": "backend",
+      "label": "HTTP API",
+      "sublabel": "127.0.0.1:8765 · proofs",
+      "detail": "Host, Origin and JSON guards, one-time nonces, signed answers and the route table.",
+      "sources": [
+        {
+          "path": "daemon/http_api.py",
+          "line": 63
+        },
+        {
+          "path": "daemon/http_api.py",
+          "line": 117
+        },
+        {
+          "path": "daemon/http_api.py",
+          "line": 321
+        }
+      ]
+    },
+    {
+      "id": "service",
+      "type": "backend",
+      "label": "Voice service",
+      "sublabel": "Owner · listen · speak",
+      "detail": "Owns the microphone and playback. One owner at a time. Hush and claim cancel active work.",
+      "sources": [
+        {
+          "path": "daemon/service.py",
+          "line": 113
+        },
+        {
+          "path": "daemon/service.py",
+          "line": 532
+        },
+        {
+          "path": "daemon/service.py",
+          "line": 944
+        }
+      ]
+    },
+    {
+      "id": "config",
+      "type": "backend",
+      "label": "Config store",
+      "sublabel": "config.json · ConfigHost",
+      "detail": "Validates and saves live and startup patches through the typed ConfigHost interface.",
+      "sources": [
+        {
+          "path": "daemon/config_store.py",
+          "line": 24
+        },
+        {
+          "path": "daemon/config_store.py",
+          "line": 46
+        }
+      ]
+    },
+    {
+      "id": "guards",
+      "type": "backend",
+      "label": "Text guards",
+      "sublabel": "Cleanup · echo · stop · answers",
+      "detail": "Spoken cleanup, transcript guard, echo guard, stop commands and fail-closed permission parsing.",
+      "sources": [
+        {
+          "path": "daemon/speech_cleanup.py",
+          "line": 1165
+        },
+        {
+          "path": "daemon/transcripts.py",
+          "line": 38
+        },
+        {
+          "path": "daemon/answers.py",
+          "line": 472
+        }
+      ]
+    },
+    {
+      "id": "audio",
+      "type": "backend",
+      "label": "Audio and VAD",
+      "sublabel": "PortAudio · Silero VAD",
+      "detail": "In-memory capture at 16 kHz with VAD endpointing, and playback. Nothing goes to disk.",
+      "sources": [
+        {
+          "path": "daemon/audio_io.py",
+          "line": 298
+        },
+        {
+          "path": "daemon/audio_io.py",
+          "line": 504
+        },
+        {
+          "path": "daemon/vad.py",
+          "line": 60
+        }
+      ]
+    },
+    {
+      "id": "stt",
+      "type": "backend",
+      "label": "STT runtime",
+      "sublabel": "phonon default · whisper optional",
+      "detail": "One recognizer contract. Shared language choice and a calibrated lowest-word threshold per engine and language.",
+      "sources": [
+        {
+          "path": "daemon/stt/__init__.py",
+          "line": 11
+        },
+        {
+          "path": "daemon/stt/language.py",
+          "line": 17
+        },
+        {
+          "path": "daemon/stt/confidence.py",
+          "line": 20
+        }
+      ]
+    },
+    {
+      "id": "tts",
+      "type": "backend",
+      "label": "TTS runtime",
+      "sublabel": "Phonon 40m · no fallback",
+      "detail": "One selected engine at a time. Chunks are synthesized one ahead while the previous one plays.",
+      "sources": [
+        {
+          "path": "daemon/tts/__init__.py",
+          "line": 12
+        },
+        {
+          "path": "daemon/tts/phonon.py",
+          "line": 61
+        },
+        {
+          "path": "daemon/service.py",
+          "line": 1160
+        }
+      ]
+    },
+    {
+      "id": "stt_proc",
+      "type": "backend",
+      "label": "STT child processes",
+      "sublabel": "Phonon sidecar · Whisper worker",
+      "detail": "Inference runs outside the daemon. A crash or timeout stops the core and starts a fresh worker on the next call.",
+      "sources": [
+        {
+          "path": "daemon/stt/phonon_worker.py",
+          "line": 307
+        },
+        {
+          "path": "daemon/stt/phonon.py",
+          "line": 358
+        },
+        {
+          "path": "daemon/stt/whisper.py",
+          "line": 34
+        }
+      ]
+    },
+    {
+      "id": "tts_proc",
+      "type": "backend",
+      "label": "TTS worker",
+      "sublabel": "Killable child · 60 s request",
+      "detail": "Killed on a missed deadline. A lost worker is fatal and nothing more is played.",
+      "sources": [
+        {
+          "path": "daemon/inference_worker.py",
+          "line": 315
+        },
+        {
+          "path": "daemon/inference_worker.py",
+          "line": 404
+        }
+      ]
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "region",
+      "label": "TypeScript plugins",
+      "wraps": [
+        "shells",
+        "core",
+        "client"
+      ]
+    },
+    {
+      "kind": "region",
+      "label": "Local Python daemon",
+      "wraps": [
+        "http",
+        "service",
+        "config",
+        "guards",
+        "audio",
+        "stt",
+        "tts"
+      ]
+    },
+    {
+      "kind": "region",
+      "label": "Engine child processes",
+      "wraps": [
+        "stt_proc",
+        "tts_proc"
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "e-keys",
+      "from": "shells",
+      "to": "core",
+      "label": "Keys, pill, review",
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "tui.tsx",
+          "line": 508
+        },
+        {
+          "path": "gui/voice_core.ts",
+          "line": 57
+        }
+      ]
+    },
+    {
+      "id": "e-turn",
+      "from": "core",
+      "to": "client",
+      "label": "Turn requests",
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "gui/voice_client.ts",
+          "line": 117
+        },
+        {
+          "path": "gui/voice_core.ts",
+          "line": 843
+        }
+      ]
+    },
+    {
+      "id": "e-sign",
+      "from": "client",
+      "to": "http",
+      "label": "Signed request",
+      "variant": "security",
+      "detail": "GET /hello first, then an HMAC-SHA256 proof over port, instance, nonce, method, path and body. The token is never sent.",
+      "citations": [
+        {
+          "path": "gui/voice_secure.ts",
+          "line": 149
+        },
+        {
+          "path": "daemon/http_api.py",
+          "line": 117
+        },
+        {
+          "path": "daemon/auth.py",
+          "line": 122
+        }
+      ]
+    },
+    {
+      "id": "e-call",
+      "from": "http",
+      "to": "service",
+      "label": "Owner-checked call",
+      "variant": "emphasis",
+      "detail": "/claim takes voice and cancels the previous owner. A non-owner call gets 409 not_owner. A released run gets 409 released.",
+      "citations": [
+        {
+          "path": "daemon/http_api.py",
+          "line": 166
+        },
+        {
+          "path": "daemon/service.py",
+          "line": 841
+        }
+      ]
+    },
+    {
+      "id": "e-answer",
+      "from": "http",
+      "to": "client",
+      "label": "Signed answer",
+      "variant": "security",
+      "detail": "The daemon signs port, instance, nonce, status and body. The client verifies before it uses the answer.",
+      "citations": [
+        {
+          "path": "daemon/http_api.py",
+          "line": 75
+        },
+        {
+          "path": "gui/voice_secure.ts",
+          "line": 149
+        }
+      ]
+    },
+    {
+      "id": "e-result",
+      "from": "client",
+      "to": "core",
+      "label": "Result and events",
+      "citations": [
+        {
+          "path": "gui/voice_client.ts",
+          "line": 117
+        }
+      ]
+    },
+    {
+      "id": "e-capture",
+      "from": "service",
+      "to": "audio",
+      "label": "Capture and play",
+      "variant": "emphasis",
+      "detail": "Opens the microphone at 16 kHz, ends the utterance on silence, and plays synthesized chunks in memory.",
+      "citations": [
+        {
+          "path": "daemon/audio_io.py",
+          "line": 298
+        },
+        {
+          "path": "daemon/audio_io.py",
+          "line": 504
+        }
+      ]
+    },
+    {
+      "id": "e-guard",
+      "from": "service",
+      "to": "guards",
+      "label": "Guard the heard text",
+      "detail": "Drops weak, stock and echo results, flags a stop command, and keeps permission parsing fail-closed.",
+      "citations": [
+        {
+          "path": "daemon/transcripts.py",
+          "line": 38
+        },
+        {
+          "path": "daemon/transcripts.py",
+          "line": 69
+        },
+        {
+          "path": "daemon/answers.py",
+          "line": 472
+        }
+      ]
+    },
+    {
+      "id": "e-transcribe",
+      "from": "service",
+      "to": "stt",
+      "label": "Transcribe",
+      "detail": "Configured languages only. A low word threshold marks the transcript uncertain, and the core reads it back before sending.",
+      "citations": [
+        {
+          "path": "daemon/stt/__init__.py",
+          "line": 11
+        },
+        {
+          "path": "daemon/stt/confidence.py",
+          "line": 20
+        }
+      ]
+    },
+    {
+      "id": "e-stt-proc",
+      "from": "stt",
+      "to": "stt_proc",
+      "label": "Sidecar request",
+      "detail": "The Phonon sidecar takes a 16 MiB payload cap and a 120 s deadline. Whisper runs in a killable child process.",
+      "citations": [
+        {
+          "path": "daemon/stt/phonon_worker.py",
+          "line": 307
+        },
+        {
+          "path": "daemon/stt/phonon.py",
+          "line": 358
+        }
+      ]
+    },
+    {
+      "id": "e-synth",
+      "from": "service",
+      "to": "tts",
+      "label": "Synthesize chunks",
+      "detail": "One worker and one chunk ahead. A near-silence stall retries once. A second stall fails without playing.",
+      "citations": [
+        {
+          "path": "daemon/tts/__init__.py",
+          "line": 12
+        },
+        {
+          "path": "daemon/service.py",
+          "line": 1160
+        }
+      ]
+    },
+    {
+      "id": "e-tts-proc",
+      "from": "tts",
+      "to": "tts_proc",
+      "label": "Killable worker",
+      "detail": "Load and inference deadlines. A timeout or lost worker is fatal, and the next call starts a fresh one.",
+      "citations": [
+        {
+          "path": "daemon/inference_worker.py",
+          "line": 315
+        },
+        {
+          "path": "daemon/inference_worker.py",
+          "line": 404
+        }
+      ]
+    },
+    {
+      "id": "e-config",
+      "from": "service",
+      "to": "config",
+      "label": "Save and read config",
+      "detail": "Live patches apply at once. Startup-only keys wait for the next start. One transaction applies a setup recap.",
+      "citations": [
+        {
+          "path": "daemon/config_store.py",
+          "line": 24
+        },
+        {
+          "path": "daemon/config_store.py",
+          "line": 46
+        }
+      ]
+    },
+    {
+      "id": "e-config-back",
+      "from": "config",
+      "to": "service",
+      "label": "Live config",
+      "detail": "The store owns saves. The service keeps the live config and applies one assignment.",
+      "citations": [
+        {
+          "path": "daemon/config_store.py",
+          "line": 46
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "dot": "amber",
+      "title": "Proof and ownership",
+      "items": [
+        "The client token stays on disk with an owner-only ACL and is never sent.",
+        "A used nonce is refused for 15 minutes, and the instance changes on each start.",
+        "Only one window owns voice. A claim cancels active listen or answer within 3 s."
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "Local boundary and limits",
+      "items": [
+        "Audio and transcripts stay in memory. Logs hold counts, devices, states and an error type only.",
+        "One selected TTS engine runs at a time. A missing model is an error, not a fallback.",
+        "Stop during an answer works on headphones. On speakers it needs the Windows echo helper."
+      ]
+    }
+  ]
+}

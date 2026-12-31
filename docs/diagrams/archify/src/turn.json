@@ -1,0 +1,413 @@
+{
+  "schema_version": 1,
+  "diagram_type": "sequence",
+  "meta": {
+    "title": "One voice turn: listen, answer, speak",
+    "locale": "en",
+    "output": "turn.html",
+    "quality_profile": "showcase",
+    "repository": {
+      "url": "http://opencode-voice.local/opencode-voice",
+      "revision": "7d786f6dbf7ee0c09c0d09042cfa0bdf7873a6a0",
+      "link_mode": "local-only"
+    },
+    "feedback_links": false
+  },
+  "participants": [
+    {
+      "id": "plugin",
+      "type": "frontend",
+      "label": "Plugin core",
+      "sublabel": "voice_core.ts",
+      "sources": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 941
+        }
+      ]
+    },
+    {
+      "id": "client",
+      "type": "frontend",
+      "label": "Daemon client",
+      "sublabel": "voice_secure.ts",
+      "sources": [
+        {
+          "path": "gui/voice_secure.ts",
+          "line": 149
+        },
+        {
+          "path": "gui/voice_client.ts",
+          "line": 466
+        }
+      ]
+    },
+    {
+      "id": "api",
+      "type": "backend",
+      "label": "HTTP API",
+      "sublabel": "loopback + proofs",
+      "sources": [
+        {
+          "path": "daemon/http_api.py",
+          "line": 63
+        },
+        {
+          "path": "daemon/http_api.py",
+          "line": 117
+        }
+      ]
+    },
+    {
+      "id": "svc",
+      "type": "backend",
+      "label": "Voice service",
+      "sublabel": "owner + pipeline",
+      "sources": [
+        {
+          "path": "daemon/service.py",
+          "line": 113
+        },
+        {
+          "path": "daemon/service.py",
+          "line": 532
+        }
+      ]
+    },
+    {
+      "id": "stt",
+      "type": "backend",
+      "label": "STT sidecar",
+      "sublabel": "Phonon CPU",
+      "sources": [
+        {
+          "path": "daemon/stt/phonon.py",
+          "line": 358
+        },
+        {
+          "path": "daemon/stt/phonon_worker.py",
+          "line": 307
+        }
+      ]
+    },
+    {
+      "id": "tts",
+      "type": "backend",
+      "label": "TTS worker",
+      "sublabel": "killable child",
+      "sources": [
+        {
+          "path": "daemon/inference_worker.py",
+          "line": 404
+        },
+        {
+          "path": "daemon/service.py",
+          "line": 1160
+        }
+      ]
+    },
+    {
+      "id": "session",
+      "type": "external",
+      "label": "opencode session",
+      "sublabel": "prompt + answer",
+      "sources": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 921
+        },
+        {
+          "path": "gui/voice_core.ts",
+          "line": 843
+        }
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "from": 150,
+      "to": 368,
+      "label": "Listen"
+    },
+    {
+      "from": 374,
+      "to": 432,
+      "label": "Session"
+    },
+    {
+      "from": 438,
+      "to": 620,
+      "label": "Speak"
+    }
+  ],
+  "messages": [
+    {
+      "id": "m-claim",
+      "from": "client",
+      "to": "api",
+      "y": 165,
+      "label": "POST /claim",
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "gui/voice_client.ts",
+          "line": 519
+        },
+        {
+          "path": "daemon/service.py",
+          "line": 841
+        }
+      ]
+    },
+    {
+      "id": "m-claimed",
+      "from": "api",
+      "to": "client",
+      "y": 196,
+      "label": "claimed",
+      "variant": "return",
+      "citations": [
+        {
+          "path": "daemon/service.py",
+          "line": 841
+        }
+      ]
+    },
+    {
+      "id": "m-listen",
+      "from": "client",
+      "to": "api",
+      "y": 227,
+      "label": "POST /listen",
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "daemon/http_api.py",
+          "line": 225
+        },
+        {
+          "path": "daemon/service.py",
+          "line": 532
+        }
+      ]
+    },
+    {
+      "id": "m-listen-call",
+      "from": "api",
+      "to": "svc",
+      "y": 258,
+      "label": "listen(owner)",
+      "citations": [
+        {
+          "path": "daemon/service.py",
+          "line": 532
+        },
+        {
+          "path": "daemon/http_api.py",
+          "line": 225
+        }
+      ]
+    },
+    {
+      "id": "m-transcribe",
+      "from": "svc",
+      "to": "stt",
+      "y": 289,
+      "label": "transcribe audio",
+      "citations": [
+        {
+          "path": "daemon/stt/phonon.py",
+          "line": 358
+        },
+        {
+          "path": "daemon/stt/phonon_worker.py",
+          "line": 307
+        }
+      ]
+    },
+    {
+      "id": "m-transcript",
+      "from": "stt",
+      "to": "svc",
+      "y": 320,
+      "label": "text + word score",
+      "variant": "return",
+      "citations": [
+        {
+          "path": "daemon/stt/confidence.py",
+          "line": 20
+        }
+      ]
+    },
+    {
+      "id": "m-listen-result",
+      "from": "api",
+      "to": "client",
+      "y": 351,
+      "label": "transcript, uncertain",
+      "variant": "return",
+      "detail": "An uncertain transcript is read back and sent only after a clear yes.",
+      "citations": [
+        {
+          "path": "daemon/transcripts.py",
+          "line": 38
+        },
+        {
+          "path": "daemon/stt/confidence.py",
+          "line": 20
+        }
+      ]
+    },
+    {
+      "id": "m-prompt",
+      "from": "plugin",
+      "to": "session",
+      "y": 386,
+      "label": "send prompt",
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 843
+        },
+        {
+          "path": "gui/voice_core.ts",
+          "line": 921
+        }
+      ]
+    },
+    {
+      "id": "m-answer",
+      "from": "session",
+      "to": "plugin",
+      "y": 417,
+      "label": "final answer",
+      "variant": "return",
+      "citations": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 941
+        }
+      ]
+    },
+    {
+      "id": "m-speak",
+      "from": "plugin",
+      "to": "client",
+      "y": 451,
+      "label": "POST /speak",
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 941
+        },
+        {
+          "path": "gui/voice_client.ts",
+          "line": 466
+        }
+      ]
+    },
+    {
+      "id": "m-speak-http",
+      "from": "client",
+      "to": "api",
+      "y": 482,
+      "label": "POST /speak",
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "daemon/http_api.py",
+          "line": 225
+        },
+        {
+          "path": "daemon/service.py",
+          "line": 944
+        }
+      ]
+    },
+    {
+      "id": "m-speak-call",
+      "from": "api",
+      "to": "svc",
+      "y": 513,
+      "label": "speak(text)",
+      "citations": [
+        {
+          "path": "daemon/service.py",
+          "line": 944
+        }
+      ]
+    },
+    {
+      "id": "m-synthesize",
+      "from": "svc",
+      "to": "tts",
+      "y": 544,
+      "label": "synthesize chunks",
+      "citations": [
+        {
+          "path": "daemon/service.py",
+          "line": 1160
+        },
+        {
+          "path": "daemon/tts/__init__.py",
+          "line": 242
+        }
+      ]
+    },
+    {
+      "id": "m-audio",
+      "from": "tts",
+      "to": "svc",
+      "y": 575,
+      "label": "audio chunks",
+      "variant": "return",
+      "citations": [
+        {
+          "path": "daemon/service.py",
+          "line": 1160
+        }
+      ]
+    },
+    {
+      "id": "m-verbatim",
+      "from": "api",
+      "to": "client",
+      "y": 606,
+      "label": "verbatim + stop",
+      "variant": "return",
+      "detail": "verbatim is true only when every chunk played with no error or interruption.",
+      "citations": [
+        {
+          "path": "daemon/speech_cleanup.py",
+          "line": 1262
+        },
+        {
+          "path": "daemon/transcripts.py",
+          "line": 194
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "dot": "amber",
+      "title": "Proof on every call",
+      "items": [
+        "The token is never sent. Each call signs port, instance, nonce, method, path and body.",
+        "A used nonce is refused, and the daemon instance is new on every start.",
+        "A non-owner call gets 409 not_owner. A released run gets 409 released."
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "Stop and speech",
+      "items": [
+        "A spoken stop command hushes the answer and never becomes a prompt.",
+        "Only final answers are watched for a stop command, never questions.",
+        "A transcript that is not sent stays a draft in the plugin."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6449 @@
+{
+  "dataset": "google/fleurs validation, first 200 clips per language",
+  "engines": {
+    "phonon": {
+      "description": {
+        "engine": "phonon",
+        "model": "phonon-2.5",
+        "device": "cpu",
+        "compute": "fast-int6",
+        "decoder": "owned-token-score-fast",
+        "warning": null,
+        "language_id": "tinylid",
+        "confidence": "calibrated-thresholds-fr:0.35,en:0.5",
+        "confidence_requires_readback": false,
+        "confidence_threshold": 0.45,
+        "confidence_thresholds": {
+          "fr": 0.35,
+          "en": 0.5
+        }
+      },
+      "clips": 400,
+      "wer": 0.06160879503646457,
+      "language_accuracy": 1.0,
+      "rows": [
+        {
+          "id": "fr_fr-1524",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.605,
+          "word_errors": 0,
+          "reference_words": 40
+        },
+        {
+          "id": "fr_fr-1570",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.35,
+          "word_errors": 2,
+          "reference_words": 24
+        },
+        {
+          "id": "fr_fr-1620",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.313,
+          "word_errors": 5,
+          "reference_words": 42
+        },
+        {
+          "id": "fr_fr-1533",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.553,
+          "word_errors": 5,
+          "reference_words": 23
+        },
+        {
+          "id": "fr_fr-1652",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.934,
+          "word_errors": 0,
+          "reference_words": 9
+        },
+        {
+          "id": "fr_fr-1640",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.464,
+          "word_errors": 3,
+          "reference_words": 24
+        },
+        {
+          "id": "fr_fr-1616",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.592,
+          "word_errors": 0,
+          "reference_words": 32
+        },
+        {
+          "id": "fr_fr-1553",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.651,
+          "word_errors": 0,
+          "reference_words": 18
+        },
+        {
+          "id": "fr_fr-1523",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.76,
+          "word_errors": 5,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1558",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.776,
+          "word_errors": 0,
+          "reference_words": 26
+        },
+        {
+          "id": "fr_fr-1656",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.504,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "fr_fr-1640",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.53,
+          "word_errors": 1,
+          "reference_words": 24
+        },
+        {
+          "id": "fr_fr-1636",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.77,
+          "word_errors": 0,
+          "reference_words": 14
+        },
+        {
+          "id": "fr_fr-1581",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.546,
+          "word_errors": 2,
+          "reference_words": 18
+        },
+        {
+          "id": "fr_fr-1553",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.546,
+          "word_errors": 0,
+          "reference_words": 18
+        },
+        {
+          "id": "fr_fr-1647",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.54,
+          "word_errors": 0,
+          "reference_words": 18
+        },
+        {
+          "id": "fr_fr-1538",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.298,
+          "word_errors": 6,
+          "reference_words": 30
+        },
+        {
+          "id": "fr_fr-1632",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.606,
+          "word_errors": 0,
+          "reference_words": 32
+        },
+        {
+          "id": "fr_fr-1543",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.591,
+          "word_errors": 1,
+          "reference_words": 16
+        },
+        {
+          "id": "fr_fr-1596",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.911,
+          "word_errors": 0,
+          "reference_words": 20
+        },
+        {
+          "id": "fr_fr-1579",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.411,
+          "word_errors": 0,
+          "reference_words": 31
+        },
+        {
+          "id": "fr_fr-1529",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.444,
+          "word_errors": 2,
+          "reference_words": 34
+        },
+        {
+          "id": "fr_fr-1593",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.549,
+          "word_errors": 1,
+          "reference_words": 24
+        },
+        {
+          "id": "fr_fr-1603",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.582,
+          "word_errors": 1,
+          "reference_words": 23
+        },
+        {
+          "id": "fr_fr-1654",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.655,
+          "word_errors": 4,
+          "reference_words": 28
+        },
+        {
+          "id": "fr_fr-1658",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.545,
+          "word_errors": 3,
+          "reference_words": 24
+        },
+        {
+          "id": "fr_fr-1537",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.851,
+          "word_errors": 0,
+          "reference_words": 20
+        },
+        {
+          "id": "fr_fr-1550",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.309,
+          "word_errors": 4,
+          "reference_words": 30
+        },
+        {
+          "id": "fr_fr-1560",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.528,
+          "word_errors": 0,
+          "reference_words": 19
+        },
+        {
+          "id": "fr_fr-1635",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.497,
+          "word_errors": 1,
+          "reference_words": 31
+        },
+        {
+          "id": "fr_fr-1583",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.714,
+          "word_errors": 0,
+          "reference_words": 34
+        },
+        {
+          "id": "fr_fr-1609",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.373,
+          "word_errors": 9,
+          "reference_words": 28
+        },
+        {
+          "id": "fr_fr-1521",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.6,
+          "word_errors": 4,
+          "reference_words": 15
+        },
+        {
+          "id": "fr_fr-1635",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.804,
+          "word_errors": 0,
+          "reference_words": 31
+        },
+        {
+          "id": "fr_fr-1530",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.885,
+          "word_errors": 0,
+          "reference_words": 18
+        },
+        {
+          "id": "fr_fr-1520",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.679,
+          "word_errors": 4,
+          "reference_words": 35
+        },
+        {
+          "id": "fr_fr-1575",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.695,
+          "word_errors": 1,
+          "reference_words": 37
+        },
+        {
+          "id": "fr_fr-1607",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.794,
+          "word_errors": 0,
+          "reference_words": 15
+        },
+        {
+          "id": "fr_fr-1510",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.763,
+          "word_errors": 0,
+          "reference_words": 21
+        },
+        {
+          "id": "fr_fr-1513",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.76,
+          "word_errors": 0,
+          "reference_words": 20
+        },
+        {
+          "id": "fr_fr-1512",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.9,
+          "word_errors": 0,
+          "reference_words": 38
+        },
+        {
+          "id": "fr_fr-1634",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.434,
+          "word_errors": 7,
+          "reference_words": 24
+        },
+        {
+          "id": "fr_fr-1530",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.474,
+          "word_errors": 2,
+          "reference_words": 18
+        },
+        {
+          "id": "fr_fr-1612",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.716,
+          "word_errors": 1,
+          "reference_words": 15
+        },
+        {
+          "id": "fr_fr-1624",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.789,
+          "word_errors": 0,
+          "reference_words": 12
+        },
+        {
+          "id": "fr_fr-1634",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.499,
+          "word_errors": 3,
+          "reference_words": 24
+        },
+        {
+          "id": "fr_fr-1577",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.629,
+          "word_errors": 0,
+          "reference_words": 12
+        },
+        {
+          "id": "fr_fr-1639",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.781,
+          "word_errors": 0,
+          "reference_words": 26
+        },
+        {
+          "id": "fr_fr-1642",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.73,
+          "word_errors": 0,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1649",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.448,
+          "word_errors": 1,
+          "reference_words": 32
+        },
+        {
+          "id": "fr_fr-1536",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.669,
+          "word_errors": 1,
+          "reference_words": 26
+        },
+        {
+          "id": "fr_fr-1533",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.539,
+          "word_errors": 6,
+          "reference_words": 23
+        },
+        {
+          "id": "fr_fr-1578",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.376,
+          "word_errors": 3,
+          "reference_words": 11
+        },
+        {
+          "id": "fr_fr-1589",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.46,
+          "word_errors": 0,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1516",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.614,
+          "word_errors": 0,
+          "reference_words": 27
+        },
+        {
+          "id": "fr_fr-1642",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.548,
+          "word_errors": 0,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1535",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.442,
+          "word_errors": 1,
+          "reference_words": 39
+        },
+        {
+          "id": "fr_fr-1590",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.355,
+          "word_errors": 2,
+          "reference_words": 25
+        },
+        {
+          "id": "fr_fr-1591",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.48,
+          "word_errors": 3,
+          "reference_words": 31
+        },
+        {
+          "id": "fr_fr-1648",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.558,
+          "word_errors": 0,
+          "reference_words": 18
+        },
+        {
+          "id": "fr_fr-1555",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.523,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "fr_fr-1601",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.363,
+          "word_errors": 2,
+          "reference_words": 23
+        },
+        {
+          "id": "fr_fr-1609",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.4,
+          "word_errors": 9,
+          "reference_words": 28
+        },
+        {
+          "id": "fr_fr-1598",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.699,
+          "word_errors": 3,
+          "reference_words": 21
+        },
+        {
+          "id": "fr_fr-1648",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.58,
+          "word_errors": 2,
+          "reference_words": 18
+        },
+        {
+          "id": "fr_fr-1576",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.715,
+          "word_errors": 0,
+          "reference_words": 19
+        },
+        {
+          "id": "fr_fr-1584",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.32,
+          "word_errors": 1,
+          "reference_words": 23
+        },
+        {
+          "id": "fr_fr-1651",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.27,
+          "word_errors": 2,
+          "reference_words": 24
+        },
+        {
+          "id": "fr_fr-1519",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.386,
+          "word_errors": 0,
+          "reference_words": 30
+        },
+        {
+          "id": "fr_fr-1569",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.907,
+          "word_errors": 0,
+          "reference_words": 30
+        },
+        {
+          "id": "fr_fr-1649",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.263,
+          "word_errors": 4,
+          "reference_words": 32
+        },
+        {
+          "id": "fr_fr-1603",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.474,
+          "word_errors": 2,
+          "reference_words": 23
+        },
+        {
+          "id": "fr_fr-1542",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.378,
+          "word_errors": 2,
+          "reference_words": 30
+        },
+        {
+          "id": "fr_fr-1646",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.43,
+          "word_errors": 0,
+          "reference_words": 20
+        },
+        {
+          "id": "fr_fr-1565",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.874,
+          "word_errors": 0,
+          "reference_words": 30
+        },
+        {
+          "id": "fr_fr-1622",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.847,
+          "word_errors": 0,
+          "reference_words": 12
+        },
+        {
+          "id": "fr_fr-1522",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.688,
+          "word_errors": 1,
+          "reference_words": 41
+        },
+        {
+          "id": "fr_fr-1658",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.721,
+          "word_errors": 0,
+          "reference_words": 24
+        },
+        {
+          "id": "fr_fr-1559",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.869,
+          "word_errors": 0,
+          "reference_words": 19
+        },
+        {
+          "id": "fr_fr-1524",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.548,
+          "word_errors": 0,
+          "reference_words": 40
+        },
+        {
+          "id": "fr_fr-1573",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.56,
+          "word_errors": 0,
+          "reference_words": 29
+        },
+        {
+          "id": "fr_fr-1529",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.355,
+          "word_errors": 1,
+          "reference_words": 34
+        },
+        {
+          "id": "fr_fr-1559",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.577,
+          "word_errors": 0,
+          "reference_words": 19
+        },
+        {
+          "id": "fr_fr-1582",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.518,
+          "word_errors": 0,
+          "reference_words": 15
+        },
+        {
+          "id": "fr_fr-1603",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.462,
+          "word_errors": 2,
+          "reference_words": 23
+        },
+        {
+          "id": "fr_fr-1585",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.557,
+          "word_errors": 2,
+          "reference_words": 28
+        },
+        {
+          "id": "fr_fr-1578",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.426,
+          "word_errors": 4,
+          "reference_words": 11
+        },
+        {
+          "id": "fr_fr-1592",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.699,
+          "word_errors": 0,
+          "reference_words": 27
+        },
+        {
+          "id": "fr_fr-1552",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.922,
+          "word_errors": 0,
+          "reference_words": 14
+        },
+        {
+          "id": "fr_fr-1652",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.962,
+          "word_errors": 0,
+          "reference_words": 9
+        },
+        {
+          "id": "fr_fr-1558",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.773,
+          "word_errors": 0,
+          "reference_words": 26
+        },
+        {
+          "id": "fr_fr-1543",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.728,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "fr_fr-1599",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.653,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "fr_fr-1645",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.724,
+          "word_errors": 0,
+          "reference_words": 11
+        },
+        {
+          "id": "fr_fr-1563",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.593,
+          "word_errors": 0,
+          "reference_words": 31
+        },
+        {
+          "id": "fr_fr-1567",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.55,
+          "word_errors": 1,
+          "reference_words": 19
+        },
+        {
+          "id": "fr_fr-1579",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.522,
+          "word_errors": 1,
+          "reference_words": 31
+        },
+        {
+          "id": "fr_fr-1510",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.652,
+          "word_errors": 0,
+          "reference_words": 21
+        },
+        {
+          "id": "fr_fr-1526",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.514,
+          "word_errors": 1,
+          "reference_words": 29
+        },
+        {
+          "id": "fr_fr-1615",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.58,
+          "word_errors": 1,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1536",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.586,
+          "word_errors": 1,
+          "reference_words": 26
+        },
+        {
+          "id": "fr_fr-1655",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.305,
+          "word_errors": 5,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1531",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.544,
+          "word_errors": 0,
+          "reference_words": 21
+        },
+        {
+          "id": "fr_fr-1546",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.388,
+          "word_errors": 4,
+          "reference_words": 55
+        },
+        {
+          "id": "fr_fr-1607",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.6,
+          "word_errors": 0,
+          "reference_words": 15
+        },
+        {
+          "id": "fr_fr-1554",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.646,
+          "word_errors": 2,
+          "reference_words": 10
+        },
+        {
+          "id": "fr_fr-1587",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.718,
+          "word_errors": 0,
+          "reference_words": 12
+        },
+        {
+          "id": "fr_fr-1574",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.643,
+          "word_errors": 0,
+          "reference_words": 37
+        },
+        {
+          "id": "fr_fr-1518",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.32,
+          "word_errors": 4,
+          "reference_words": 23
+        },
+        {
+          "id": "fr_fr-1537",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.551,
+          "word_errors": 0,
+          "reference_words": 20
+        },
+        {
+          "id": "fr_fr-1582",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.388,
+          "word_errors": 0,
+          "reference_words": 15
+        },
+        {
+          "id": "fr_fr-1545",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.414,
+          "word_errors": 2,
+          "reference_words": 17
+        },
+        {
+          "id": "fr_fr-1591",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.316,
+          "word_errors": 3,
+          "reference_words": 31
+        },
+        {
+          "id": "fr_fr-1619",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.505,
+          "word_errors": 0,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1512",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.547,
+          "word_errors": 0,
+          "reference_words": 38
+        },
+        {
+          "id": "fr_fr-1534",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.509,
+          "word_errors": 2,
+          "reference_words": 16
+        },
+        {
+          "id": "fr_fr-1630",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.341,
+          "word_errors": 4,
+          "reference_words": 28
+        },
+        {
+          "id": "fr_fr-1650",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.295,
+          "word_errors": 2,
+          "reference_words": 26
+        },
+        {
+          "id": "fr_fr-1531",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.519,
+          "word_errors": 0,
+          "reference_words": 21
+        },
+        {
+          "id": "fr_fr-1588",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.622,
+          "word_errors": 0,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1615",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.71,
+          "word_errors": 0,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1520",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.578,
+          "word_errors": 2,
+          "reference_words": 35
+        },
+        {
+          "id": "fr_fr-1527",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.357,
+          "word_errors": 13,
+          "reference_words": 38
+        },
+        {
+          "id": "fr_fr-1569",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.84,
+          "word_errors": 0,
+          "reference_words": 30
+        },
+        {
+          "id": "fr_fr-1599",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.959,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "fr_fr-1551",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.558,
+          "word_errors": 0,
+          "reference_words": 19
+        },
+        {
+          "id": "fr_fr-1599",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.624,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "fr_fr-1528",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.559,
+          "word_errors": 2,
+          "reference_words": 15
+        },
+        {
+          "id": "fr_fr-1593",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.59,
+          "word_errors": 0,
+          "reference_words": 24
+        },
+        {
+          "id": "fr_fr-1627",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.569,
+          "word_errors": 3,
+          "reference_words": 27
+        },
+        {
+          "id": "fr_fr-1536",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.566,
+          "word_errors": 0,
+          "reference_words": 26
+        },
+        {
+          "id": "fr_fr-1632",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.623,
+          "word_errors": 0,
+          "reference_words": 32
+        },
+        {
+          "id": "fr_fr-1652",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.234,
+          "word_errors": 1,
+          "reference_words": 9
+        },
+        {
+          "id": "fr_fr-1583",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.643,
+          "word_errors": 0,
+          "reference_words": 34
+        },
+        {
+          "id": "fr_fr-1518",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.377,
+          "word_errors": 4,
+          "reference_words": 23
+        },
+        {
+          "id": "fr_fr-1631",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.726,
+          "word_errors": 0,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1515",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.347,
+          "word_errors": 1,
+          "reference_words": 10
+        },
+        {
+          "id": "fr_fr-1600",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.473,
+          "word_errors": 3,
+          "reference_words": 29
+        },
+        {
+          "id": "fr_fr-1527",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.23,
+          "word_errors": 10,
+          "reference_words": 38
+        },
+        {
+          "id": "fr_fr-1600",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.544,
+          "word_errors": 1,
+          "reference_words": 29
+        },
+        {
+          "id": "fr_fr-1627",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.629,
+          "word_errors": 1,
+          "reference_words": 27
+        },
+        {
+          "id": "fr_fr-1627",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.555,
+          "word_errors": 2,
+          "reference_words": 27
+        },
+        {
+          "id": "fr_fr-1563",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.544,
+          "word_errors": 3,
+          "reference_words": 31
+        },
+        {
+          "id": "fr_fr-1551",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.604,
+          "word_errors": 0,
+          "reference_words": 19
+        },
+        {
+          "id": "fr_fr-1650",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.434,
+          "word_errors": 0,
+          "reference_words": 26
+        },
+        {
+          "id": "fr_fr-1608",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.375,
+          "word_errors": 7,
+          "reference_words": 35
+        },
+        {
+          "id": "fr_fr-1655",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.472,
+          "word_errors": 2,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1606",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.338,
+          "word_errors": 4,
+          "reference_words": 25
+        },
+        {
+          "id": "fr_fr-1601",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.177,
+          "word_errors": 9,
+          "reference_words": 23
+        },
+        {
+          "id": "fr_fr-1547",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.426,
+          "word_errors": 3,
+          "reference_words": 20
+        },
+        {
+          "id": "fr_fr-1587",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.979,
+          "word_errors": 0,
+          "reference_words": 12
+        },
+        {
+          "id": "fr_fr-1565",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.681,
+          "word_errors": 0,
+          "reference_words": 30
+        },
+        {
+          "id": "fr_fr-1631",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.712,
+          "word_errors": 0,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1540",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.547,
+          "word_errors": 1,
+          "reference_words": 25
+        },
+        {
+          "id": "fr_fr-1554",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.302,
+          "word_errors": 5,
+          "reference_words": 10
+        },
+        {
+          "id": "fr_fr-1586",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.244,
+          "word_errors": 1,
+          "reference_words": 33
+        },
+        {
+          "id": "fr_fr-1605",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.676,
+          "word_errors": 0,
+          "reference_words": 34
+        },
+        {
+          "id": "fr_fr-1656",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.605,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "fr_fr-1658",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.814,
+          "word_errors": 0,
+          "reference_words": 24
+        },
+        {
+          "id": "fr_fr-1605",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.527,
+          "word_errors": 1,
+          "reference_words": 34
+        },
+        {
+          "id": "fr_fr-1632",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.592,
+          "word_errors": 0,
+          "reference_words": 32
+        },
+        {
+          "id": "fr_fr-1650",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.428,
+          "word_errors": 0,
+          "reference_words": 26
+        },
+        {
+          "id": "fr_fr-1602",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.609,
+          "word_errors": 1,
+          "reference_words": 32
+        },
+        {
+          "id": "fr_fr-1622",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.69,
+          "word_errors": 0,
+          "reference_words": 12
+        },
+        {
+          "id": "fr_fr-1569",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.634,
+          "word_errors": 0,
+          "reference_words": 30
+        },
+        {
+          "id": "fr_fr-1574",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.789,
+          "word_errors": 0,
+          "reference_words": 37
+        },
+        {
+          "id": "fr_fr-1597",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.616,
+          "word_errors": 0,
+          "reference_words": 20
+        },
+        {
+          "id": "fr_fr-1609",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.454,
+          "word_errors": 4,
+          "reference_words": 28
+        },
+        {
+          "id": "fr_fr-1525",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.514,
+          "word_errors": 0,
+          "reference_words": 47
+        },
+        {
+          "id": "fr_fr-1538",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.46,
+          "word_errors": 3,
+          "reference_words": 30
+        },
+        {
+          "id": "fr_fr-1615",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.534,
+          "word_errors": 0,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1544",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.689,
+          "word_errors": 1,
+          "reference_words": 35
+        },
+        {
+          "id": "fr_fr-1586",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.399,
+          "word_errors": 5,
+          "reference_words": 33
+        },
+        {
+          "id": "fr_fr-1600",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.745,
+          "word_errors": 0,
+          "reference_words": 29
+        },
+        {
+          "id": "fr_fr-1548",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.655,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "fr_fr-1558",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.596,
+          "word_errors": 0,
+          "reference_words": 26
+        },
+        {
+          "id": "fr_fr-1624",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.679,
+          "word_errors": 0,
+          "reference_words": 12
+        },
+        {
+          "id": "fr_fr-1590",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.42,
+          "word_errors": 4,
+          "reference_words": 25
+        },
+        {
+          "id": "fr_fr-1595",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.342,
+          "word_errors": 1,
+          "reference_words": 29
+        },
+        {
+          "id": "fr_fr-1601",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.408,
+          "word_errors": 4,
+          "reference_words": 23
+        },
+        {
+          "id": "fr_fr-1594",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.922,
+          "word_errors": 0,
+          "reference_words": 27
+        },
+        {
+          "id": "fr_fr-1641",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.361,
+          "word_errors": 3,
+          "reference_words": 29
+        },
+        {
+          "id": "fr_fr-1570",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.834,
+          "word_errors": 0,
+          "reference_words": 24
+        },
+        {
+          "id": "fr_fr-1577",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.78,
+          "word_errors": 0,
+          "reference_words": 12
+        },
+        {
+          "id": "fr_fr-1604",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.651,
+          "word_errors": 2,
+          "reference_words": 69
+        },
+        {
+          "id": "fr_fr-1556",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.501,
+          "word_errors": 3,
+          "reference_words": 26
+        },
+        {
+          "id": "fr_fr-1528",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.759,
+          "word_errors": 2,
+          "reference_words": 15
+        },
+        {
+          "id": "fr_fr-1597",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.291,
+          "word_errors": 3,
+          "reference_words": 20
+        },
+        {
+          "id": "fr_fr-1571",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.355,
+          "word_errors": 0,
+          "reference_words": 25
+        },
+        {
+          "id": "fr_fr-1546",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.495,
+          "word_errors": 3,
+          "reference_words": 55
+        },
+        {
+          "id": "fr_fr-1643",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.501,
+          "word_errors": 2,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1587",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.551,
+          "word_errors": 0,
+          "reference_words": 12
+        },
+        {
+          "id": "fr_fr-1589",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.64,
+          "word_errors": 0,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1549",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.583,
+          "word_errors": 0,
+          "reference_words": 28
+        },
+        {
+          "id": "fr_fr-1588",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.583,
+          "word_errors": 0,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1557",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.713,
+          "word_errors": 0,
+          "reference_words": 31
+        },
+        {
+          "id": "fr_fr-1548",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.847,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "fr_fr-1602",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.357,
+          "word_errors": 2,
+          "reference_words": 32
+        },
+        {
+          "id": "fr_fr-1598",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.749,
+          "word_errors": 2,
+          "reference_words": 21
+        },
+        {
+          "id": "fr_fr-1616",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.854,
+          "word_errors": 0,
+          "reference_words": 32
+        },
+        {
+          "id": "en_us-1548",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.867,
+          "word_errors": 0,
+          "reference_words": 15
+        },
+        {
+          "id": "en_us-1620",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.317,
+          "word_errors": 5,
+          "reference_words": 33
+        },
+        {
+          "id": "en_us-1510",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.794,
+          "word_errors": 2,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1578",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.412,
+          "word_errors": 3,
+          "reference_words": 10
+        },
+        {
+          "id": "en_us-1652",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.992,
+          "word_errors": 0,
+          "reference_words": 8
+        },
+        {
+          "id": "en_us-1531",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.849,
+          "word_errors": 2,
+          "reference_words": 15
+        },
+        {
+          "id": "en_us-1528",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.862,
+          "word_errors": 0,
+          "reference_words": 11
+        },
+        {
+          "id": "en_us-1595",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.946,
+          "word_errors": 1,
+          "reference_words": 28
+        },
+        {
+          "id": "en_us-1559",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.698,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1633",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.376,
+          "word_errors": 1,
+          "reference_words": 19
+        },
+        {
+          "id": "en_us-1560",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.954,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1536",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.626,
+          "word_errors": 0,
+          "reference_words": 24
+        },
+        {
+          "id": "en_us-1619",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.578,
+          "word_errors": 0,
+          "reference_words": 19
+        },
+        {
+          "id": "en_us-1598",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.915,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1549",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.689,
+          "word_errors": 0,
+          "reference_words": 20
+        },
+        {
+          "id": "en_us-1583",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.504,
+          "word_errors": 0,
+          "reference_words": 32
+        },
+        {
+          "id": "en_us-1605",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.6,
+          "word_errors": 1,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1593",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.894,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1551",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.952,
+          "word_errors": 0,
+          "reference_words": 19
+        },
+        {
+          "id": "en_us-1596",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.58,
+          "word_errors": 1,
+          "reference_words": 15
+        },
+        {
+          "id": "en_us-1573",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.917,
+          "word_errors": 0,
+          "reference_words": 31
+        },
+        {
+          "id": "en_us-1629",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.866,
+          "word_errors": 2,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1615",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.597,
+          "word_errors": 2,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1560",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.603,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1526",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.521,
+          "word_errors": 0,
+          "reference_words": 28
+        },
+        {
+          "id": "en_us-1550",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.497,
+          "word_errors": 2,
+          "reference_words": 23
+        },
+        {
+          "id": "en_us-1518",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.66,
+          "word_errors": 0,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1629",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.574,
+          "word_errors": 2,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1607",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.658,
+          "word_errors": 0,
+          "reference_words": 12
+        },
+        {
+          "id": "en_us-1517",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.953,
+          "word_errors": 0,
+          "reference_words": 13
+        },
+        {
+          "id": "en_us-1511",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.922,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1530",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.77,
+          "word_errors": 1,
+          "reference_words": 18
+        },
+        {
+          "id": "en_us-1587",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.901,
+          "word_errors": 0,
+          "reference_words": 13
+        },
+        {
+          "id": "en_us-1539",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.531,
+          "word_errors": 0,
+          "reference_words": 22
+        },
+        {
+          "id": "en_us-1598",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.788,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1642",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.55,
+          "word_errors": 3,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1613",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.764,
+          "word_errors": 1,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1635",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.88,
+          "word_errors": 0,
+          "reference_words": 32
+        },
+        {
+          "id": "en_us-1563",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.613,
+          "word_errors": 0,
+          "reference_words": 25
+        },
+        {
+          "id": "en_us-1586",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.52,
+          "word_errors": 2,
+          "reference_words": 28
+        },
+        {
+          "id": "en_us-1541",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.894,
+          "word_errors": 0,
+          "reference_words": 25
+        },
+        {
+          "id": "en_us-1619",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.575,
+          "word_errors": 0,
+          "reference_words": 19
+        },
+        {
+          "id": "en_us-1520",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.644,
+          "word_errors": 7,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1594",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.739,
+          "word_errors": 0,
+          "reference_words": 20
+        },
+        {
+          "id": "en_us-1555",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.608,
+          "word_errors": 1,
+          "reference_words": 13
+        },
+        {
+          "id": "en_us-1564",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.48,
+          "word_errors": 2,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1535",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.487,
+          "word_errors": 2,
+          "reference_words": 30
+        },
+        {
+          "id": "en_us-1546",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.496,
+          "word_errors": 6,
+          "reference_words": 43
+        },
+        {
+          "id": "en_us-1527",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.492,
+          "word_errors": 5,
+          "reference_words": 35
+        },
+        {
+          "id": "en_us-1513",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.739,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1584",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.936,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1521",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.741,
+          "word_errors": 0,
+          "reference_words": 15
+        },
+        {
+          "id": "en_us-1575",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.981,
+          "word_errors": 0,
+          "reference_words": 29
+        },
+        {
+          "id": "en_us-1521",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.908,
+          "word_errors": 0,
+          "reference_words": 15
+        },
+        {
+          "id": "en_us-1652",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.973,
+          "word_errors": 0,
+          "reference_words": 8
+        },
+        {
+          "id": "en_us-1618",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.392,
+          "word_errors": 6,
+          "reference_words": 20
+        },
+        {
+          "id": "en_us-1589",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.541,
+          "word_errors": 0,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1511",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.578,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1568",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.613,
+          "word_errors": 1,
+          "reference_words": 29
+        },
+        {
+          "id": "en_us-1575",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.833,
+          "word_errors": 0,
+          "reference_words": 29
+        },
+        {
+          "id": "en_us-1654",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.575,
+          "word_errors": 0,
+          "reference_words": 24
+        },
+        {
+          "id": "en_us-1572",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.654,
+          "word_errors": 1,
+          "reference_words": 13
+        },
+        {
+          "id": "en_us-1659",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.63,
+          "word_errors": 0,
+          "reference_words": 10
+        },
+        {
+          "id": "en_us-1644",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.62,
+          "word_errors": 2,
+          "reference_words": 27
+        },
+        {
+          "id": "en_us-1648",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.956,
+          "word_errors": 0,
+          "reference_words": 15
+        },
+        {
+          "id": "en_us-1616",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.535,
+          "word_errors": 1,
+          "reference_words": 29
+        },
+        {
+          "id": "en_us-1615",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.596,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1600",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.639,
+          "word_errors": 3,
+          "reference_words": 20
+        },
+        {
+          "id": "en_us-1557",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.8,
+          "word_errors": 0,
+          "reference_words": 23
+        },
+        {
+          "id": "en_us-1514",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.585,
+          "word_errors": 1,
+          "reference_words": 30
+        },
+        {
+          "id": "en_us-1513",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.968,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1530",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.517,
+          "word_errors": 3,
+          "reference_words": 18
+        },
+        {
+          "id": "en_us-1566",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.625,
+          "word_errors": 2,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1512",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.967,
+          "word_errors": 0,
+          "reference_words": 30
+        },
+        {
+          "id": "en_us-1590",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.523,
+          "word_errors": 0,
+          "reference_words": 24
+        },
+        {
+          "id": "en_us-1612",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.96,
+          "word_errors": 1,
+          "reference_words": 12
+        },
+        {
+          "id": "en_us-1533",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.534,
+          "word_errors": 0,
+          "reference_words": 18
+        },
+        {
+          "id": "en_us-1522",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.826,
+          "word_errors": 1,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1600",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.685,
+          "word_errors": 0,
+          "reference_words": 20
+        },
+        {
+          "id": "en_us-1515",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.981,
+          "word_errors": 1,
+          "reference_words": 9
+        },
+        {
+          "id": "en_us-1613",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.523,
+          "word_errors": 0,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1547",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.346,
+          "word_errors": 4,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1620",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.611,
+          "word_errors": 5,
+          "reference_words": 33
+        },
+        {
+          "id": "en_us-1524",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.805,
+          "word_errors": 0,
+          "reference_words": 37
+        },
+        {
+          "id": "en_us-1519",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.506,
+          "word_errors": 1,
+          "reference_words": 25
+        },
+        {
+          "id": "en_us-1614",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.517,
+          "word_errors": 5,
+          "reference_words": 31
+        },
+        {
+          "id": "en_us-1609",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.52,
+          "word_errors": 6,
+          "reference_words": 20
+        },
+        {
+          "id": "en_us-1541",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.642,
+          "word_errors": 0,
+          "reference_words": 25
+        },
+        {
+          "id": "en_us-1531",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.77,
+          "word_errors": 1,
+          "reference_words": 15
+        },
+        {
+          "id": "en_us-1621",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.733,
+          "word_errors": 0,
+          "reference_words": 14
+        },
+        {
+          "id": "en_us-1543",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.856,
+          "word_errors": 0,
+          "reference_words": 15
+        },
+        {
+          "id": "en_us-1591",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.584,
+          "word_errors": 2,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1613",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.657,
+          "word_errors": 1,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1576",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.678,
+          "word_errors": 0,
+          "reference_words": 18
+        },
+        {
+          "id": "en_us-1635",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.835,
+          "word_errors": 0,
+          "reference_words": 32
+        },
+        {
+          "id": "en_us-1580",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.605,
+          "word_errors": 2,
+          "reference_words": 30
+        },
+        {
+          "id": "en_us-1556",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.599,
+          "word_errors": 6,
+          "reference_words": 28
+        },
+        {
+          "id": "en_us-1517",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.547,
+          "word_errors": 0,
+          "reference_words": 13
+        },
+        {
+          "id": "en_us-1606",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.611,
+          "word_errors": 2,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1564",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.555,
+          "word_errors": 1,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1577",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.79,
+          "word_errors": 0,
+          "reference_words": 14
+        },
+        {
+          "id": "en_us-1520",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.618,
+          "word_errors": 2,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1542",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.593,
+          "word_errors": 1,
+          "reference_words": 24
+        },
+        {
+          "id": "en_us-1537",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.998,
+          "word_errors": 0,
+          "reference_words": 19
+        },
+        {
+          "id": "en_us-1595",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.715,
+          "word_errors": 1,
+          "reference_words": 28
+        },
+        {
+          "id": "en_us-1561",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.611,
+          "word_errors": 0,
+          "reference_words": 14
+        },
+        {
+          "id": "en_us-1603",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.501,
+          "word_errors": 0,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1596",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.533,
+          "word_errors": 2,
+          "reference_words": 15
+        },
+        {
+          "id": "en_us-1618",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.454,
+          "word_errors": 6,
+          "reference_words": 20
+        },
+        {
+          "id": "en_us-1525",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.534,
+          "word_errors": 5,
+          "reference_words": 39
+        },
+        {
+          "id": "en_us-1540",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.65,
+          "word_errors": 1,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1631",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.564,
+          "word_errors": 2,
+          "reference_words": 18
+        },
+        {
+          "id": "en_us-1643",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.58,
+          "word_errors": 1,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1539",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.518,
+          "word_errors": 1,
+          "reference_words": 22
+        },
+        {
+          "id": "en_us-1578",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.47,
+          "word_errors": 3,
+          "reference_words": 10
+        },
+        {
+          "id": "en_us-1624",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.879,
+          "word_errors": 0,
+          "reference_words": 12
+        },
+        {
+          "id": "en_us-1512",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.968,
+          "word_errors": 0,
+          "reference_words": 30
+        },
+        {
+          "id": "en_us-1602",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.595,
+          "word_errors": 3,
+          "reference_words": 24
+        },
+        {
+          "id": "en_us-1639",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.773,
+          "word_errors": 1,
+          "reference_words": 20
+        },
+        {
+          "id": "en_us-1608",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.303,
+          "word_errors": 1,
+          "reference_words": 28
+        },
+        {
+          "id": "en_us-1534",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.511,
+          "word_errors": 0,
+          "reference_words": 18
+        },
+        {
+          "id": "en_us-1590",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.414,
+          "word_errors": 2,
+          "reference_words": 24
+        },
+        {
+          "id": "en_us-1623",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.542,
+          "word_errors": 0,
+          "reference_words": 28
+        },
+        {
+          "id": "en_us-1582",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.793,
+          "word_errors": 3,
+          "reference_words": 13
+        },
+        {
+          "id": "en_us-1543",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.235,
+          "word_errors": 4,
+          "reference_words": 15
+        },
+        {
+          "id": "en_us-1533",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.948,
+          "word_errors": 2,
+          "reference_words": 18
+        },
+        {
+          "id": "en_us-1583",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.776,
+          "word_errors": 0,
+          "reference_words": 32
+        },
+        {
+          "id": "en_us-1653",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.485,
+          "word_errors": 4,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1514",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.567,
+          "word_errors": 1,
+          "reference_words": 30
+        },
+        {
+          "id": "en_us-1634",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.909,
+          "word_errors": 3,
+          "reference_words": 19
+        },
+        {
+          "id": "en_us-1592",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.612,
+          "word_errors": 1,
+          "reference_words": 22
+        },
+        {
+          "id": "en_us-1522",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.672,
+          "word_errors": 0,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1630",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.47,
+          "word_errors": 2,
+          "reference_words": 27
+        },
+        {
+          "id": "en_us-1559",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.915,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1597",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.949,
+          "word_errors": 0,
+          "reference_words": 22
+        },
+        {
+          "id": "en_us-1656",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.644,
+          "word_errors": 0,
+          "reference_words": 14
+        },
+        {
+          "id": "en_us-1558",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.761,
+          "word_errors": 1,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1641",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.453,
+          "word_errors": 1,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1601",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.37,
+          "word_errors": 0,
+          "reference_words": 22
+        },
+        {
+          "id": "en_us-1617",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.555,
+          "word_errors": 3,
+          "reference_words": 35
+        },
+        {
+          "id": "en_us-1535",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.758,
+          "word_errors": 0,
+          "reference_words": 30
+        },
+        {
+          "id": "en_us-1626",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.602,
+          "word_errors": 4,
+          "reference_words": 33
+        },
+        {
+          "id": "en_us-1523",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.552,
+          "word_errors": 1,
+          "reference_words": 19
+        },
+        {
+          "id": "en_us-1533",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.807,
+          "word_errors": 0,
+          "reference_words": 18
+        },
+        {
+          "id": "en_us-1592",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.689,
+          "word_errors": 2,
+          "reference_words": 22
+        },
+        {
+          "id": "en_us-1544",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.812,
+          "word_errors": 0,
+          "reference_words": 27
+        },
+        {
+          "id": "en_us-1580",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.932,
+          "word_errors": 1,
+          "reference_words": 30
+        },
+        {
+          "id": "en_us-1597",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.643,
+          "word_errors": 0,
+          "reference_words": 22
+        },
+        {
+          "id": "en_us-1561",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.976,
+          "word_errors": 0,
+          "reference_words": 14
+        },
+        {
+          "id": "en_us-1617",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.115,
+          "word_errors": 5,
+          "reference_words": 35
+        },
+        {
+          "id": "en_us-1579",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.948,
+          "word_errors": 0,
+          "reference_words": 27
+        },
+        {
+          "id": "en_us-1557",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.49,
+          "word_errors": 2,
+          "reference_words": 23
+        },
+        {
+          "id": "en_us-1612",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.589,
+          "word_errors": 4,
+          "reference_words": 12
+        },
+        {
+          "id": "en_us-1595",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.554,
+          "word_errors": 12,
+          "reference_words": 28
+        },
+        {
+          "id": "en_us-1519",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.762,
+          "word_errors": 2,
+          "reference_words": 25
+        },
+        {
+          "id": "en_us-1618",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.391,
+          "word_errors": 8,
+          "reference_words": 20
+        },
+        {
+          "id": "en_us-1658",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.994,
+          "word_errors": 1,
+          "reference_words": 18
+        },
+        {
+          "id": "en_us-1614",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.519,
+          "word_errors": 3,
+          "reference_words": 31
+        },
+        {
+          "id": "en_us-1562",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.74,
+          "word_errors": 1,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1581",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.772,
+          "word_errors": 1,
+          "reference_words": 14
+        },
+        {
+          "id": "en_us-1626",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.66,
+          "word_errors": 5,
+          "reference_words": 33
+        },
+        {
+          "id": "en_us-1535",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.587,
+          "word_errors": 0,
+          "reference_words": 30
+        },
+        {
+          "id": "en_us-1562",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.477,
+          "word_errors": 1,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1651",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.948,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1538",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.594,
+          "word_errors": 0,
+          "reference_words": 24
+        },
+        {
+          "id": "en_us-1572",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.736,
+          "word_errors": 0,
+          "reference_words": 13
+        },
+        {
+          "id": "en_us-1619",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.566,
+          "word_errors": 0,
+          "reference_words": 19
+        },
+        {
+          "id": "en_us-1599",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.724,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1586",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.765,
+          "word_errors": 6,
+          "reference_words": 28
+        },
+        {
+          "id": "en_us-1582",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.943,
+          "word_errors": 0,
+          "reference_words": 13
+        },
+        {
+          "id": "en_us-1511",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.915,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1616",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.896,
+          "word_errors": 0,
+          "reference_words": 29
+        },
+        {
+          "id": "en_us-1547",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.508,
+          "word_errors": 2,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1571",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.359,
+          "word_errors": 5,
+          "reference_words": 20
+        },
+        {
+          "id": "en_us-1516",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.535,
+          "word_errors": 2,
+          "reference_words": 23
+        },
+        {
+          "id": "en_us-1588",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.524,
+          "word_errors": 1,
+          "reference_words": 18
+        },
+        {
+          "id": "en_us-1560",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.956,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1596",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.772,
+          "word_errors": 2,
+          "reference_words": 15
+        },
+        {
+          "id": "en_us-1599",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.936,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1650",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.734,
+          "word_errors": 0,
+          "reference_words": 19
+        },
+        {
+          "id": "en_us-1593",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.869,
+          "word_errors": 3,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1558",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.546,
+          "word_errors": 0,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1524",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.558,
+          "word_errors": 2,
+          "reference_words": 37
+        },
+        {
+          "id": "en_us-1540",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.512,
+          "word_errors": 2,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1605",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.563,
+          "word_errors": 0,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1554",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.736,
+          "word_errors": 3,
+          "reference_words": 8
+        },
+        {
+          "id": "en_us-1547",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.575,
+          "word_errors": 2,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1515",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.897,
+          "word_errors": 1,
+          "reference_words": 9
+        },
+        {
+          "id": "en_us-1554",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.58,
+          "word_errors": 3,
+          "reference_words": 8
+        },
+        {
+          "id": "en_us-1617",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.552,
+          "word_errors": 4,
+          "reference_words": 35
+        },
+        {
+          "id": "en_us-1636",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.51,
+          "word_errors": 0,
+          "reference_words": 11
+        },
+        {
+          "id": "en_us-1510",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.91,
+          "word_errors": 2,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1645",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.569,
+          "word_errors": 0,
+          "reference_words": 10
+        },
+        {
+          "id": "en_us-1529",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.696,
+          "word_errors": 5,
+          "reference_words": 22
+        },
+        {
+          "id": "en_us-1643",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.644,
+          "word_errors": 1,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1553",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.585,
+          "word_errors": 0,
+          "reference_words": 18
+        },
+        {
+          "id": "en_us-1559",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.99,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1571",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.41,
+          "word_errors": 4,
+          "reference_words": 20
+        },
+        {
+          "id": "en_us-1632",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.656,
+          "word_errors": 0,
+          "reference_words": 27
+        },
+        {
+          "id": "en_us-1634",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.582,
+          "word_errors": 5,
+          "reference_words": 19
+        }
+      ]
+    },
+    "whisper": {
+      "description": {
+        "engine": "whisper",
+        "model": "large-v3-turbo",
+        "device": "cuda",
+        "compute": "float16",
+        "warning": null,
+        "language_id": "engine",
+        "confidence_requires_readback": false,
+        "confidence_threshold": 0.15,
+        "confidence_thresholds": {
+          "fr": 0.45,
+          "en": 0.4
+        }
+      },
+      "clips": 400,
+      "wer": 0.05333623598563187,
+      "language_accuracy": 1.0,
+      "rows": [
+        {
+          "id": "fr_fr-1524",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.949,
+          "word_errors": 0,
+          "reference_words": 40
+        },
+        {
+          "id": "fr_fr-1570",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.64,
+          "word_errors": 1,
+          "reference_words": 24
+        },
+        {
+          "id": "fr_fr-1620",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.535,
+          "word_errors": 3,
+          "reference_words": 42
+        },
+        {
+          "id": "fr_fr-1533",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.685,
+          "word_errors": 4,
+          "reference_words": 23
+        },
+        {
+          "id": "fr_fr-1652",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.955,
+          "word_errors": 0,
+          "reference_words": 9
+        },
+        {
+          "id": "fr_fr-1640",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.64,
+          "word_errors": 0,
+          "reference_words": 24
+        },
+        {
+          "id": "fr_fr-1616",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.658,
+          "word_errors": 1,
+          "reference_words": 32
+        },
+        {
+          "id": "fr_fr-1553",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.967,
+          "word_errors": 0,
+          "reference_words": 18
+        },
+        {
+          "id": "fr_fr-1523",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.831,
+          "word_errors": 2,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1558",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.886,
+          "word_errors": 0,
+          "reference_words": 26
+        },
+        {
+          "id": "fr_fr-1656",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.942,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "fr_fr-1640",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.305,
+          "word_errors": 0,
+          "reference_words": 24
+        },
+        {
+          "id": "fr_fr-1636",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.909,
+          "word_errors": 0,
+          "reference_words": 14
+        },
+        {
+          "id": "fr_fr-1581",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.852,
+          "word_errors": 0,
+          "reference_words": 18
+        },
+        {
+          "id": "fr_fr-1553",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.976,
+          "word_errors": 0,
+          "reference_words": 18
+        },
+        {
+          "id": "fr_fr-1647",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.895,
+          "word_errors": 0,
+          "reference_words": 18
+        },
+        {
+          "id": "fr_fr-1538",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.473,
+          "word_errors": 3,
+          "reference_words": 30
+        },
+        {
+          "id": "fr_fr-1632",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.506,
+          "word_errors": 4,
+          "reference_words": 32
+        },
+        {
+          "id": "fr_fr-1543",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.945,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "fr_fr-1596",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.953,
+          "word_errors": 0,
+          "reference_words": 20
+        },
+        {
+          "id": "fr_fr-1579",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.924,
+          "word_errors": 0,
+          "reference_words": 31
+        },
+        {
+          "id": "fr_fr-1529",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.423,
+          "word_errors": 2,
+          "reference_words": 34
+        },
+        {
+          "id": "fr_fr-1593",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.585,
+          "word_errors": 1,
+          "reference_words": 24
+        },
+        {
+          "id": "fr_fr-1603",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.831,
+          "word_errors": 1,
+          "reference_words": 23
+        },
+        {
+          "id": "fr_fr-1654",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.527,
+          "word_errors": 3,
+          "reference_words": 28
+        },
+        {
+          "id": "fr_fr-1658",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.982,
+          "word_errors": 2,
+          "reference_words": 24
+        },
+        {
+          "id": "fr_fr-1537",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.824,
+          "word_errors": 0,
+          "reference_words": 20
+        },
+        {
+          "id": "fr_fr-1550",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.558,
+          "word_errors": 2,
+          "reference_words": 30
+        },
+        {
+          "id": "fr_fr-1560",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.954,
+          "word_errors": 0,
+          "reference_words": 19
+        },
+        {
+          "id": "fr_fr-1635",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.637,
+          "word_errors": 0,
+          "reference_words": 31
+        },
+        {
+          "id": "fr_fr-1583",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.941,
+          "word_errors": 0,
+          "reference_words": 34
+        },
+        {
+          "id": "fr_fr-1609",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.804,
+          "word_errors": 3,
+          "reference_words": 28
+        },
+        {
+          "id": "fr_fr-1521",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.874,
+          "word_errors": 2,
+          "reference_words": 15
+        },
+        {
+          "id": "fr_fr-1635",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.886,
+          "word_errors": 0,
+          "reference_words": 31
+        },
+        {
+          "id": "fr_fr-1530",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.976,
+          "word_errors": 0,
+          "reference_words": 18
+        },
+        {
+          "id": "fr_fr-1520",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.533,
+          "word_errors": 0,
+          "reference_words": 35
+        },
+        {
+          "id": "fr_fr-1575",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.72,
+          "word_errors": 2,
+          "reference_words": 37
+        },
+        {
+          "id": "fr_fr-1607",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.829,
+          "word_errors": 0,
+          "reference_words": 15
+        },
+        {
+          "id": "fr_fr-1510",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.976,
+          "word_errors": 0,
+          "reference_words": 21
+        },
+        {
+          "id": "fr_fr-1513",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.894,
+          "word_errors": 0,
+          "reference_words": 20
+        },
+        {
+          "id": "fr_fr-1512",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.913,
+          "word_errors": 0,
+          "reference_words": 38
+        },
+        {
+          "id": "fr_fr-1634",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.706,
+          "word_errors": 6,
+          "reference_words": 24
+        },
+        {
+          "id": "fr_fr-1530",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.31,
+          "word_errors": 2,
+          "reference_words": 18
+        },
+        {
+          "id": "fr_fr-1612",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.922,
+          "word_errors": 0,
+          "reference_words": 15
+        },
+        {
+          "id": "fr_fr-1624",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.975,
+          "word_errors": 0,
+          "reference_words": 12
+        },
+        {
+          "id": "fr_fr-1634",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.67,
+          "word_errors": 4,
+          "reference_words": 24
+        },
+        {
+          "id": "fr_fr-1577",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.923,
+          "word_errors": 0,
+          "reference_words": 12
+        },
+        {
+          "id": "fr_fr-1639",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.987,
+          "word_errors": 0,
+          "reference_words": 26
+        },
+        {
+          "id": "fr_fr-1642",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.94,
+          "word_errors": 0,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1649",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.716,
+          "word_errors": 2,
+          "reference_words": 32
+        },
+        {
+          "id": "fr_fr-1536",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.939,
+          "word_errors": 1,
+          "reference_words": 26
+        },
+        {
+          "id": "fr_fr-1533",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.706,
+          "word_errors": 4,
+          "reference_words": 23
+        },
+        {
+          "id": "fr_fr-1578",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.324,
+          "word_errors": 3,
+          "reference_words": 11
+        },
+        {
+          "id": "fr_fr-1589",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.715,
+          "word_errors": 7,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1516",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.581,
+          "word_errors": 0,
+          "reference_words": 27
+        },
+        {
+          "id": "fr_fr-1642",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.83,
+          "word_errors": 0,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1535",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.667,
+          "word_errors": 1,
+          "reference_words": 39
+        },
+        {
+          "id": "fr_fr-1590",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.388,
+          "word_errors": 0,
+          "reference_words": 25
+        },
+        {
+          "id": "fr_fr-1591",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.478,
+          "word_errors": 6,
+          "reference_words": 31
+        },
+        {
+          "id": "fr_fr-1648",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.514,
+          "word_errors": 2,
+          "reference_words": 18
+        },
+        {
+          "id": "fr_fr-1555",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.952,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "fr_fr-1601",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.734,
+          "word_errors": 2,
+          "reference_words": 23
+        },
+        {
+          "id": "fr_fr-1609",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.358,
+          "word_errors": 5,
+          "reference_words": 28
+        },
+        {
+          "id": "fr_fr-1598",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.845,
+          "word_errors": 1,
+          "reference_words": 21
+        },
+        {
+          "id": "fr_fr-1648",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.471,
+          "word_errors": 4,
+          "reference_words": 18
+        },
+        {
+          "id": "fr_fr-1576",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.892,
+          "word_errors": 1,
+          "reference_words": 19
+        },
+        {
+          "id": "fr_fr-1584",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.747,
+          "word_errors": 1,
+          "reference_words": 23
+        },
+        {
+          "id": "fr_fr-1651",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.474,
+          "word_errors": 0,
+          "reference_words": 24
+        },
+        {
+          "id": "fr_fr-1519",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.622,
+          "word_errors": 2,
+          "reference_words": 30
+        },
+        {
+          "id": "fr_fr-1569",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.872,
+          "word_errors": 1,
+          "reference_words": 30
+        },
+        {
+          "id": "fr_fr-1649",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.443,
+          "word_errors": 5,
+          "reference_words": 32
+        },
+        {
+          "id": "fr_fr-1603",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.638,
+          "word_errors": 3,
+          "reference_words": 23
+        },
+        {
+          "id": "fr_fr-1542",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.41,
+          "word_errors": 3,
+          "reference_words": 30
+        },
+        {
+          "id": "fr_fr-1646",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.734,
+          "word_errors": 1,
+          "reference_words": 20
+        },
+        {
+          "id": "fr_fr-1565",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.328,
+          "word_errors": 2,
+          "reference_words": 30
+        },
+        {
+          "id": "fr_fr-1622",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.936,
+          "word_errors": 0,
+          "reference_words": 12
+        },
+        {
+          "id": "fr_fr-1522",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.297,
+          "word_errors": 4,
+          "reference_words": 41
+        },
+        {
+          "id": "fr_fr-1658",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.983,
+          "word_errors": 2,
+          "reference_words": 24
+        },
+        {
+          "id": "fr_fr-1559",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.904,
+          "word_errors": 0,
+          "reference_words": 19
+        },
+        {
+          "id": "fr_fr-1524",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.881,
+          "word_errors": 0,
+          "reference_words": 40
+        },
+        {
+          "id": "fr_fr-1573",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.971,
+          "word_errors": 1,
+          "reference_words": 29
+        },
+        {
+          "id": "fr_fr-1529",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.529,
+          "word_errors": 7,
+          "reference_words": 34
+        },
+        {
+          "id": "fr_fr-1559",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.695,
+          "word_errors": 1,
+          "reference_words": 19
+        },
+        {
+          "id": "fr_fr-1582",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.948,
+          "word_errors": 0,
+          "reference_words": 15
+        },
+        {
+          "id": "fr_fr-1603",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.794,
+          "word_errors": 1,
+          "reference_words": 23
+        },
+        {
+          "id": "fr_fr-1585",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.767,
+          "word_errors": 2,
+          "reference_words": 28
+        },
+        {
+          "id": "fr_fr-1578",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.46,
+          "word_errors": 3,
+          "reference_words": 11
+        },
+        {
+          "id": "fr_fr-1592",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.572,
+          "word_errors": 0,
+          "reference_words": 27
+        },
+        {
+          "id": "fr_fr-1552",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.917,
+          "word_errors": 0,
+          "reference_words": 14
+        },
+        {
+          "id": "fr_fr-1652",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.939,
+          "word_errors": 0,
+          "reference_words": 9
+        },
+        {
+          "id": "fr_fr-1558",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.669,
+          "word_errors": 1,
+          "reference_words": 26
+        },
+        {
+          "id": "fr_fr-1543",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.936,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "fr_fr-1599",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.854,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "fr_fr-1645",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.865,
+          "word_errors": 0,
+          "reference_words": 11
+        },
+        {
+          "id": "fr_fr-1563",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.776,
+          "word_errors": 0,
+          "reference_words": 31
+        },
+        {
+          "id": "fr_fr-1567",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.48,
+          "word_errors": 2,
+          "reference_words": 19
+        },
+        {
+          "id": "fr_fr-1579",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.959,
+          "word_errors": 0,
+          "reference_words": 31
+        },
+        {
+          "id": "fr_fr-1510",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.675,
+          "word_errors": 2,
+          "reference_words": 21
+        },
+        {
+          "id": "fr_fr-1526",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.795,
+          "word_errors": 0,
+          "reference_words": 29
+        },
+        {
+          "id": "fr_fr-1615",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.373,
+          "word_errors": 2,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1536",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.472,
+          "word_errors": 1,
+          "reference_words": 26
+        },
+        {
+          "id": "fr_fr-1655",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.622,
+          "word_errors": 1,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1531",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.724,
+          "word_errors": 0,
+          "reference_words": 21
+        },
+        {
+          "id": "fr_fr-1546",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.742,
+          "word_errors": 5,
+          "reference_words": 55
+        },
+        {
+          "id": "fr_fr-1607",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.881,
+          "word_errors": 0,
+          "reference_words": 15
+        },
+        {
+          "id": "fr_fr-1554",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.419,
+          "word_errors": 2,
+          "reference_words": 10
+        },
+        {
+          "id": "fr_fr-1587",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.92,
+          "word_errors": 0,
+          "reference_words": 12
+        },
+        {
+          "id": "fr_fr-1574",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.89,
+          "word_errors": 0,
+          "reference_words": 37
+        },
+        {
+          "id": "fr_fr-1518",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.565,
+          "word_errors": 0,
+          "reference_words": 23
+        },
+        {
+          "id": "fr_fr-1537",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.644,
+          "word_errors": 0,
+          "reference_words": 20
+        },
+        {
+          "id": "fr_fr-1582",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.931,
+          "word_errors": 0,
+          "reference_words": 15
+        },
+        {
+          "id": "fr_fr-1545",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.915,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "fr_fr-1591",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.471,
+          "word_errors": 6,
+          "reference_words": 31
+        },
+        {
+          "id": "fr_fr-1619",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.839,
+          "word_errors": 0,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1512",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.949,
+          "word_errors": 0,
+          "reference_words": 38
+        },
+        {
+          "id": "fr_fr-1534",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.764,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "fr_fr-1630",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.495,
+          "word_errors": 6,
+          "reference_words": 28
+        },
+        {
+          "id": "fr_fr-1650",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.657,
+          "word_errors": 0,
+          "reference_words": 26
+        },
+        {
+          "id": "fr_fr-1531",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.516,
+          "word_errors": 0,
+          "reference_words": 21
+        },
+        {
+          "id": "fr_fr-1588",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.779,
+          "word_errors": 0,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1615",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.945,
+          "word_errors": 2,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1520",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.554,
+          "word_errors": 2,
+          "reference_words": 35
+        },
+        {
+          "id": "fr_fr-1527",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.318,
+          "word_errors": 10,
+          "reference_words": 38
+        },
+        {
+          "id": "fr_fr-1569",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.504,
+          "word_errors": 0,
+          "reference_words": 30
+        },
+        {
+          "id": "fr_fr-1599",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.887,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "fr_fr-1551",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.893,
+          "word_errors": 1,
+          "reference_words": 19
+        },
+        {
+          "id": "fr_fr-1599",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.936,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "fr_fr-1528",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.829,
+          "word_errors": 0,
+          "reference_words": 15
+        },
+        {
+          "id": "fr_fr-1593",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.978,
+          "word_errors": 0,
+          "reference_words": 24
+        },
+        {
+          "id": "fr_fr-1627",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.795,
+          "word_errors": 3,
+          "reference_words": 27
+        },
+        {
+          "id": "fr_fr-1536",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.853,
+          "word_errors": 1,
+          "reference_words": 26
+        },
+        {
+          "id": "fr_fr-1632",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.932,
+          "word_errors": 0,
+          "reference_words": 32
+        },
+        {
+          "id": "fr_fr-1652",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.402,
+          "word_errors": 2,
+          "reference_words": 9
+        },
+        {
+          "id": "fr_fr-1583",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.667,
+          "word_errors": 0,
+          "reference_words": 34
+        },
+        {
+          "id": "fr_fr-1518",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.404,
+          "word_errors": 1,
+          "reference_words": 23
+        },
+        {
+          "id": "fr_fr-1631",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.556,
+          "word_errors": 1,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1515",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.695,
+          "word_errors": 1,
+          "reference_words": 10
+        },
+        {
+          "id": "fr_fr-1600",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.848,
+          "word_errors": 2,
+          "reference_words": 29
+        },
+        {
+          "id": "fr_fr-1527",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.353,
+          "word_errors": 6,
+          "reference_words": 38
+        },
+        {
+          "id": "fr_fr-1600",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.88,
+          "word_errors": 2,
+          "reference_words": 29
+        },
+        {
+          "id": "fr_fr-1627",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.896,
+          "word_errors": 0,
+          "reference_words": 27
+        },
+        {
+          "id": "fr_fr-1627",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.944,
+          "word_errors": 1,
+          "reference_words": 27
+        },
+        {
+          "id": "fr_fr-1563",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.522,
+          "word_errors": 3,
+          "reference_words": 31
+        },
+        {
+          "id": "fr_fr-1551",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.808,
+          "word_errors": 0,
+          "reference_words": 19
+        },
+        {
+          "id": "fr_fr-1650",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.88,
+          "word_errors": 1,
+          "reference_words": 26
+        },
+        {
+          "id": "fr_fr-1608",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.699,
+          "word_errors": 4,
+          "reference_words": 35
+        },
+        {
+          "id": "fr_fr-1655",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.74,
+          "word_errors": 1,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1606",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.736,
+          "word_errors": 4,
+          "reference_words": 25
+        },
+        {
+          "id": "fr_fr-1601",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.437,
+          "word_errors": 3,
+          "reference_words": 23
+        },
+        {
+          "id": "fr_fr-1547",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.434,
+          "word_errors": 2,
+          "reference_words": 20
+        },
+        {
+          "id": "fr_fr-1587",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.972,
+          "word_errors": 0,
+          "reference_words": 12
+        },
+        {
+          "id": "fr_fr-1565",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.868,
+          "word_errors": 0,
+          "reference_words": 30
+        },
+        {
+          "id": "fr_fr-1631",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.7,
+          "word_errors": 1,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1540",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.832,
+          "word_errors": 1,
+          "reference_words": 25
+        },
+        {
+          "id": "fr_fr-1554",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.344,
+          "word_errors": 2,
+          "reference_words": 10
+        },
+        {
+          "id": "fr_fr-1586",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.086,
+          "word_errors": 1,
+          "reference_words": 33
+        },
+        {
+          "id": "fr_fr-1605",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.564,
+          "word_errors": 0,
+          "reference_words": 34
+        },
+        {
+          "id": "fr_fr-1656",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.93,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "fr_fr-1658",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.983,
+          "word_errors": 2,
+          "reference_words": 24
+        },
+        {
+          "id": "fr_fr-1605",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.577,
+          "word_errors": 2,
+          "reference_words": 34
+        },
+        {
+          "id": "fr_fr-1632",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.975,
+          "word_errors": 0,
+          "reference_words": 32
+        },
+        {
+          "id": "fr_fr-1650",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.949,
+          "word_errors": 0,
+          "reference_words": 26
+        },
+        {
+          "id": "fr_fr-1602",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.85,
+          "word_errors": 1,
+          "reference_words": 32
+        },
+        {
+          "id": "fr_fr-1622",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.934,
+          "word_errors": 0,
+          "reference_words": 12
+        },
+        {
+          "id": "fr_fr-1569",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.547,
+          "word_errors": 1,
+          "reference_words": 30
+        },
+        {
+          "id": "fr_fr-1574",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.927,
+          "word_errors": 0,
+          "reference_words": 37
+        },
+        {
+          "id": "fr_fr-1597",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.259,
+          "word_errors": 0,
+          "reference_words": 20
+        },
+        {
+          "id": "fr_fr-1609",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.502,
+          "word_errors": 3,
+          "reference_words": 28
+        },
+        {
+          "id": "fr_fr-1525",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.651,
+          "word_errors": 0,
+          "reference_words": 47
+        },
+        {
+          "id": "fr_fr-1538",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.588,
+          "word_errors": 1,
+          "reference_words": 30
+        },
+        {
+          "id": "fr_fr-1615",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.957,
+          "word_errors": 2,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1544",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.975,
+          "word_errors": 0,
+          "reference_words": 35
+        },
+        {
+          "id": "fr_fr-1586",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.408,
+          "word_errors": 0,
+          "reference_words": 33
+        },
+        {
+          "id": "fr_fr-1600",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.751,
+          "word_errors": 1,
+          "reference_words": 29
+        },
+        {
+          "id": "fr_fr-1548",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.91,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "fr_fr-1558",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.934,
+          "word_errors": 1,
+          "reference_words": 26
+        },
+        {
+          "id": "fr_fr-1624",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.721,
+          "word_errors": 0,
+          "reference_words": 12
+        },
+        {
+          "id": "fr_fr-1590",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.615,
+          "word_errors": 2,
+          "reference_words": 25
+        },
+        {
+          "id": "fr_fr-1595",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.927,
+          "word_errors": 0,
+          "reference_words": 29
+        },
+        {
+          "id": "fr_fr-1601",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.737,
+          "word_errors": 3,
+          "reference_words": 23
+        },
+        {
+          "id": "fr_fr-1594",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.939,
+          "word_errors": 0,
+          "reference_words": 27
+        },
+        {
+          "id": "fr_fr-1641",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.75,
+          "word_errors": 4,
+          "reference_words": 29
+        },
+        {
+          "id": "fr_fr-1570",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.464,
+          "word_errors": 0,
+          "reference_words": 24
+        },
+        {
+          "id": "fr_fr-1577",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.91,
+          "word_errors": 0,
+          "reference_words": 12
+        },
+        {
+          "id": "fr_fr-1604",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.386,
+          "word_errors": 4,
+          "reference_words": 69
+        },
+        {
+          "id": "fr_fr-1556",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.258,
+          "word_errors": 4,
+          "reference_words": 26
+        },
+        {
+          "id": "fr_fr-1528",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.741,
+          "word_errors": 1,
+          "reference_words": 15
+        },
+        {
+          "id": "fr_fr-1597",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.421,
+          "word_errors": 1,
+          "reference_words": 20
+        },
+        {
+          "id": "fr_fr-1571",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.605,
+          "word_errors": 0,
+          "reference_words": 25
+        },
+        {
+          "id": "fr_fr-1546",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.868,
+          "word_errors": 3,
+          "reference_words": 55
+        },
+        {
+          "id": "fr_fr-1643",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.453,
+          "word_errors": 1,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1587",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.763,
+          "word_errors": 0,
+          "reference_words": 12
+        },
+        {
+          "id": "fr_fr-1589",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.676,
+          "word_errors": 5,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1549",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.507,
+          "word_errors": 3,
+          "reference_words": 28
+        },
+        {
+          "id": "fr_fr-1588",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.951,
+          "word_errors": 0,
+          "reference_words": 22
+        },
+        {
+          "id": "fr_fr-1557",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.671,
+          "word_errors": 0,
+          "reference_words": 31
+        },
+        {
+          "id": "fr_fr-1548",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.966,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "fr_fr-1602",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.859,
+          "word_errors": 0,
+          "reference_words": 32
+        },
+        {
+          "id": "fr_fr-1598",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.72,
+          "word_errors": 2,
+          "reference_words": 21
+        },
+        {
+          "id": "fr_fr-1616",
+          "truth_lang": "fr",
+          "language": "fr",
+          "min_word_probability": 0.434,
+          "word_errors": 1,
+          "reference_words": 32
+        },
+        {
+          "id": "en_us-1548",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.727,
+          "word_errors": 0,
+          "reference_words": 15
+        },
+        {
+          "id": "en_us-1620",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.548,
+          "word_errors": 5,
+          "reference_words": 33
+        },
+        {
+          "id": "en_us-1510",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.87,
+          "word_errors": 2,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1578",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.362,
+          "word_errors": 5,
+          "reference_words": 10
+        },
+        {
+          "id": "en_us-1652",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.954,
+          "word_errors": 0,
+          "reference_words": 8
+        },
+        {
+          "id": "en_us-1531",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.704,
+          "word_errors": 2,
+          "reference_words": 15
+        },
+        {
+          "id": "en_us-1528",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.883,
+          "word_errors": 0,
+          "reference_words": 11
+        },
+        {
+          "id": "en_us-1595",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.598,
+          "word_errors": 1,
+          "reference_words": 28
+        },
+        {
+          "id": "en_us-1559",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.492,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1633",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.821,
+          "word_errors": 1,
+          "reference_words": 19
+        },
+        {
+          "id": "en_us-1560",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.892,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1536",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.9,
+          "word_errors": 0,
+          "reference_words": 24
+        },
+        {
+          "id": "en_us-1619",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.848,
+          "word_errors": 0,
+          "reference_words": 19
+        },
+        {
+          "id": "en_us-1598",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.962,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1549",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.296,
+          "word_errors": 0,
+          "reference_words": 20
+        },
+        {
+          "id": "en_us-1583",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.903,
+          "word_errors": 0,
+          "reference_words": 32
+        },
+        {
+          "id": "en_us-1605",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.543,
+          "word_errors": 1,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1593",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.915,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1551",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.437,
+          "word_errors": 0,
+          "reference_words": 19
+        },
+        {
+          "id": "en_us-1596",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.73,
+          "word_errors": 1,
+          "reference_words": 15
+        },
+        {
+          "id": "en_us-1573",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.862,
+          "word_errors": 0,
+          "reference_words": 31
+        },
+        {
+          "id": "en_us-1629",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.742,
+          "word_errors": 1,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1615",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.566,
+          "word_errors": 3,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1560",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.919,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1526",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.802,
+          "word_errors": 0,
+          "reference_words": 28
+        },
+        {
+          "id": "en_us-1550",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.654,
+          "word_errors": 2,
+          "reference_words": 23
+        },
+        {
+          "id": "en_us-1518",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.723,
+          "word_errors": 0,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1629",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.873,
+          "word_errors": 1,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1607",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.846,
+          "word_errors": 0,
+          "reference_words": 12
+        },
+        {
+          "id": "en_us-1517",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.936,
+          "word_errors": 0,
+          "reference_words": 13
+        },
+        {
+          "id": "en_us-1511",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.979,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1530",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.859,
+          "word_errors": 1,
+          "reference_words": 18
+        },
+        {
+          "id": "en_us-1587",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.948,
+          "word_errors": 0,
+          "reference_words": 13
+        },
+        {
+          "id": "en_us-1539",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.958,
+          "word_errors": 0,
+          "reference_words": 22
+        },
+        {
+          "id": "en_us-1598",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.604,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1642",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.706,
+          "word_errors": 1,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1613",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.651,
+          "word_errors": 1,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1635",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.802,
+          "word_errors": 0,
+          "reference_words": 32
+        },
+        {
+          "id": "en_us-1563",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.809,
+          "word_errors": 0,
+          "reference_words": 25
+        },
+        {
+          "id": "en_us-1586",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.631,
+          "word_errors": 1,
+          "reference_words": 28
+        },
+        {
+          "id": "en_us-1541",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.789,
+          "word_errors": 1,
+          "reference_words": 25
+        },
+        {
+          "id": "en_us-1619",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.879,
+          "word_errors": 0,
+          "reference_words": 19
+        },
+        {
+          "id": "en_us-1520",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.417,
+          "word_errors": 3,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1594",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.786,
+          "word_errors": 0,
+          "reference_words": 20
+        },
+        {
+          "id": "en_us-1555",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.606,
+          "word_errors": 1,
+          "reference_words": 13
+        },
+        {
+          "id": "en_us-1564",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.472,
+          "word_errors": 2,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1535",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.245,
+          "word_errors": 3,
+          "reference_words": 30
+        },
+        {
+          "id": "en_us-1546",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.579,
+          "word_errors": 4,
+          "reference_words": 43
+        },
+        {
+          "id": "en_us-1527",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.363,
+          "word_errors": 8,
+          "reference_words": 35
+        },
+        {
+          "id": "en_us-1513",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.821,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1584",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.625,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1521",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.945,
+          "word_errors": 0,
+          "reference_words": 15
+        },
+        {
+          "id": "en_us-1575",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.483,
+          "word_errors": 2,
+          "reference_words": 29
+        },
+        {
+          "id": "en_us-1521",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.768,
+          "word_errors": 0,
+          "reference_words": 15
+        },
+        {
+          "id": "en_us-1652",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.847,
+          "word_errors": 0,
+          "reference_words": 8
+        },
+        {
+          "id": "en_us-1618",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.469,
+          "word_errors": 6,
+          "reference_words": 20
+        },
+        {
+          "id": "en_us-1589",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.963,
+          "word_errors": 0,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1511",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.97,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1568",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.882,
+          "word_errors": 1,
+          "reference_words": 29
+        },
+        {
+          "id": "en_us-1575",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.503,
+          "word_errors": 1,
+          "reference_words": 29
+        },
+        {
+          "id": "en_us-1654",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.523,
+          "word_errors": 0,
+          "reference_words": 24
+        },
+        {
+          "id": "en_us-1572",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.314,
+          "word_errors": 4,
+          "reference_words": 13
+        },
+        {
+          "id": "en_us-1659",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.877,
+          "word_errors": 0,
+          "reference_words": 10
+        },
+        {
+          "id": "en_us-1644",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.193,
+          "word_errors": 1,
+          "reference_words": 27
+        },
+        {
+          "id": "en_us-1648",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.799,
+          "word_errors": 0,
+          "reference_words": 15
+        },
+        {
+          "id": "en_us-1616",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.581,
+          "word_errors": 0,
+          "reference_words": 29
+        },
+        {
+          "id": "en_us-1615",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.577,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1600",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.521,
+          "word_errors": 3,
+          "reference_words": 20
+        },
+        {
+          "id": "en_us-1557",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.696,
+          "word_errors": 0,
+          "reference_words": 23
+        },
+        {
+          "id": "en_us-1514",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.956,
+          "word_errors": 0,
+          "reference_words": 30
+        },
+        {
+          "id": "en_us-1513",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.836,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1530",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.667,
+          "word_errors": 1,
+          "reference_words": 18
+        },
+        {
+          "id": "en_us-1566",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.66,
+          "word_errors": 2,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1512",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.915,
+          "word_errors": 0,
+          "reference_words": 30
+        },
+        {
+          "id": "en_us-1590",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.603,
+          "word_errors": 0,
+          "reference_words": 24
+        },
+        {
+          "id": "en_us-1612",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.45,
+          "word_errors": 2,
+          "reference_words": 12
+        },
+        {
+          "id": "en_us-1533",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.761,
+          "word_errors": 1,
+          "reference_words": 18
+        },
+        {
+          "id": "en_us-1522",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.935,
+          "word_errors": 1,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1600",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.471,
+          "word_errors": 0,
+          "reference_words": 20
+        },
+        {
+          "id": "en_us-1515",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.456,
+          "word_errors": 1,
+          "reference_words": 9
+        },
+        {
+          "id": "en_us-1613",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.89,
+          "word_errors": 0,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1547",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.679,
+          "word_errors": 5,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1620",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.768,
+          "word_errors": 5,
+          "reference_words": 33
+        },
+        {
+          "id": "en_us-1524",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.866,
+          "word_errors": 0,
+          "reference_words": 37
+        },
+        {
+          "id": "en_us-1519",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.834,
+          "word_errors": 1,
+          "reference_words": 25
+        },
+        {
+          "id": "en_us-1614",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.427,
+          "word_errors": 3,
+          "reference_words": 31
+        },
+        {
+          "id": "en_us-1609",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.772,
+          "word_errors": 5,
+          "reference_words": 20
+        },
+        {
+          "id": "en_us-1541",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.79,
+          "word_errors": 0,
+          "reference_words": 25
+        },
+        {
+          "id": "en_us-1531",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.653,
+          "word_errors": 0,
+          "reference_words": 15
+        },
+        {
+          "id": "en_us-1621",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.643,
+          "word_errors": 1,
+          "reference_words": 14
+        },
+        {
+          "id": "en_us-1543",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.91,
+          "word_errors": 0,
+          "reference_words": 15
+        },
+        {
+          "id": "en_us-1591",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.901,
+          "word_errors": 5,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1613",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.391,
+          "word_errors": 0,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1576",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.878,
+          "word_errors": 0,
+          "reference_words": 18
+        },
+        {
+          "id": "en_us-1635",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.604,
+          "word_errors": 1,
+          "reference_words": 32
+        },
+        {
+          "id": "en_us-1580",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.816,
+          "word_errors": 1,
+          "reference_words": 30
+        },
+        {
+          "id": "en_us-1556",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.215,
+          "word_errors": 4,
+          "reference_words": 28
+        },
+        {
+          "id": "en_us-1517",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.91,
+          "word_errors": 0,
+          "reference_words": 13
+        },
+        {
+          "id": "en_us-1606",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.583,
+          "word_errors": 0,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1564",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.62,
+          "word_errors": 1,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1577",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.983,
+          "word_errors": 0,
+          "reference_words": 14
+        },
+        {
+          "id": "en_us-1520",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.883,
+          "word_errors": 2,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1542",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.674,
+          "word_errors": 1,
+          "reference_words": 24
+        },
+        {
+          "id": "en_us-1537",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.731,
+          "word_errors": 0,
+          "reference_words": 19
+        },
+        {
+          "id": "en_us-1595",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.385,
+          "word_errors": 0,
+          "reference_words": 28
+        },
+        {
+          "id": "en_us-1561",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.86,
+          "word_errors": 0,
+          "reference_words": 14
+        },
+        {
+          "id": "en_us-1603",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.731,
+          "word_errors": 0,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1596",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.575,
+          "word_errors": 3,
+          "reference_words": 15
+        },
+        {
+          "id": "en_us-1618",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.607,
+          "word_errors": 3,
+          "reference_words": 20
+        },
+        {
+          "id": "en_us-1525",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.509,
+          "word_errors": 3,
+          "reference_words": 39
+        },
+        {
+          "id": "en_us-1540",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.937,
+          "word_errors": 0,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1631",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.721,
+          "word_errors": 2,
+          "reference_words": 18
+        },
+        {
+          "id": "en_us-1643",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.544,
+          "word_errors": 3,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1539",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.913,
+          "word_errors": 1,
+          "reference_words": 22
+        },
+        {
+          "id": "en_us-1578",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.411,
+          "word_errors": 3,
+          "reference_words": 10
+        },
+        {
+          "id": "en_us-1624",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.909,
+          "word_errors": 0,
+          "reference_words": 12
+        },
+        {
+          "id": "en_us-1512",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.644,
+          "word_errors": 0,
+          "reference_words": 30
+        },
+        {
+          "id": "en_us-1602",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.214,
+          "word_errors": 4,
+          "reference_words": 24
+        },
+        {
+          "id": "en_us-1639",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.714,
+          "word_errors": 0,
+          "reference_words": 20
+        },
+        {
+          "id": "en_us-1608",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.592,
+          "word_errors": 0,
+          "reference_words": 28
+        },
+        {
+          "id": "en_us-1534",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.907,
+          "word_errors": 0,
+          "reference_words": 18
+        },
+        {
+          "id": "en_us-1590",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.69,
+          "word_errors": 1,
+          "reference_words": 24
+        },
+        {
+          "id": "en_us-1623",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.822,
+          "word_errors": 0,
+          "reference_words": 28
+        },
+        {
+          "id": "en_us-1582",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.469,
+          "word_errors": 3,
+          "reference_words": 13
+        },
+        {
+          "id": "en_us-1543",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.358,
+          "word_errors": 1,
+          "reference_words": 15
+        },
+        {
+          "id": "en_us-1533",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.784,
+          "word_errors": 2,
+          "reference_words": 18
+        },
+        {
+          "id": "en_us-1583",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.621,
+          "word_errors": 0,
+          "reference_words": 32
+        },
+        {
+          "id": "en_us-1653",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.708,
+          "word_errors": 3,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1514",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.747,
+          "word_errors": 0,
+          "reference_words": 30
+        },
+        {
+          "id": "en_us-1634",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.527,
+          "word_errors": 2,
+          "reference_words": 19
+        },
+        {
+          "id": "en_us-1592",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.956,
+          "word_errors": 1,
+          "reference_words": 22
+        },
+        {
+          "id": "en_us-1522",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.963,
+          "word_errors": 0,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1630",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.782,
+          "word_errors": 3,
+          "reference_words": 27
+        },
+        {
+          "id": "en_us-1559",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.862,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1597",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.725,
+          "word_errors": 0,
+          "reference_words": 22
+        },
+        {
+          "id": "en_us-1656",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.959,
+          "word_errors": 0,
+          "reference_words": 14
+        },
+        {
+          "id": "en_us-1558",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.957,
+          "word_errors": 0,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1641",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.15,
+          "word_errors": 2,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1601",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.699,
+          "word_errors": 0,
+          "reference_words": 22
+        },
+        {
+          "id": "en_us-1617",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.699,
+          "word_errors": 3,
+          "reference_words": 35
+        },
+        {
+          "id": "en_us-1535",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.688,
+          "word_errors": 0,
+          "reference_words": 30
+        },
+        {
+          "id": "en_us-1626",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.465,
+          "word_errors": 4,
+          "reference_words": 33
+        },
+        {
+          "id": "en_us-1523",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.803,
+          "word_errors": 1,
+          "reference_words": 19
+        },
+        {
+          "id": "en_us-1533",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.559,
+          "word_errors": 1,
+          "reference_words": 18
+        },
+        {
+          "id": "en_us-1592",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.526,
+          "word_errors": 1,
+          "reference_words": 22
+        },
+        {
+          "id": "en_us-1544",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.87,
+          "word_errors": 0,
+          "reference_words": 27
+        },
+        {
+          "id": "en_us-1580",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.659,
+          "word_errors": 0,
+          "reference_words": 30
+        },
+        {
+          "id": "en_us-1597",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.579,
+          "word_errors": 0,
+          "reference_words": 22
+        },
+        {
+          "id": "en_us-1561",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.544,
+          "word_errors": 0,
+          "reference_words": 14
+        },
+        {
+          "id": "en_us-1617",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.688,
+          "word_errors": 5,
+          "reference_words": 35
+        },
+        {
+          "id": "en_us-1579",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.925,
+          "word_errors": 0,
+          "reference_words": 27
+        },
+        {
+          "id": "en_us-1557",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.597,
+          "word_errors": 1,
+          "reference_words": 23
+        },
+        {
+          "id": "en_us-1612",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.546,
+          "word_errors": 0,
+          "reference_words": 12
+        },
+        {
+          "id": "en_us-1595",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.438,
+          "word_errors": 12,
+          "reference_words": 28
+        },
+        {
+          "id": "en_us-1519",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.844,
+          "word_errors": 0,
+          "reference_words": 25
+        },
+        {
+          "id": "en_us-1618",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.224,
+          "word_errors": 2,
+          "reference_words": 20
+        },
+        {
+          "id": "en_us-1658",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.978,
+          "word_errors": 1,
+          "reference_words": 18
+        },
+        {
+          "id": "en_us-1614",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.489,
+          "word_errors": 2,
+          "reference_words": 31
+        },
+        {
+          "id": "en_us-1562",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.975,
+          "word_errors": 1,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1581",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.575,
+          "word_errors": 2,
+          "reference_words": 14
+        },
+        {
+          "id": "en_us-1626",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.781,
+          "word_errors": 5,
+          "reference_words": 33
+        },
+        {
+          "id": "en_us-1535",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.75,
+          "word_errors": 0,
+          "reference_words": 30
+        },
+        {
+          "id": "en_us-1562",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.967,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1651",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.936,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1538",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.774,
+          "word_errors": 0,
+          "reference_words": 24
+        },
+        {
+          "id": "en_us-1572",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.856,
+          "word_errors": 0,
+          "reference_words": 13
+        },
+        {
+          "id": "en_us-1619",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.942,
+          "word_errors": 0,
+          "reference_words": 19
+        },
+        {
+          "id": "en_us-1599",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.886,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1586",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.348,
+          "word_errors": 1,
+          "reference_words": 28
+        },
+        {
+          "id": "en_us-1582",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.947,
+          "word_errors": 0,
+          "reference_words": 13
+        },
+        {
+          "id": "en_us-1511",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.661,
+          "word_errors": 1,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1616",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.699,
+          "word_errors": 0,
+          "reference_words": 29
+        },
+        {
+          "id": "en_us-1547",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.509,
+          "word_errors": 1,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1571",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.517,
+          "word_errors": 3,
+          "reference_words": 20
+        },
+        {
+          "id": "en_us-1516",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.823,
+          "word_errors": 0,
+          "reference_words": 23
+        },
+        {
+          "id": "en_us-1588",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.955,
+          "word_errors": 0,
+          "reference_words": 18
+        },
+        {
+          "id": "en_us-1560",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.984,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1596",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.591,
+          "word_errors": 2,
+          "reference_words": 15
+        },
+        {
+          "id": "en_us-1599",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.948,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1650",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.917,
+          "word_errors": 0,
+          "reference_words": 19
+        },
+        {
+          "id": "en_us-1593",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.94,
+          "word_errors": 0,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1558",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.954,
+          "word_errors": 0,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1524",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.791,
+          "word_errors": 2,
+          "reference_words": 37
+        },
+        {
+          "id": "en_us-1540",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.663,
+          "word_errors": 3,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1605",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.954,
+          "word_errors": 0,
+          "reference_words": 26
+        },
+        {
+          "id": "en_us-1554",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.338,
+          "word_errors": 3,
+          "reference_words": 8
+        },
+        {
+          "id": "en_us-1547",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.466,
+          "word_errors": 1,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1515",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.667,
+          "word_errors": 1,
+          "reference_words": 9
+        },
+        {
+          "id": "en_us-1554",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.903,
+          "word_errors": 3,
+          "reference_words": 8
+        },
+        {
+          "id": "en_us-1617",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.456,
+          "word_errors": 4,
+          "reference_words": 35
+        },
+        {
+          "id": "en_us-1636",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.777,
+          "word_errors": 0,
+          "reference_words": 11
+        },
+        {
+          "id": "en_us-1510",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.894,
+          "word_errors": 2,
+          "reference_words": 21
+        },
+        {
+          "id": "en_us-1645",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.582,
+          "word_errors": 0,
+          "reference_words": 10
+        },
+        {
+          "id": "en_us-1529",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.532,
+          "word_errors": 3,
+          "reference_words": 22
+        },
+        {
+          "id": "en_us-1643",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.808,
+          "word_errors": 1,
+          "reference_words": 17
+        },
+        {
+          "id": "en_us-1553",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.778,
+          "word_errors": 0,
+          "reference_words": 18
+        },
+        {
+          "id": "en_us-1559",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.741,
+          "word_errors": 0,
+          "reference_words": 16
+        },
+        {
+          "id": "en_us-1571",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.362,
+          "word_errors": 4,
+          "reference_words": 20
+        },
+        {
+          "id": "en_us-1632",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.781,
+          "word_errors": 0,
+          "reference_words": 27
+        },
+        {
+          "id": "en_us-1634",
+          "truth_lang": "en",
+          "language": "en",
+          "min_word_probability": 0.626,
+          "word_errors": 2,
+          "reference_words": 19
+        }
+      ]
+    }
+  }
+}

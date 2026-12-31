@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "title": "opencode-voice: one local voice turn",
+  "views": [
+    {
+      "id": "arch",
+      "type": "architecture",
+      "input": "architecture.json"
+    }
+  ],
+  "steps": [
+    {
+      "view": "arch",
+      "title": "One local voice turn",
+      "body": "A key press starts a turn inside the TypeScript plugin. The local daemon does the listening and the speaking.",
+      "at": 0.0,
+      "duration": 7.4
+    },
+    {
+      "view": "arch",
+      "title": "Keys reach the core",
+      "body": "The TUI key, the pill or /voice calls the shared core. One copy serves both shells.",
+      "at": 7.4,
+      "duration": 7.8,
+      "focus": [
+        "core"
+      ],
+      "trace": {
+        "edges": [
+          "shells~core"
+        ],
+        "action": "trace"
+      }
+    },
+    {
+      "view": "arch",
+      "title": "The core asks the daemon client",
+      "body": "The core keeps the turn state, the drafts and the review. The client owns the transport.",
+      "at": 15.2,
+      "duration": 7.3,
+      "focus": [
+        "client"
+      ],
+      "trace": {
+        "edges": [
+          "core~client"
+        ],
+        "action": "trace"
+      }
+    },
+    {
+      "view": "arch",
+      "title": "The client proves itself",
+      "body": "Each call carries an HMAC proof over port, instance, nonce, method, path and body. The token is never sent.",
+      "at": 22.5,
+      "duration": 9.6,
+      "focus": [
+        "http"
+      ],
+      "trace": {
+        "edges": [
+          "client~http"
+        ],
+        "action": "trace"
+      }
+    },
+    {
+      "view": "arch",
+      "title": "The owner checks the call",
+      "body": "/claim takes voice and cancels the previous owner. A non-owner call gets 409 not_owner.",
+      "at": 32.1,
+      "duration": 7.4,
+      "focus": [
+        "service"
+      ],
+      "trace": {
+        "edges": [
+          "http~service"
+        ],
+        "action": "trace"
+      }
+    },
+    {
+      "view": "arch",
+      "title": "The service owns capture",
+      "body": "Capture opens at 16 kHz and ends on silence with the bundled Silero VAD.",
+      "at": 39.5,
+      "duration": 6.9,
+      "focus": [
+        "audio"
+      ],
+      "trace": {
+        "edges": [
+          "service~audio"
+        ],
+        "action": "trace"
+      }
+    },
+    {
+      "view": "arch",
+      "title": "Text guards drop bad input",
+      "body": "Weak, stock and echo results are dropped. A spoken stop command never becomes a prompt.",
+      "at": 46.4,
+      "duration": 7.3,
+      "focus": [
+        "guards"
+      ],
+      "trace": {
+        "edges": [
+          "service~guards"
+        ],
+        "action": "trace"
+      }
+    },
+    {
+      "view": "arch",
+      "title": "The STT runtime transcribes",
+      "body": "Only configured languages are used. A low word score marks the transcript uncertain.",
+      "at": 53.7,
+      "duration": 7.4,
+      "focus": [
+        "stt"
+      ],
+      "trace": {
+        "edges": [
+          "service~stt"
+        ],
+        "action": "trace"
+      }
+    },
+    {
+      "view": "arch",
+      "title": "Inference runs in a child",
+      "body": "The Phonon sidecar takes a 16 MiB payload cap and a 120 s deadline. A crash stops the core.",
+      "at": 61.1,
+      "duration": 8.8,
+      "focus": [
+        "stt_proc"
+      ],
+      "trace": {
+        "edges": [
+          "stt~stt_proc"
+        ],
+        "action": "trace"
+      }
+    },
+    {
+      "view": "arch",
+      "title": "The TTS runtime synthesizes",
+      "body": "One selected engine runs at a time. Chunks are made one ahead while the previous one plays.",
+      "at": 69.9,
+      "duration": 7.4,
+      "focus": [
+        "tts"
+      ],
+      "trace": {
+        "edges": [
+          "service~tts"
+        ],
+        "action": "trace"
+      }
+    },
+    {
+      "view": "arch",
+      "title": "A killable worker speaks",
+      "body": "A missed deadline kills the worker. A lost worker is fatal and nothing more is played.",
+      "at": 77.3,
+      "duration": 7.4,
+      "focus": [
+        "tts_proc"
+      ],
+      "trace": {
+        "edges": [
+          "tts~tts_proc"
+        ],
+        "action": "trace"
+      }
+    },
+    {
+      "view": "arch",
+      "title": "Settings apply live",
+      "body": "The store validates and saves patches through the typed ConfigHost interface. Startup keys wait for a restart.",
+      "at": 84.7,
+      "duration": 7.7,
+      "focus": [
+        "config"
+      ],
+      "trace": {
+        "edges": [
+          "service~config"
+        ],
+        "action": "trace"
+      }
+    },
+    {
+      "view": "arch",
+      "title": "What stays local",
+      "body": "Audio and transcripts stay in memory. The client proves itself on every call and never sends the token.",
+      "at": 92.4,
+      "duration": 7.2
+    }
+  ]
+}

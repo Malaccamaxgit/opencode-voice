@@ -1,0 +1,98 @@
+fermion-research
+Copyright 2026 Fermion Research
+
+This package (the `fermion` command line, the Phonon speech engines and the Neutrino runtime) is licensed under the
+Apache License, Version 2.0 (full text in the LICENSE file beside this one), except the Phonon Nano engine libraries
+in fermion/_speech/_engine_phonon_nano/ and the Phonon Nano weights they load, which are under the Fermion Community
+License 1.0 (LICENSE-PHONON-NANO.md beside this one, also at fermion/_speech/_engine_phonon_nano/LICENSE.md). That
+licence is free for organisations with under US$1M in revenue and under US$1M in funding, commercial use is registered
+at https://fermionresearch.com/phonon/register, and larger organisations need a commercial licence.
+
+================================================================================
+THIRD-PARTY CODE INCLUDED IN THIS PACKAGE
+================================================================================
+
+fermion/_vendor/qwen3_asr_backend/
+    Copyright 2026 The Qwen team, Alibaba Group, and the HuggingFace Inc. team.
+    Licensed under the Apache License, Version 2.0. Model code for Qwen3-ASR, carried here so that Phonon-1 loads
+    without a matching transformers release.
+
+fermion/_vendor/parakeet_tdt/
+    Copyright 2025 The HuggingFace Inc. team; architecture by NVIDIA (NeMo Parakeet / Fast Conformer).
+    Licensed under the Apache License, Version 2.0. The Parakeet-TDT model classes from transformers
+    (models/parakeet), rendered on plain PyTorch so that Phonon-2 loads where transformers has no ParakeetForTDT
+    for the installed torch (Intel Macs).
+
+fermion/_speech/_engine_phonon_nano/ (statically linked into the Phonon Nano library)
+
+    Zstandard 1.5.7
+    Copyright (c) Meta Platforms, Inc. and affiliates. Used under its BSD 3-clause licence, reproduced in full:
+
+    BSD License
+
+    For Zstandard software
+
+    Copyright (c) Meta Platforms, Inc. and affiliates. All rights reserved.
+
+    Redistribution and use in source and binary forms, with or without modification,
+    are permitted provided that the following conditions are met:
+
+     * Redistributions of source code must retain the above copyright notice, this
+       list of conditions and the following disclaimer.
+
+     * Redistributions in binary form must reproduce the above copyright notice,
+       this list of conditions and the following disclaimer in the documentation
+       and/or other materials provided with the distribution.
+
+     * Neither the name Facebook, nor Meta, nor the names of its contributors may
+       be used to endorse or promote products derived from this software without
+       specific prior written permission.
+
+    THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+    ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+    WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+    DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR
+    ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+    (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+    LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+    ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+    (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+    SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+    LLVM OpenMP runtime (libomp) 23.1.2
+    Copyright the LLVM Project contributors. Licensed under the Apache License, Version 2.0 with LLVM Exceptions.
+    The full licence text is in LICENSE-LLVM-OPENMP.txt beside this file.
+
+================================================================================
+BASE MODELS
+================================================================================
+
+Phonon-2 is derived from NVIDIA's Parakeet TDT 0.6B v3 (nvidia/parakeet-tdt-0.6b-v3).
+    Copyright (c) NVIDIA Corporation. Licensed under the Creative Commons Attribution 4.0 International
+    licence (CC-BY-4.0).
+    https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3
+    https://creativecommons.org/licenses/by/4.0/
+
+The Phonon-1 family (Phonon-1, Phonon-1 Big, Phonon-1 Micro) is derived from Qwen/Qwen3-ASR-0.6B.
+    Licensed under the Apache License, Version 2.0.
+    https://huggingface.co/Qwen/Qwen3-ASR-0.6B
+
+================================================================================
+MODEL WEIGHTS ARE NOT IN THIS PACKAGE
+================================================================================
+
+The command line downloads model weights from their own repositories, each with its own licence and NOTICE:
+
+    FermionResearch/Phonon-2      CC-BY-4.0   derived from nvidia/parakeet-tdt-0.6b-v3 (CC-BY-4.0)
+                                  https://huggingface.co/FermionResearch/Phonon-2/blob/main/NOTICE
+    FermionResearch/Phonon-1      Apache-2.0  built on Qwen/Qwen3-ASR-0.6B (Apache-2.0)
+    FermionResearch/Neutrino-*    see each repository
+
+The native binaries shipped in this package (fermion/bin/, fermion/_speech/_engine_phonon2_cpu/ and the native
+library in fermion/_speech/_engine/) are Fermion Research's own work, licensed with this package under the Apache
+License, Version 2.0.
+
+The Phonon Nano model files and the native library in fermion/_speech/_engine_phonon_nano/ are NOT under the Apache
+License: they are licensed under the Fermion Community License 1.0 (LICENSE-PHONON-NANO.md, also at
+fermion/_speech/_engine_phonon_nano/LICENSE.md), as described at the top of this file. Commercial licences:
+https://fermionresearch.com/deploy

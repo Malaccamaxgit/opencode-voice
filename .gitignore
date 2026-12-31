@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+models/
+*.wav
+*.log
+config.json
+.DS_Store
+node_modules/

@@ -1,0 +1,380 @@
+{
+  "schema_version": 1,
+  "diagram_type": "class",
+  "meta": {
+    "title": "Engine and detector contracts",
+    "locale": "en",
+    "output": "contracts.html",
+    "quality_profile": "showcase",
+    "repository": {
+      "url": "http://opencode-voice.local/opencode-voice",
+      "revision": "7d786f6dbf7ee0c09c0d09042cfa0bdf7873a6a0",
+      "link_mode": "local-only"
+    },
+    "feedback_links": false
+  },
+  "layout": {
+    "mode": "grid"
+  },
+  "types": [
+    {
+      "id": "voice_service",
+      "label": "VoiceService",
+      "kind": "class",
+      "sublabel": "Owns capture, speech and owner state",
+      "attributes": [
+        {
+          "name": "stt",
+          "type": "SttRuntime",
+          "visibility": "private"
+        },
+        {
+          "name": "tts",
+          "type": "TtsRuntime",
+          "visibility": "private"
+        }
+      ],
+      "methods": [
+        {
+          "name": "listen",
+          "parameters": "owner, wake_gate, overrides",
+          "returns": "dict",
+          "visibility": "public"
+        },
+        {
+          "name": "speak",
+          "parameters": "text, language, owner, watch_stop",
+          "returns": "dict",
+          "visibility": "public"
+        },
+        {
+          "name": "claim",
+          "parameters": "owner",
+          "returns": "dict",
+          "visibility": "public"
+        },
+        {
+          "name": "close",
+          "returns": "None",
+          "visibility": "public"
+        }
+      ],
+      "sources": [
+        {
+          "path": "daemon/service.py",
+          "line": 113
+        },
+        {
+          "path": "daemon/service.py",
+          "line": 532
+        },
+        {
+          "path": "daemon/service.py",
+          "line": 944
+        }
+      ]
+    },
+    {
+      "id": "stt_runtime",
+      "label": "SttRuntime",
+      "kind": "class",
+      "sublabel": "Active recognizer behind one result",
+      "methods": [
+        {
+          "name": "transcribe",
+          "parameters": "audio, languages, language",
+          "returns": "SttResult",
+          "visibility": "public"
+        },
+        {
+          "name": "validate_languages",
+          "parameters": "languages",
+          "returns": "None",
+          "visibility": "public"
+        },
+        {
+          "name": "capabilities",
+          "returns": "SttCapabilities",
+          "visibility": "public"
+        },
+        {
+          "name": "reconfigure",
+          "parameters": "config",
+          "returns": "None",
+          "visibility": "public"
+        }
+      ],
+      "sources": [
+        {
+          "path": "daemon/stt/__init__.py",
+          "line": 104
+        }
+      ]
+    },
+    {
+      "id": "recognizer",
+      "label": "SpeechRecognizer",
+      "kind": "interface",
+      "sublabel": "Engine-neutral recognition contract",
+      "methods": [
+        {
+          "name": "load",
+          "returns": "None",
+          "visibility": "public",
+          "abstract": true
+        },
+        {
+          "name": "transcribe",
+          "parameters": "audio, language",
+          "returns": "SttResult",
+          "visibility": "public",
+          "abstract": true
+        },
+        {
+          "name": "capabilities",
+          "returns": "SttCapabilities",
+          "visibility": "public",
+          "abstract": true
+        },
+        {
+          "name": "validate_languages",
+          "parameters": "languages",
+          "returns": "None",
+          "visibility": "public",
+          "abstract": true
+        },
+        {
+          "name": "close",
+          "returns": "None",
+          "visibility": "public",
+          "abstract": true
+        }
+      ],
+      "sources": [
+        {
+          "path": "daemon/stt/types.py",
+          "line": 47
+        },
+        {
+          "path": "daemon/stt/types.py",
+          "line": 64
+        },
+        {
+          "path": "daemon/stt/types.py",
+          "line": 68
+        }
+      ]
+    },
+    {
+      "id": "synthesizer",
+      "label": "SpeechSynthesizer",
+      "kind": "interface",
+      "sublabel": "Engine-neutral synthesis contract",
+      "methods": [
+        {
+          "name": "load",
+          "returns": "None",
+          "visibility": "public",
+          "abstract": true
+        },
+        {
+          "name": "synthesize",
+          "parameters": "text, *, language, voice",
+          "returns": "SynthesisResult",
+          "visibility": "public",
+          "abstract": true
+        },
+        {
+          "name": "describe",
+          "returns": "dict",
+          "visibility": "public",
+          "abstract": true
+        },
+        {
+          "name": "close",
+          "returns": "None",
+          "visibility": "public",
+          "abstract": true
+        }
+      ],
+      "sources": [
+        {
+          "path": "daemon/tts/types.py",
+          "line": 17
+        },
+        {
+          "path": "daemon/tts/types.py",
+          "line": 27
+        }
+      ]
+    },
+    {
+      "id": "tts_runtime",
+      "label": "TtsRuntime",
+      "kind": "class",
+      "sublabel": "One selected engine, no fallback",
+      "methods": [
+        {
+          "name": "synthesize",
+          "parameters": "text, language, voice, speed",
+          "returns": "SynthesisResult",
+          "visibility": "public"
+        },
+        {
+          "name": "reconfigure",
+          "parameters": "config",
+          "returns": "None",
+          "visibility": "public"
+        },
+        {
+          "name": "voices_by_language",
+          "returns": "dict",
+          "visibility": "public"
+        },
+        {
+          "name": "close",
+          "returns": "None",
+          "visibility": "public"
+        }
+      ],
+      "sources": [
+        {
+          "path": "daemon/tts/__init__.py",
+          "line": 127
+        },
+        {
+          "path": "daemon/tts/__init__.py",
+          "line": 242
+        }
+      ]
+    },
+    {
+      "id": "detector",
+      "label": "SpeechDetector",
+      "kind": "interface",
+      "sublabel": "Speech per 32 ms window",
+      "attributes": [
+        {
+          "name": "speech_start",
+          "type": "float",
+          "visibility": "public"
+        },
+        {
+          "name": "speech_continue",
+          "type": "float",
+          "visibility": "public"
+        }
+      ],
+      "methods": [
+        {
+          "name": "__call__",
+          "parameters": "window",
+          "returns": "float",
+          "visibility": "public",
+          "abstract": true
+        }
+      ],
+      "sources": [
+        {
+          "path": "daemon/vad.py",
+          "line": 17
+        },
+        {
+          "path": "daemon/vad.py",
+          "line": 23
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "r-service-stt",
+      "from": "voice_service",
+      "to": "stt_runtime",
+      "kind": "dependency",
+      "label": "transcribes through",
+      "citations": [
+        {
+          "path": "daemon/service.py",
+          "line": 532
+        }
+      ]
+    },
+    {
+      "id": "r-service-tts",
+      "from": "voice_service",
+      "to": "tts_runtime",
+      "kind": "dependency",
+      "label": "speaks through",
+      "citations": [
+        {
+          "path": "daemon/service.py",
+          "line": 944
+        }
+      ]
+    },
+    {
+      "id": "r-service-vad",
+      "from": "voice_service",
+      "to": "detector",
+      "kind": "dependency",
+      "label": "capture uses VAD",
+      "citations": [
+        {
+          "path": "daemon/service.py",
+          "line": 687
+        },
+        {
+          "path": "daemon/audio_io.py",
+          "line": 336
+        }
+      ]
+    },
+    {
+      "id": "r-stt-recognizer",
+      "from": "stt_runtime",
+      "to": "recognizer",
+      "kind": "dependency",
+      "label": "delegates to",
+      "citations": [
+        {
+          "path": "daemon/stt/__init__.py",
+          "line": 104
+        }
+      ]
+    },
+    {
+      "id": "r-tts-synthesizer",
+      "from": "tts_runtime",
+      "to": "synthesizer",
+      "kind": "dependency",
+      "label": "delegates to",
+      "citations": [
+        {
+          "path": "daemon/tts/__init__.py",
+          "line": 127
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "dot": "amber",
+      "title": "Shared policy owns the rules",
+      "items": [
+        "Language choice and confidence thresholds live once, not in each engine.",
+        "Capabilities tell policy what an engine can supply, not engine names.",
+        "An adapter error must never contain input text or audio data."
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "Isolation behind the contract",
+      "items": [
+        "Phonon STT runs in a sidecar. Whisper and TTS run in killable children.",
+        "A lost or timed-out worker is fatal. The next call starts a fresh one.",
+        "One TTS engine runs at a time and has no fallback."
+      ]
+    }
+  ]
+}

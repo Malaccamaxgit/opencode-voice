@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>opencode-voice: local voice for opencode</title>
+<meta name="description" content="Local, hands-free voice interface for opencode on the TUI and OpenCode Desktop. Speak a prompt, hear the final answer, and keep talking. Speech stays on this machine.">
+<meta name="google-site-verification" content="googlebff89d051a4afbcb.html">
+<link rel="canonical" href="https://malaccamaxgit.github.io/opencode-voice/">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1b1f24;
+    --muted: #4a5360;
+    --line: #d5dae1;
+    --link: #0b4f9c;
+    --soft: #f3f5f8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12151a;
+      --fg: #eef1f5;
+      --muted: #b4bcc8;
+      --line: #2c333d;
+      --link: #9cc2ff;
+      --soft: #1b2028;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 17px/1.65 "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 22px 64px; }
+  h1 { font-size: 2.2rem; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 1.3rem; margin: 36px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+  p { margin: 10px 0; }
+  .lead { font-size: 1.15rem; color: var(--muted); margin-bottom: 22px; }
+  a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
+  a:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+  .warning { background: var(--soft); border: 2px solid var(--line); border-left-width: 6px; padding: 14px 18px; }
+  .warning h2 { border: 0; margin: 0 0 6px; padding: 0; font-size: 1.1rem; }
+  .warning p { margin: 6px 0; }
+  ul { padding-left: 22px; }
+  li { margin: 5px 0; }
+  code, pre { font-family: Consolas, "Cascadia Mono", ui-monospace, monospace; font-size: 0.92em; }
+  code { background: var(--soft); padding: 1px 4px; }
+  pre { background: var(--soft); border: 1px solid var(--line); padding: 12px 14px; overflow-x: auto; }
+  pre code { background: none; padding: 0; }
+  footer { margin-top: 44px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.92rem; }
+  video { display: block; width: 100%; height: auto; margin: 14px 0 6px; border: 1px solid var(--line); background: #000; }
+  .caption { color: var(--muted); font-size: 0.92rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>opencode-voice</h1>
+  <p class="lead">Local, hands-free voice interface for opencode on the TUI and OpenCode Desktop. Speak a prompt, hear the
+  final answer, and keep talking. Microphone audio and speech stay on this machine.</p>
+
+  <section class="warning" aria-label="Before you use it">
+    <h2>Before you use it</h2>
+    <p><strong>Speech can trigger real work.</strong> <code>autoSend</code> is on by default, so anything the microphone
+    hears while voice mode listens can become a prompt. Set it to <code>false</code> to review each transcript first.</p>
+    <p><strong>Any voice can answer a permission question.</strong> Voice mode does not know who speaks. Answer on
+    screen when other people are near.</p>
+    <p><strong>Commercial use is not allowed by the Phonon 40m weights.</strong> They are licensed CC BY-NC 4.0.</p>
+  </section>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>One key (<code>F9</code> in the TUI, a Voice pill in Desktop) starts and stops voice mode on the current session.</li>
+    <li>Speak French or English. About 1.2 seconds of silence ends the turn, and the setting is adjustable.</li>
+    <li>Speech recognition runs locally with Phonon-2.5 on CPU by default, with no GPU needed. Optional Whisper
+    can use an NVIDIA GPU or CPU. All speech uses Phonon 40m on CPU with downloaded voices. Pick dedicated
+    per-language models or one multilingual model in Settings. There is no cloud speech key and no fallback
+    text-to-speech engine.</li>
+    <li>Long answers become short spoken prose. The session model can rewrite a final answer for speech so paths
+    and code are explained in natural words.</li>
+    <li>Voice mode stops on a spoken stop command, after 15 minutes without speech, or when Windows locks. The start
+    plays a short tone so you can check the output device.</li>
+    <li>A permission request can be approved by voice only when the voice read the whole request, with every symbol
+    named aloud. Otherwise voice can only deny it, and the answer stays on screen.</li>
+  </ul>
+
+  <h2 id="diagrams-and-narrated-tour">Diagrams and narrated tour</h2>
+  <p>A 100 second narrated tour follows one voice turn, from the key press to the spoken answer. The narration
+  uses the project's own Phonon voice.</p>
+  <video controls preload="metadata" poster="diagrams/archify/voice-turn-poster.png" width="760">
+    <source src="diagrams/archify/voice-turn-narrated.webm" type="video/webm">
+    <a href="diagrams/archify/voice-turn-narrated.webm">Download the narrated tour (WebM)</a>
+  </video>
+  <p class="caption">Interactive diagrams, each with verified source citations:</p>
+  <ul>
+    <li><a href="diagrams/archify/architecture.html">How opencode-voice fits together</a>: the TypeScript plugins, the local daemon and the engine child processes.</li>
+    <li><a href="diagrams/archify/turn.html">One voice turn</a>: claim, listen, session, speak.</li>
+    <li><a href="diagrams/archify/approval.html">Can voice approve a permission?</a>: the fail-closed rule.</li>
+    <li><a href="diagrams/archify/states.html">Voice mode states</a>: off, starting, listening, reviewing, thinking, speaking, paused, error.</li>
+    <li><a href="diagrams/archify/audio-flow.html">Audio in, spoken answer out</a>: capture, recognition, guards, answer, speech.</li>
+    <li><a href="diagrams/archify/contracts.html">Engine and detector contracts</a>: the recognizer, synthesizer and VAD interfaces.</li>
+  </ul>
+
+  <h2>Requirements</h2>
+  <ul>
+    <li>Windows 11. A CPU is enough for the default Phonon speech recognition and speech synthesis. An NVIDIA GPU
+    is optional and only helps Whisper.</li>
+    <li>Python 3.12 through <code>uv</code>, Node.js 22.19 or newer, and a microphone and output device.</li>
+    <li>A gated Hugging Face account with the <code>gradium/phonon-40m-fr</code>, <code>gradium/phonon-40m-en</code> and
+    <code>gradium/phonon-40m-multilingual</code> licenses accepted.</li>
+    <li>opencode 2.6.7 or newer.</li>
+  </ul>
+
+  <h2>Install</h2>
+  <pre><code>git clone https://github.com/Malaccamaxgit/opencode-voice.git C:\path\to\opencode-voice
+powershell -ExecutionPolicy Bypass -File C:\path\to\opencode-voice\scripts\install.ps1 -Test</code></pre>
+  <p>The installer sets up the Python and Node dependencies, downloads about 400 MB of checked Phonon model files,
+  and runs the tests. Whisper and CUDA are opt-in with <code>-WithWhisper</code>. Then register the plugin once in
+  your opencode config. The <a href="https://github.com/Malaccamaxgit/opencode-voice#install">README</a> has the
+  exact lines.</p>
+
+  <h2>Privacy and security</h2>
+  <ul>
+    <li>Microphone audio and synthesized speech exist only in memory. Nothing is written to disk.</li>
+    <li>Logs record counts, device names, durations and states only. They never hold a transcript or an answer.</li>
+    <li>The daemon listens on <code>127.0.0.1</code> only. Both sides prove they know a per-install token, which is
+    never sent and never logged.</li>
+    <li>Prompts still go to the model configured in your opencode session.</li>
+  </ul>
+
+  <footer>
+    <p>
+      <a href="https://github.com/Malaccamaxgit/opencode-voice">Source on GitHub</a> ·
+      <a href="https://github.com/Malaccamaxgit/opencode-voice/blob/main/docs/ARCHITECTURE.md">Architecture</a> ·
+      <a href="https://github.com/Malaccamaxgit/opencode-voice/blob/main/CHANGELOG.md">Changelog</a> ·
+      <a href="https://github.com/Malaccamaxgit/opencode-voice/blob/main/SECURITY.md">Security policy</a>
+    </p>
+    <p>Code under the MIT License. Phonon 40m model weights are CC BY-NC 4.0 and do not allow commercial use.</p>
+  </footer>
+</main>
+</body>
+</html>
