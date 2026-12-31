@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@opencode/plugin": "2.6.7",
-    "@types/node": "24.10.1",
+    "@types/node": "26.6.12",
     "node-domexception": "file:./vendor/node-domexception",
     "typescript": "5.9.3"
   },
