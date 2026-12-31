@@ -1,0 +1,6 @@
+name: "opencode-voice CodeQL configuration"
+
+# docs/diagrams/archify holds generated HTML pages exported by Archify 3.4.0. They bundle the
+# third-party viewer runtime and are not first-party code, so they are excluded from analysis.
+paths-ignore:
+  - docs/diagrams/archify
