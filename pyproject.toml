@@ -45,3 +45,6 @@ markers = [
   "manual: needs a physical audio device or audible confirmation",
   "opencode: sends a real prompt to the configured model and costs money",
 ]
+
+[tool.uv]
+environments = ["sys_platform == 'win32'"]
