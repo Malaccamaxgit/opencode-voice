@@ -29,9 +29,10 @@ labels.
 ## Interactive Archify pages
 
 `archify/` holds six interactive pages exported by Archify 3.4.0 from the candidate JSON sources in
-`archify/src/`. Each page was finalized with verified source citations and `meta.feedback_links: false`, so
-the Archify feedback footer is hidden. The candidate sources pin revision `7d786f6`, the pre-squash commit at
-which the citations were verified. The pages are self-contained and are served by the `docs/` site.
+`archify/src/`. Each page was finalized with verified source citations, `meta.feedback_links: false` (so the
+Archify feedback footer is hidden) and `link_mode: web`. The candidate sources pin commit `ac7cc1f` of
+`https://github.com/Malaccamaxgit/opencode-voice`, so each citation links to the source line on GitHub. The
+pages are self-contained and are served by the `docs/` site.
 
 | Page | Type | Topic | Source |
 |---|---|---|---|
@@ -45,8 +46,7 @@ which the citations were verified. The pages are self-contained and are served b
 
 To change a page, edit its candidate JSON, validate it with `archify validate <type> <candidate.json> --json
 --quality showcase --repo-root <clone>`, and finalize it in the Archify helper container with `--repo-root
-/src --quality showcase`. The video is rendered with `story video` from the timed choreography and muxed with
-`narration.wav` by `ffmpeg`. The helper container and the narration script live in the local archify-lab helper
-repository, whose README has the commands. The pages stay `link_mode: local-only` until the repository is public.
-When it is, set `meta.repository.url` to the GitHub URL, `meta.repository.revision` to a public commit and
-`link_mode` to `web`, then finalize again.
+/src --quality showcase`. Set `meta.repository.revision` to the commit the citations were verified at, and
+update any citation whose line moved. The video is rendered with `story video` from the timed choreography and
+muxed with `narration.wav` by `ffmpeg`. The helper container and the narration script live in the local
+archify-lab helper repository, whose README has the commands.
