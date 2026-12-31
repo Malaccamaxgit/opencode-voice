@@ -7,9 +7,9 @@
     "output": "turn.html",
     "quality_profile": "showcase",
     "repository": {
-      "url": "http://opencode-voice.local/opencode-voice",
-      "revision": "7d786f6dbf7ee0c09c0d09042cfa0bdf7873a6a0",
-      "link_mode": "local-only"
+      "url": "https://github.com/Malaccamaxgit/opencode-voice",
+      "revision": "ac7cc1f01440ae511be5fb604e585f97718d3410",
+      "link_mode": "web"
     },
     "feedback_links": false
   },
@@ -381,7 +381,7 @@
       "citations": [
         {
           "path": "daemon/speech_cleanup.py",
-          "line": 1262
+          "line": 1283
         },
         {
           "path": "daemon/transcripts.py",
