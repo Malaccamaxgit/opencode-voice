@@ -1,0 +1,203 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "Can voice approve this permission?",
+    "locale": "en",
+    "output": "approval.html",
+    "quality_profile": "showcase",
+    "repository": {
+      "url": "http://opencode-voice.local/opencode-voice",
+      "revision": "7d786f6dbf7ee0c09c0d09042cfa0bdf7873a6a0",
+      "link_mode": "local-only"
+    },
+    "feedback_links": false
+  },
+  "layout": {
+    "mode": "auto"
+  },
+  "lanes": [
+    {
+      "id": "voice",
+      "label": "Spoken answer"
+    },
+    {
+      "id": "rules",
+      "label": "Fail-closed rules"
+    },
+    {
+      "id": "outcome",
+      "label": "Outcome"
+    }
+  ],
+  "mainPath": [
+    "hear",
+    "parse",
+    "whole",
+    "allow"
+  ],
+  "nodes": [
+    {
+      "id": "hear",
+      "lane": "voice",
+      "type": "external",
+      "label": "Spoken reply",
+      "sublabel": "yes, no, allow once",
+      "detail": "The dialog is offered only while the host window still shows the prompt (isPermissionPending).",
+      "sources": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 493
+        }
+      ]
+    },
+    {
+      "id": "parse",
+      "lane": "rules",
+      "type": "backend",
+      "label": "Parse the answer",
+      "sublabel": "known words only",
+      "detail": "Every word of the answer must be a known answer word or filler. Unclear, negated or contradictory speech never approves.",
+      "sources": [
+        {
+          "path": "daemon/answers.py",
+          "line": 461
+        },
+        {
+          "path": "daemon/answers.py",
+          "line": 472
+        },
+        {
+          "path": "daemon/answers.py",
+          "line": 485
+        }
+      ]
+    },
+    {
+      "id": "whole",
+      "lane": "rules",
+      "type": "security",
+      "label": "Read-out check",
+      "sublabel": "whole + verbatim",
+      "detail": "Approval needs permissionRequest().whole and verbatim true from /speak. A missing verbatim counts as false.",
+      "sources": [
+        {
+          "path": "gui/voice_prompts.ts",
+          "line": 139
+        },
+        {
+          "path": "gui/voice_core.ts",
+          "line": 941
+        }
+      ]
+    },
+    {
+      "id": "allow",
+      "lane": "outcome",
+      "type": "backend",
+      "label": "Approve once",
+      "sublabel": "never Always allow",
+      "detail": "Voice approval selects Approve once, and never selects Always allow.",
+      "sources": [
+        {
+          "path": "daemon/answers.py",
+          "line": 572
+        }
+      ]
+    },
+    {
+      "id": "deny",
+      "lane": "outcome",
+      "type": "security",
+      "label": "Deny only",
+      "sublabel": "prompt closes",
+      "detail": "When the whole request was not read out, voice offers Deny only.",
+      "sources": [
+        {
+          "path": "gui/voice_prompts.ts",
+          "line": 139
+        }
+      ]
+    },
+    {
+      "id": "screen",
+      "lane": "outcome",
+      "type": "backend",
+      "label": "Leave on screen",
+      "sublabel": "paused until typed",
+      "detail": "The prompt stays on screen and is never asked twice by voice.",
+      "sources": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 493
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-hear-parse",
+      "from": "hear",
+      "to": "parse",
+      "label": "utterance",
+      "variant": "emphasis"
+    },
+    {
+      "id": "e-parse-whole",
+      "from": "parse",
+      "to": "whole",
+      "label": "clear answer",
+      "variant": "emphasis"
+    },
+    {
+      "id": "e-whole-allow",
+      "from": "whole",
+      "to": "allow",
+      "label": "whole + verbatim",
+      "variant": "emphasis"
+    },
+    {
+      "id": "e-parse-deny",
+      "from": "parse",
+      "to": "deny",
+      "label": "clear no",
+      "role": "branch"
+    },
+    {
+      "id": "e-whole-deny",
+      "from": "whole",
+      "to": "deny",
+      "label": "part not read",
+      "variant": "security",
+      "role": "error"
+    },
+    {
+      "id": "e-parse-screen",
+      "from": "parse",
+      "to": "screen",
+      "label": "unclear",
+      "variant": "dashed",
+      "role": "branch"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "amber",
+      "title": "Never approve by default",
+      "items": [
+        "An unclear answer never approves and never picks Always allow.",
+        "A prompt the window already answered is never asked aloud.",
+        "The core waits 800 ms, then asks only if the prompt is still pending."
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "What voice reads out",
+      "items": [
+        "Long, nested or malformed metadata makes the request not whole.",
+        "Voice says More details on screen and offers Deny only.",
+        "The trace records metadata key names, never the values."
+      ]
+    }
+  ]
+}

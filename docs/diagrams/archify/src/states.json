@@ -1,0 +1,371 @@
+{
+  "schema_version": 3,
+  "diagram_type": "lifecycle",
+  "meta": {
+    "title": "Voice mode states",
+    "locale": "en",
+    "output": "states.html",
+    "quality_profile": "showcase",
+    "repository": {
+      "url": "http://opencode-voice.local/opencode-voice",
+      "revision": "7d786f6dbf7ee0c09c0d09042cfa0bdf7873a6a0",
+      "link_mode": "local-only"
+    },
+    "feedback_links": false
+  },
+  "mainPath": [
+    "off",
+    "starting",
+    "listening",
+    "thinking",
+    "speaking"
+  ],
+  "states": [
+    {
+      "id": "off",
+      "type": "start",
+      "label": "Off",
+      "sublabel": "no voice mode",
+      "tag": "idle",
+      "step": "01",
+      "sources": [
+        {
+          "path": "gui/voice_constants.ts",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "id": "starting",
+      "type": "active",
+      "label": "Starting",
+      "sublabel": "session, daemon, models",
+      "tag": "loading",
+      "step": "02",
+      "sources": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 1136
+        },
+        {
+          "path": "gui/voice_client.ts",
+          "line": 177
+        }
+      ]
+    },
+    {
+      "id": "listening",
+      "type": "active",
+      "label": "Listening",
+      "sublabel": "VAD capture",
+      "tag": "capture",
+      "step": "03",
+      "sources": [
+        {
+          "path": "gui/voice_constants.ts",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "id": "reviewing",
+      "type": "decision",
+      "label": "Reviewing",
+      "sublabel": "transcript shown",
+      "tag": "auto-send off",
+      "sources": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 843
+        }
+      ]
+    },
+    {
+      "id": "thinking",
+      "type": "waiting",
+      "label": "Thinking",
+      "sublabel": "prompt sent",
+      "tag": "waiting",
+      "step": "04",
+      "sources": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 921
+        }
+      ]
+    },
+    {
+      "id": "speaking",
+      "type": "active",
+      "label": "Speaking",
+      "sublabel": "answer plays",
+      "tag": "playback",
+      "step": "05",
+      "sources": [
+        {
+          "path": "gui/voice_constants.ts",
+          "line": 13
+        },
+        {
+          "path": "gui/voice_core.ts",
+          "line": 941
+        }
+      ]
+    },
+    {
+      "id": "paused",
+      "type": "waiting",
+      "label": "Paused",
+      "sublabel": "prompt left on screen",
+      "tag": "on screen",
+      "sources": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 493
+        }
+      ]
+    },
+    {
+      "id": "error",
+      "type": "failure",
+      "label": "Error",
+      "sublabel": "failure shown",
+      "tag": "terminal",
+      "sources": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 941
+        }
+      ]
+    }
+  ],
+  "transitions": [
+    {
+      "id": "t-start",
+      "from": "off",
+      "to": "starting",
+      "label": "voice key or pill",
+      "citations": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 1136
+        }
+      ]
+    },
+    {
+      "id": "t-ready",
+      "from": "starting",
+      "to": "listening",
+      "label": "daemon ready",
+      "citations": [
+        {
+          "path": "gui/voice_client.ts",
+          "line": 177
+        },
+        {
+          "path": "gui/voice_core.ts",
+          "line": 941
+        }
+      ]
+    },
+    {
+      "id": "t-send",
+      "from": "listening",
+      "to": "thinking",
+      "label": "prompt accepted",
+      "citations": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 843
+        }
+      ]
+    },
+    {
+      "id": "t-review",
+      "from": "listening",
+      "to": "reviewing",
+      "label": "auto-send is off",
+      "citations": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 843
+        }
+      ]
+    },
+    {
+      "id": "t-review-send",
+      "from": "reviewing",
+      "to": "thinking",
+      "label": "send from review",
+      "citations": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 843
+        }
+      ]
+    },
+    {
+      "id": "t-review-cancel",
+      "from": "reviewing",
+      "to": "listening",
+      "label": "cancel",
+      "citations": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 843
+        }
+      ],
+      "detail": "Cancel from review keeps the edited text as a draft."
+    },
+    {
+      "id": "t-answer",
+      "from": "thinking",
+      "to": "speaking",
+      "label": "final answer",
+      "citations": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 941
+        },
+        {
+          "path": "gui/voice_answer.ts",
+          "line": 25
+        }
+      ]
+    },
+    {
+      "id": "t-done",
+      "from": "speaking",
+      "to": "listening",
+      "label": "answer finished",
+      "citations": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 941
+        }
+      ]
+    },
+    {
+      "id": "t-hush",
+      "from": "speaking",
+      "to": "listening",
+      "label": "stop command, hush",
+      "variant": "dashed",
+      "citations": [
+        {
+          "path": "daemon/transcripts.py",
+          "line": 194
+        }
+      ]
+    },
+    {
+      "id": "t-explicit-stop",
+      "from": "speaking",
+      "to": "off",
+      "label": "explicit stop command",
+      "variant": "security",
+      "detail": "An explicit stop command ends voice mode. A bare stop hushes the answer only.",
+      "citations": [
+        {
+          "path": "daemon/transcripts.py",
+          "line": 194
+        }
+      ]
+    },
+    {
+      "id": "t-pause",
+      "from": "speaking",
+      "to": "paused",
+      "label": "prompt left on screen",
+      "citations": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 493
+        }
+      ]
+    },
+    {
+      "id": "t-resume",
+      "from": "paused",
+      "to": "listening",
+      "label": "prompt answered",
+      "citations": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 493
+        }
+      ]
+    },
+    {
+      "id": "t-off",
+      "from": "listening",
+      "to": "off",
+      "label": "stop, lock or timeout",
+      "detail": "A locked workstation stops voice mode when stopOnLock is true. The idle timer stops it after 15 minutes.",
+      "citations": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 364
+        },
+        {
+          "path": "gui/voice_core.ts",
+          "line": 277
+        }
+      ]
+    },
+    {
+      "id": "t-listen-error",
+      "from": "listening",
+      "to": "error",
+      "label": "listen error",
+      "variant": "security",
+      "citations": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 941
+        }
+      ]
+    },
+    {
+      "id": "t-error-off",
+      "from": "error",
+      "to": "off",
+      "label": "stop or start again",
+      "citations": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 941
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "One loop, explicit waits",
+      "items": [
+        "Paused keeps the prompt on screen. The loop waits there until the screen answers.",
+        "A lock or the 15 minute idle timer stops voice mode from listening.",
+        "An explicit stop command during an answer ends voice mode."
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "A transcript is never lost",
+      "items": [
+        "An unsent transcript stays a draft in the plugin.",
+        "Cancel from review keeps the edited text as a draft.",
+        "A busy session waits in listening and never captures."
+      ]
+    },
+    {
+      "dot": "rose",
+      "title": "When error shows",
+      "items": [
+        "A daemon or model load error while starting moves voice mode to Error.",
+        "A listen error also moves to Error and stops the loop.",
+        "The Error state ends with stop or a new start."
+      ]
+    }
+  ]
+}

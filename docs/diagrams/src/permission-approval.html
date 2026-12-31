@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Can this request be approved by voice? - Flowchart</title>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper:   #f4f7fb;
+      --color-ink:     #1a2744;
+      --color-muted:   #3d4f72;
+      --color-accent:  #1b4f9c;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Geist', system-ui, sans-serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace;
+    }
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 2rem;
+    }
+    .frame { max-width: 1200px; width: 100%; }
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+      margin-bottom: 0.5rem;
+    }
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--color-ink);
+      margin-bottom: 1.5rem;
+    }
+    svg { width: 100%; min-width: 960px; display: block; }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart - opencode-voice</p>
+    <h1>Can this request be approved by voice?</h1>
+
+    <svg viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="permission-approval-title permission-approval-desc">
+      <title id="permission-approval-title">Can this request be approved by voice?</title>
+      <desc id="permission-approval-desc">Flowchart showing that a permission is asked only when the window shows it, approval is offered only when the whole request was read with complete playback, and a clear, non-negated answer is required.</desc>
+      <defs>
+        <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#3d4f72"/></marker>
+        <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1b4f9c"/></marker>
+        <marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1b4f9c"/></marker>
+      </defs>
+
+      <rect width="100%" height="100%" fill="#f4f7fb"/>
+
+      <!-- Arrows first -->
+      <line x1="480" y1="88" x2="480" y2="112" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#arrow)"/>
+      <line x1="580" y1="144" x2="680" y2="144" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#arrow)"/>
+      <line x1="480" y1="176" x2="480" y2="208" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#arrow)"/>
+      <line x1="580" y1="240" x2="680" y2="240" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#arrow)"/>
+      <line x1="480" y1="272" x2="480" y2="304" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#arrow)"/>
+      <line x1="380" y1="336" x2="320" y2="336" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#arrow)"/>
+      <line x1="480" y1="368" x2="480" y2="408" stroke="#1b4f9c" stroke-width="1.4" marker-end="url(#arrow-accent)"/>
+
+      <!-- Arrow labels -->
+      <rect x="618" y="124" width="24" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="630" y="133" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.1em">NO</text>
+
+      <rect x="490" y="184" width="32" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="506" y="193" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.1em">YES</text>
+
+      <rect x="618" y="220" width="24" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="630" y="229" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.1em">NO</text>
+
+      <rect x="490" y="280" width="32" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="506" y="289" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.1em">YES</text>
+
+      <rect x="338" y="316" width="24" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="350" y="325" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.1em">NO</text>
+
+      <rect x="490" y="380" width="32" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="506" y="389" fill="#1b4f9c" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.1em">YES</text>
+
+      <!-- Start -->
+      <rect x="380" y="40" width="200" height="48" rx="20" fill="rgba(26,39,68,0.03)" stroke="rgba(26,39,68,0.30)" stroke-width="1"/>
+      <text x="480" y="68" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Permission request</text>
+
+      <!-- Decision 1 -->
+      <polygon points="480,112 580,144 480,176 380,144" fill="#f4f7fb" stroke="#3d4f72" stroke-width="1"/>
+      <text x="480" y="140" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Window shows it?</text>
+      <text x="480" y="155" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">after the grace period</text>
+
+      <!-- Decision 2 -->
+      <polygon points="480,208 580,240 480,272 380,240" fill="#f4f7fb" stroke="#3d4f72" stroke-width="1"/>
+      <text x="480" y="236" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Read in full,</text>
+      <text x="480" y="252" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">playback whole?</text>
+
+      <!-- Decision 3 -->
+      <polygon points="480,304 580,336 480,368 380,336" fill="#f4f7fb" stroke="#3d4f72" stroke-width="1"/>
+      <text x="480" y="332" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Clear answer,</text>
+      <text x="480" y="348" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">not negated?</text>
+
+      <!-- Outcomes -->
+      <rect x="680" y="120" width="200" height="48" rx="20" fill="rgba(26,39,68,0.03)" stroke="rgba(26,39,68,0.30)" stroke-width="1"/>
+      <text x="780" y="142" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Skip silently</text>
+      <text x="780" y="156" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">auto-accepted or rule</text>
+
+      <rect x="680" y="216" width="200" height="48" rx="20" fill="rgba(26,39,68,0.03)" stroke="rgba(26,39,68,0.30)" stroke-width="1"/>
+      <text x="780" y="238" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Deny only</text>
+      <text x="780" y="252" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">approve on screen</text>
+
+      <rect x="120" y="312" width="200" height="48" rx="20" fill="rgba(26,39,68,0.03)" stroke="rgba(26,39,68,0.30)" stroke-width="1"/>
+      <text x="220" y="334" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Fall back to screen</text>
+      <text x="220" y="348" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">unclear or contradictory</text>
+
+      <rect x="380" y="408" width="200" height="56" rx="24" fill="rgba(27,79,156,0.08)" stroke="#1b4f9c" stroke-width="1"/>
+      <text x="480" y="434" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Approve or deny</text>
+      <text x="480" y="450" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">voice reply is confirmed</text>
+
+      <!-- Legend -->
+      <line x1="40" y1="500" x2="920" y2="500" stroke="rgba(26,39,68,0.10)" stroke-width="0.8"/>
+      <text x="40" y="516" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" letter-spacing="0.18em">LEGEND - SHAPE CARRIES TYPE</text>
+
+      <rect x="40" y="532" width="24" height="12" rx="6" fill="rgba(26,39,68,0.03)" stroke="rgba(26,39,68,0.30)" stroke-width="1"/>
+      <text x="72" y="542" fill="#3d4f72" font-size="8.5" font-family="'Geist', system-ui, sans-serif">Start / outcome (oval)</text>
+
+      <polygon points="288,538 300,532 312,538 300,544" fill="#f4f7fb" stroke="#3d4f72" stroke-width="1"/>
+      <text x="324" y="542" fill="#3d4f72" font-size="8.5" font-family="'Geist', system-ui, sans-serif">Decision (diamond)</text>
+
+      <rect x="464" y="530" width="24" height="16" rx="8" fill="rgba(27,79,156,0.08)" stroke="#1b4f9c" stroke-width="1"/>
+      <text x="496" y="542" fill="#3d4f72" font-size="8.5" font-family="'Geist', system-ui, sans-serif">Approval allowed</text>
+
+      <line x1="632" y1="538" x2="660" y2="538" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#arrow)"/>
+      <text x="668" y="542" fill="#3d4f72" font-size="8.5" font-family="'Geist', system-ui, sans-serif">Branch</text>
+    </svg>
+  </div>
+</body>
+</html>

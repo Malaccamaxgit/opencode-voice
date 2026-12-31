@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Which check should I run? - Flowchart</title>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper:   #f4f7fb;
+      --color-ink:     #1a2744;
+      --color-muted:   #3d4f72;
+      --color-accent:  #1b4f9c;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Geist', system-ui, sans-serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace;
+    }
+    body {
+      font-family: var(--font-sans);
+      background: var(--color-paper);
+      color: var(--color-ink);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 2rem;
+    }
+    .frame { max-width: 1200px; width: 100%; }
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--color-muted);
+      margin-bottom: 0.5rem;
+    }
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: var(--color-ink);
+      margin-bottom: 1.5rem;
+    }
+    svg { width: 100%; min-width: 960px; display: block; }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Flowchart - opencode-voice</p>
+    <h1>Which check should I run?</h1>
+
+    <svg viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="check-gate-title check-gate-desc">
+      <title id="check-gate-title">Which check should I run?</title>
+      <desc id="check-gate-desc">Flowchart for contributors: always run the standard check script, add local model tests for audio or model changes, and run the paid integration check only when the author accepts the cost.</desc>
+      <defs>
+        <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#3d4f72"/></marker>
+        <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1b4f9c"/></marker>
+        <marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1b4f9c"/></marker>
+      </defs>
+
+      <rect width="100%" height="100%" fill="#f4f7fb"/>
+
+      <!-- Arrows first -->
+      <line x1="480" y1="88" x2="480" y2="112" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#arrow)"/>
+      <line x1="480" y1="168" x2="480" y2="192" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#arrow)"/>
+      <line x1="600" y1="224" x2="680" y2="224" stroke="#1b4f9c" stroke-width="1.4" marker-end="url(#arrow-accent)"/>
+      <line x1="480" y1="256" x2="480" y2="288" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#arrow)"/>
+      <line x1="480" y1="344" x2="480" y2="376" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#arrow)"/>
+      <line x1="360" y1="408" x2="280" y2="408" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#arrow)"/>
+      <line x1="480" y1="440" x2="480" y2="472" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#arrow)"/>
+      <line x1="600" y1="500" x2="680" y2="500" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#arrow)"/>
+
+      <!-- Arrow labels -->
+      <rect x="628" y="204" width="24" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="640" y="213" fill="#1b4f9c" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.1em">NO</text>
+
+      <rect x="490" y="264" width="32" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="506" y="273" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.1em">YES</text>
+
+      <rect x="308" y="388" width="24" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="320" y="397" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.1em">NO</text>
+
+      <rect x="490" y="448" width="32" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="506" y="457" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.1em">YES</text>
+
+      <rect x="610" y="480" width="40" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="630" y="489" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.1em">DONE</text>
+
+      <!-- Start -->
+      <rect x="380" y="40" width="200" height="48" rx="20" fill="rgba(26,39,68,0.03)" stroke="rgba(26,39,68,0.30)" stroke-width="1"/>
+      <text x="480" y="68" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Change ready</text>
+
+      <!-- Step: standard gate -->
+      <rect x="360" y="112" width="240" height="56" rx="6" fill="#f4f7fb"/>
+      <rect x="360" y="112" width="240" height="56" rx="6" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <text x="480" y="134" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Run scripts\check.ps1</text>
+      <text x="480" y="150" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">unit · ruff · tsc · JS · diff</text>
+
+      <!-- Decision 1 -->
+      <polygon points="480,192 600,224 480,256 360,224" fill="#f4f7fb" stroke="#3d4f72" stroke-width="1"/>
+      <text x="480" y="228" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Audio or model change?</text>
+
+      <!-- Step: local model tests -->
+      <rect x="360" y="288" width="240" height="56" rx="6" fill="#f4f7fb"/>
+      <rect x="360" y="288" width="240" height="56" rx="6" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <text x="480" y="310" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Run local model tests</text>
+      <text x="480" y="326" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">pytest -m integration · no mic</text>
+
+      <!-- Decision 2 -->
+      <polygon points="480,376 600,408 480,440 360,408" fill="#f4f7fb" stroke="#3d4f72" stroke-width="1"/>
+      <text x="480" y="412" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Accept paid prompt?</text>
+
+      <!-- Step: paid integration -->
+      <rect x="360" y="472" width="240" height="56" rx="6" fill="#f4f7fb"/>
+      <rect x="360" y="472" width="240" height="56" rx="6" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <text x="480" y="494" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Run check.ps1 -Integration</text>
+      <text x="480" y="510" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">test_opencode_contract · live model</text>
+
+      <!-- Outcomes -->
+      <rect x="680" y="200" width="200" height="48" rx="20" fill="rgba(27,79,156,0.08)" stroke="#1b4f9c" stroke-width="1"/>
+      <text x="780" y="222" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Standard gate is enough</text>
+      <text x="780" y="236" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">no extra gate needed</text>
+
+      <rect x="80" y="384" width="200" height="48" rx="20" fill="rgba(26,39,68,0.03)" stroke="rgba(26,39,68,0.30)" stroke-width="1"/>
+      <text x="180" y="406" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Skip the paid check</text>
+      <text x="180" y="420" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">note it in the pull request</text>
+
+      <rect x="680" y="476" width="200" height="48" rx="20" fill="rgba(26,39,68,0.03)" stroke="rgba(26,39,68,0.30)" stroke-width="1"/>
+      <text x="780" y="498" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Paid contract checked</text>
+      <text x="780" y="512" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">real prompt sent once</text>
+
+      <!-- Legend -->
+      <line x1="40" y1="540" x2="920" y2="540" stroke="rgba(26,39,68,0.10)" stroke-width="0.8"/>
+      <text x="40" y="554" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" letter-spacing="0.18em">LEGEND - SHAPE CARRIES TYPE</text>
+
+      <rect x="40" y="570" width="24" height="12" rx="6" fill="rgba(26,39,68,0.03)" stroke="rgba(26,39,68,0.30)" stroke-width="1"/>
+      <text x="72" y="580" fill="#3d4f72" font-size="8.5" font-family="'Geist', system-ui, sans-serif">Start / outcome (oval)</text>
+
+      <rect x="240" y="568" width="24" height="12" rx="2" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <text x="272" y="580" fill="#3d4f72" font-size="8.5" font-family="'Geist', system-ui, sans-serif">Step (rectangle)</text>
+
+      <polygon points="474,574 486,568 498,574 486,580" fill="#f4f7fb" stroke="#3d4f72" stroke-width="1"/>
+      <text x="510" y="580" fill="#3d4f72" font-size="8.5" font-family="'Geist', system-ui, sans-serif">Decision (diamond)</text>
+
+      <rect x="704" y="566" width="24" height="16" rx="8" fill="rgba(27,79,156,0.08)" stroke="#1b4f9c" stroke-width="1"/>
+      <text x="736" y="580" fill="#3d4f72" font-size="8.5" font-family="'Geist', system-ui, sans-serif">Common outcome</text>
+    </svg>
+  </div>
+</body>
+</html>

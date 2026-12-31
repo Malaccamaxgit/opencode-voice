@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="960" height="600" viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="voice-turn-title voice-turn-desc" id="voice-turn-root">
+      <title id="voice-turn-title">One voice turn</title>
+      <desc id="voice-turn-desc">Sequence diagram of one voice turn: the plugin core claims and listens on the local daemon, sends the transcript to the session, speaks the final answer, and returns to listening.</desc>
+      <defs>
+      <style>#voice-turn-root { --color-paper:   #f4f7fb;
+      --color-ink:     #1a2744;
+      --color-muted:   #3d4f72;
+      --color-accent:  #1b4f9c;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Geist', system-ui, sans-serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace; }
+      #voice-turn-root { font-family: var(--font-sans); color: var(--color-ink); }</style>
+        <marker id="voice-turn-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#3d4f72"/></marker>
+        <marker id="voice-turn-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1b4f9c"/></marker>
+        <marker id="voice-turn-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1b4f9c"/></marker>
+      </defs>
+
+      <rect width="100%" height="100%" fill="#f4f7fb"/>
+
+      <!-- Lifelines -->
+      <line x1="112" y1="112" x2="112" y2="520" stroke="#1a2744" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.22"/>
+      <line x1="336" y1="112" x2="336" y2="520" stroke="#1a2744" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.22"/>
+      <line x1="560" y1="112" x2="560" y2="520" stroke="#1a2744" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.22"/>
+      <line x1="800" y1="112" x2="800" y2="520" stroke="#1a2744" stroke-width="1" stroke-dasharray="3,3" stroke-opacity="0.22"/>
+
+      <!-- Messages, top to bottom -->
+      <line x1="112" y1="152" x2="336" y2="152" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#voice-turn-arrow)"/>
+      <line x1="336" y1="196" x2="800" y2="196" stroke="#1b4f9c" stroke-width="1.2" marker-end="url(#voice-turn-arrow-link)"/>
+      <line x1="336" y1="240" x2="800" y2="240" stroke="#1b4f9c" stroke-width="1.2" marker-end="url(#voice-turn-arrow-link)"/>
+      <line x1="800" y1="284" x2="336" y2="284" stroke="#3d4f72" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#voice-turn-arrow)"/>
+      <line x1="336" y1="328" x2="560" y2="328" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#voice-turn-arrow)"/>
+      <line x1="560" y1="372" x2="336" y2="372" stroke="#1b4f9c" stroke-width="1.4" marker-end="url(#voice-turn-arrow-accent)"/>
+      <line x1="336" y1="416" x2="800" y2="416" stroke="#1b4f9c" stroke-width="1.2" marker-end="url(#voice-turn-arrow-link)"/>
+      <line x1="800" y1="460" x2="336" y2="460" stroke="#3d4f72" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#voice-turn-arrow)"/>
+      <line x1="336" y1="504" x2="112" y2="504" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#voice-turn-arrow)"/>
+
+      <!-- Message labels on paper masks -->
+      <rect x="188" y="132" width="72" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="224" y="141" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">START VOICE</text>
+
+      <rect x="532" y="176" width="72" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="568" y="185" fill="#1b4f9c" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">POST /CLAIM</text>
+
+      <rect x="530" y="220" width="76" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="568" y="229" fill="#1b4f9c" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">POST /LISTEN</text>
+
+      <rect x="534" y="264" width="68" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="568" y="273" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">TRANSCRIPT</text>
+
+      <rect x="412" y="308" width="72" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="448" y="317" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">SEND PROMPT</text>
+
+      <rect x="410" y="352" width="76" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="448" y="361" fill="#1b4f9c" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">FINAL ANSWER</text>
+
+      <rect x="532" y="396" width="72" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="568" y="405" fill="#1b4f9c" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">POST /SPEAK</text>
+
+      <rect x="528" y="440" width="80" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="568" y="449" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">SPEAK RESULT</text>
+
+      <rect x="186" y="484" width="76" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="224" y="493" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">LISTEN AGAIN</text>
+
+      <!-- Actors -->
+      <rect x="40" y="56" width="144" height="56" rx="6" fill="#f4f7fb"/>
+      <rect x="40" y="56" width="144" height="56" rx="6" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <rect x="48" y="64" width="32" height="12" rx="2" fill="none" stroke="#3d4f72" stroke-width="0.8" stroke-opacity="0.40"/>
+      <text x="64" y="73" fill="#3d4f72" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">USER</text>
+      <text x="112" y="92" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">User</text>
+      <text x="112" y="106" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">speaks or types</text>
+
+      <rect x="264" y="56" width="144" height="56" rx="6" fill="#f4f7fb"/>
+      <rect x="264" y="56" width="144" height="56" rx="6" fill="#1b4f9c" stroke="#1b4f9c" stroke-width="1" fill-opacity="0.08"/>
+      <rect x="272" y="64" width="32" height="12" rx="2" fill="none" stroke="#1b4f9c" stroke-width="0.8" stroke-opacity="0.50"/>
+      <text x="288" y="73" fill="#1b4f9c" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">CORE</text>
+      <text x="336" y="92" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Plugin core</text>
+      <text x="336" y="106" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">voice_core.ts</text>
+
+      <rect x="488" y="56" width="144" height="56" rx="6" fill="#f4f7fb"/>
+      <rect x="488" y="56" width="144" height="56" rx="6" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <rect x="496" y="64" width="56" height="12" rx="2" fill="none" stroke="#3d4f72" stroke-width="0.8" stroke-opacity="0.40"/>
+      <text x="524" y="73" fill="#3d4f72" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">OPENCODE</text>
+      <text x="560" y="92" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Session</text>
+      <text x="560" y="106" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">model + events</text>
+
+      <rect x="728" y="56" width="144" height="56" rx="6" fill="#f4f7fb"/>
+      <rect x="728" y="56" width="144" height="56" rx="6" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <rect x="736" y="64" width="40" height="12" rx="2" fill="none" stroke="#3d4f72" stroke-width="0.8" stroke-opacity="0.40"/>
+      <text x="756" y="73" fill="#3d4f72" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">LOCAL</text>
+      <text x="800" y="92" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Local daemon</text>
+      <text x="800" y="106" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">pythonw · loopback</text>
+
+      <!-- Legend -->
+      <line x1="40" y1="536" x2="920" y2="536" stroke="#1a2744" stroke-width="0.8" stroke-opacity="0.10"/>
+      <text x="40" y="552" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" letter-spacing="0.18em">LEGEND</text>
+
+      <line x1="40" y1="574" x2="68" y2="574" stroke="#1b4f9c" stroke-width="1.2" marker-end="url(#voice-turn-arrow-link)"/>
+      <text x="76" y="578" fill="#3d4f72" font-size="8.5" font-family="'Geist', system-ui, sans-serif">Signed daemon call</text>
+
+      <line x1="256" y1="574" x2="284" y2="574" stroke="#3d4f72" stroke-width="1.2" stroke-dasharray="5,4" marker-end="url(#voice-turn-arrow)"/>
+      <text x="292" y="578" fill="#3d4f72" font-size="8.5" font-family="'Geist', system-ui, sans-serif">Reply</text>
+
+      <line x1="384" y1="574" x2="412" y2="574" stroke="#1b4f9c" stroke-width="1.4" marker-end="url(#voice-turn-arrow-accent)"/>
+      <text x="420" y="578" fill="#3d4f72" font-size="8.5" font-family="'Geist', system-ui, sans-serif">Final answer</text>
+
+      <line x1="552" y1="574" x2="580" y2="574" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#voice-turn-arrow)"/>
+      <text x="588" y="578" fill="#3d4f72" font-size="8.5" font-family="'Geist', system-ui, sans-serif">Host call or user action</text>
+    </svg>

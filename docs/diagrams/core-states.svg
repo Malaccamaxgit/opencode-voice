@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="960" height="600" viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="core-states-title core-states-desc" id="core-states-root">
+      <title id="core-states-title">Core states of voice mode</title>
+      <desc id="core-states-desc">State machine showing the shared core moving from off through starting and listening into thinking and speaking, with reviewing and paused branches and an error state.</desc>
+      <defs>
+      <style>#core-states-root { --color-paper:   #f4f7fb;
+      --color-ink:     #1a2744;
+      --color-muted:   #3d4f72;
+      --color-accent:  #1b4f9c;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Geist', system-ui, sans-serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace; }
+      #core-states-root { font-family: var(--font-sans); color: var(--color-ink); }</style>
+        <marker id="core-states-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#3d4f72"/></marker>
+        <marker id="core-states-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1b4f9c"/></marker>
+        <marker id="core-states-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1b4f9c"/></marker>
+      </defs>
+
+      <rect width="100%" height="100%" fill="#f4f7fb"/>
+
+      <!-- Transitions first -->
+      <line x1="168" y1="192" x2="240" y2="192" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#core-states-arrow)"/>
+      <line x1="352" y1="192" x2="424" y2="192" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#core-states-arrow)"/>
+      <line x1="536" y1="192" x2="608" y2="192" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#core-states-arrow)"/>
+      <line x1="720" y1="192" x2="792" y2="192" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#core-states-arrow)"/>
+
+      <!-- Spoken loop: speaking returns to listening above the top row -->
+      <path d="M 848 160 V 124 Q 848 116 840 116 H 488 Q 480 116 480 124 V 160" fill="none" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#core-states-arrow)"/>
+
+      <!-- listening to reviewing -->
+      <line x1="480" y1="224" x2="480" y2="320" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#core-states-arrow)"/>
+
+      <!-- reviewing to thinking: right edge, turn up into thinking bottom -->
+      <path d="M 536 344 H 640 Q 648 344 648 336 V 224" fill="none" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#core-states-arrow)"/>
+
+      <!-- speaking to paused -->
+      <line x1="848" y1="224" x2="848" y2="320" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#core-states-arrow)"/>
+
+      <!-- paused to thinking: left edge, turn up into thinking bottom -->
+      <path d="M 792 344 H 688 Q 680 344 680 336 V 224" fill="none" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#core-states-arrow)"/>
+
+      <!-- Transition labels on paper masks -->
+      <rect x="184" y="172" width="40" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="204" y="181" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">START</text>
+
+      <rect x="368" y="172" width="40" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="388" y="181" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">READY</text>
+
+      <rect x="554" y="172" width="36" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="572" y="181" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">SENT</text>
+
+      <rect x="732" y="172" width="48" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="756" y="181" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">ANSWER</text>
+
+      <rect x="640" y="96" width="48" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="664" y="105" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">SPOKEN</text>
+
+      <rect x="490" y="252" width="48" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="514" y="261" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">REVIEW</text>
+
+      <rect x="602" y="276" width="36" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="620" y="285" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">SENT</text>
+
+      <rect x="858" y="262" width="52" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="884" y="271" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">PROMPT</text>
+
+      <rect x="708" y="324" width="56" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="736" y="333" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">ANSWERED</text>
+
+      <!-- State: off -->
+      <rect x="56" y="160" width="112" height="64" rx="8" fill="#f4f7fb"/>
+      <rect x="56" y="160" width="112" height="64" rx="8" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <rect x="64" y="166" width="36" height="12" rx="2" fill="none" stroke="#3d4f72" stroke-width="0.8" stroke-opacity="0.40"/>
+      <text x="82" y="175" fill="#3d4f72" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+      <text x="112" y="198" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">off</text>
+      <text x="112" y="214" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">released</text>
+
+      <!-- State: starting -->
+      <rect x="240" y="160" width="112" height="64" rx="8" fill="#f4f7fb"/>
+      <rect x="240" y="160" width="112" height="64" rx="8" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <rect x="248" y="166" width="36" height="12" rx="2" fill="none" stroke="#3d4f72" stroke-width="0.8" stroke-opacity="0.40"/>
+      <text x="266" y="175" fill="#3d4f72" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+      <text x="296" y="198" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">starting</text>
+      <text x="296" y="214" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">session + models</text>
+
+      <!-- State: listening -->
+      <rect x="424" y="160" width="112" height="64" rx="8" fill="#f4f7fb"/>
+      <rect x="424" y="160" width="112" height="64" rx="8" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <rect x="432" y="166" width="36" height="12" rx="2" fill="none" stroke="#3d4f72" stroke-width="0.8" stroke-opacity="0.40"/>
+      <text x="450" y="175" fill="#3d4f72" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+      <text x="480" y="198" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">listening</text>
+      <text x="480" y="214" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">capture on</text>
+
+      <!-- State: thinking -->
+      <rect x="608" y="160" width="112" height="64" rx="8" fill="#f4f7fb"/>
+      <rect x="608" y="160" width="112" height="64" rx="8" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <rect x="616" y="166" width="36" height="12" rx="2" fill="none" stroke="#3d4f72" stroke-width="0.8" stroke-opacity="0.40"/>
+      <text x="634" y="175" fill="#3d4f72" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+      <text x="664" y="198" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">thinking</text>
+      <text x="664" y="214" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">turn running</text>
+
+      <!-- State: speaking -->
+      <rect x="792" y="160" width="112" height="64" rx="8" fill="#f4f7fb"/>
+      <rect x="792" y="160" width="112" height="64" rx="8" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <rect x="800" y="166" width="36" height="12" rx="2" fill="none" stroke="#3d4f72" stroke-width="0.8" stroke-opacity="0.40"/>
+      <text x="818" y="175" fill="#3d4f72" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+      <text x="848" y="198" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">speaking</text>
+      <text x="848" y="214" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">answer aloud</text>
+
+      <!-- State: reviewing -->
+      <rect x="424" y="320" width="112" height="64" rx="8" fill="#f4f7fb"/>
+      <rect x="424" y="320" width="112" height="64" rx="8" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <rect x="432" y="326" width="36" height="12" rx="2" fill="none" stroke="#3d4f72" stroke-width="0.8" stroke-opacity="0.40"/>
+      <text x="450" y="335" fill="#3d4f72" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+      <text x="480" y="358" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">reviewing</text>
+      <text x="480" y="374" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">draft or review</text>
+
+      <!-- State: paused -->
+      <rect x="792" y="320" width="112" height="64" rx="8" fill="#f4f7fb"/>
+      <rect x="792" y="320" width="112" height="64" rx="8" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <rect x="800" y="326" width="36" height="12" rx="2" fill="none" stroke="#3d4f72" stroke-width="0.8" stroke-opacity="0.40"/>
+      <text x="818" y="335" fill="#3d4f72" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+      <text x="848" y="358" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">paused</text>
+      <text x="848" y="374" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">prompt on screen</text>
+
+      <!-- State: error (focal) -->
+      <rect x="240" y="320" width="112" height="64" rx="8" fill="#f4f7fb"/>
+      <rect x="240" y="320" width="112" height="64" rx="8" fill="#1b4f9c" stroke="#1b4f9c" stroke-width="1" fill-opacity="0.08"/>
+      <rect x="248" y="326" width="36" height="12" rx="2" fill="none" stroke="#1b4f9c" stroke-width="0.8" stroke-opacity="0.50"/>
+      <text x="266" y="335" fill="#1b4f9c" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">STATE</text>
+      <text x="296" y="358" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">error</text>
+      <text x="296" y="374" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">fail(reason)</text>
+
+      <!-- Legend -->
+      <line x1="40" y1="440" x2="920" y2="440" stroke="#1a2744" stroke-width="0.8" stroke-opacity="0.10"/>
+      <text x="40" y="458" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" letter-spacing="0.18em">LEGEND</text>
+
+      <rect x="40" y="474" width="14" height="10" rx="2" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <text x="60" y="483" fill="#3d4f72" font-size="8.5" font-family="'Geist', system-ui, sans-serif">Core state</text>
+
+      <line x1="208" y1="479" x2="236" y2="479" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#core-states-arrow)"/>
+      <text x="244" y="483" fill="#3d4f72" font-size="8.5" font-family="'Geist', system-ui, sans-serif">Transition</text>
+
+      <rect x="364" y="474" width="14" height="10" rx="2" fill="#1b4f9c" stroke="#1b4f9c" stroke-width="1" fill-opacity="0.08"/>
+      <text x="384" y="483" fill="#3d4f72" font-size="8.5" font-family="'Geist', system-ui, sans-serif">Fault state</text>
+
+      <text x="40" y="514" fill="#4a6285" font-size="8.5" font-family="'Geist', system-ui, sans-serif">From any state, stop, lock, timeout or takeover returns to off. A failure enters error.</text>
+    </svg>

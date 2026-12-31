@@ -1,0 +1,8 @@
+#:schema ../../node_modules/@opencode/plugin/gui-experimental/plugin.schema.json
+id = "opencode-voice"
+name = "OpenCode Voice"
+version = "0.9.0"
+contract = "1.22"
+description = "Local voice interface for OpenCode Desktop: hands-free voice mode, spoken replies, dictation and voice settings"
+entry = "init.ts"
+capabilities = ["network", "process", "server-write"]

@@ -1,0 +1,365 @@
+{
+  "schema_version": 1,
+  "diagram_type": "dataflow",
+  "meta": {
+    "title": "Audio in, spoken answer out",
+    "locale": "en",
+    "output": "audio-flow.html",
+    "quality_profile": "showcase",
+    "repository": {
+      "url": "http://opencode-voice.local/opencode-voice",
+      "revision": "7d786f6dbf7ee0c09c0d09042cfa0bdf7873a6a0",
+      "link_mode": "local-only"
+    },
+    "feedback_links": false
+  },
+  "stages": [
+    {
+      "label": "Capture"
+    },
+    {
+      "label": "Recognize"
+    },
+    {
+      "label": "Guard"
+    },
+    {
+      "label": "Answer"
+    },
+    {
+      "label": "Speak"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "mic",
+      "type": "external",
+      "label": "Microphone",
+      "sublabel": "16 kHz capture",
+      "stage": 0,
+      "tag": "in memory",
+      "sources": [
+        {
+          "path": "daemon/audio_io.py",
+          "line": 298
+        }
+      ]
+    },
+    {
+      "id": "vad",
+      "type": "backend",
+      "label": "Silero VAD",
+      "sublabel": "ends on silence",
+      "stage": 0,
+      "tag": "32 ms windows",
+      "sources": [
+        {
+          "path": "daemon/vad.py",
+          "line": 60
+        },
+        {
+          "path": "daemon/audio_io.py",
+          "line": 336
+        }
+      ]
+    },
+    {
+      "id": "sidecar",
+      "type": "backend",
+      "label": "STT sidecar",
+      "sublabel": "Phonon CPU",
+      "stage": 1,
+      "tag": "120 s cap",
+      "sources": [
+        {
+          "path": "daemon/stt/phonon.py",
+          "line": 358
+        },
+        {
+          "path": "daemon/stt/phonon_worker.py",
+          "line": 307
+        }
+      ]
+    },
+    {
+      "id": "guard",
+      "type": "security",
+      "label": "Transcript guard",
+      "sublabel": "weak, stock, echo",
+      "stage": 2,
+      "tag": "drops",
+      "sources": [
+        {
+          "path": "daemon/transcripts.py",
+          "line": 38
+        },
+        {
+          "path": "daemon/transcripts.py",
+          "line": 69
+        }
+      ]
+    },
+    {
+      "id": "stop",
+      "type": "security",
+      "label": "Stop command",
+      "sublabel": "hush or leave",
+      "stage": 2,
+      "tag": "explicit",
+      "sources": [
+        {
+          "path": "daemon/transcripts.py",
+          "line": 194
+        }
+      ]
+    },
+    {
+      "id": "session",
+      "type": "external",
+      "label": "opencode session",
+      "sublabel": "prompt + answer",
+      "stage": 3,
+      "tag": "final answer",
+      "sources": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 921
+        },
+        {
+          "path": "gui/voice_core.ts",
+          "line": 843
+        }
+      ]
+    },
+    {
+      "id": "cleanup",
+      "type": "backend",
+      "label": "Speech cleanup",
+      "sublabel": "Markdown to words",
+      "stage": 4,
+      "tag": "paths kept",
+      "sources": [
+        {
+          "path": "daemon/speech_cleanup.py",
+          "line": 1165
+        },
+        {
+          "path": "daemon/speech_split.py",
+          "line": 31
+        }
+      ]
+    },
+    {
+      "id": "worker",
+      "type": "backend",
+      "label": "TTS worker",
+      "sublabel": "Phonon 40m",
+      "stage": 4,
+      "tag": "60 s cap",
+      "sources": [
+        {
+          "path": "daemon/tts/phonon.py",
+          "line": 61
+        },
+        {
+          "path": "daemon/inference_worker.py",
+          "line": 404
+        }
+      ]
+    },
+    {
+      "id": "play",
+      "type": "backend",
+      "label": "Playback",
+      "sublabel": "PortAudio output",
+      "stage": 4,
+      "tag": "hush stops it",
+      "sources": [
+        {
+          "path": "daemon/audio_io.py",
+          "line": 504
+        },
+        {
+          "path": "daemon/service.py",
+          "line": 1160
+        }
+      ]
+    }
+  ],
+  "flows": [
+    {
+      "id": "f-mic-vad",
+      "from": "mic",
+      "to": "vad",
+      "label": "PCM windows",
+      "classification": "16 kHz mono",
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "daemon/audio_io.py",
+          "line": 298
+        },
+        {
+          "path": "daemon/vad.py",
+          "line": 60
+        }
+      ]
+    },
+    {
+      "id": "f-vad-stt",
+      "from": "vad",
+      "to": "sidecar",
+      "label": "utterance audio",
+      "classification": "in memory",
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "daemon/audio_io.py",
+          "line": 298
+        },
+        {
+          "path": "daemon/stt/phonon_worker.py",
+          "line": 307
+        }
+      ]
+    },
+    {
+      "id": "f-stt-guard",
+      "from": "sidecar",
+      "to": "guard",
+      "label": "text + score",
+      "classification": "SttResult",
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "daemon/transcripts.py",
+          "line": 38
+        },
+        {
+          "path": "daemon/stt/confidence.py",
+          "line": 20
+        }
+      ]
+    },
+    {
+      "id": "f-guard-stop",
+      "from": "guard",
+      "to": "stop",
+      "label": "transcript",
+      "classification": "stop check",
+      "variant": "dashed",
+      "citations": [
+        {
+          "path": "daemon/transcripts.py",
+          "line": 194
+        }
+      ]
+    },
+    {
+      "id": "f-guard-prompt",
+      "from": "guard",
+      "to": "session",
+      "label": "guarded prompt",
+      "classification": "review or send",
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "gui/voice_core.ts",
+          "line": 843
+        }
+      ]
+    },
+    {
+      "id": "f-answer",
+      "from": "session",
+      "to": "cleanup",
+      "label": "final answer",
+      "classification": "never questions",
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "daemon/speech_cleanup.py",
+          "line": 1165
+        },
+        {
+          "path": "gui/voice_core.ts",
+          "line": 941
+        }
+      ]
+    },
+    {
+      "id": "f-chunks",
+      "from": "cleanup",
+      "to": "worker",
+      "label": "spoken chunks",
+      "classification": "one ahead",
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "daemon/service.py",
+          "line": 1160
+        },
+        {
+          "path": "daemon/tts/__init__.py",
+          "line": 242
+        }
+      ]
+    },
+    {
+      "id": "f-audio",
+      "from": "worker",
+      "to": "play",
+      "label": "audio chunks",
+      "classification": "in memory",
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "daemon/audio_io.py",
+          "line": 504
+        },
+        {
+          "path": "daemon/service.py",
+          "line": 1160
+        }
+      ]
+    },
+    {
+      "id": "f-hush",
+      "from": "stop",
+      "to": "play",
+      "label": "hush signal",
+      "classification": "control",
+      "variant": "dashed",
+      "citations": [
+        {
+          "path": "daemon/transcripts.py",
+          "line": 194
+        },
+        {
+          "path": "daemon/audio_io.py",
+          "line": 504
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "dot": "amber",
+      "title": "Privacy and limits",
+      "items": [
+        "Audio, transcripts and answers stay in memory. No file receives them.",
+        "A weak, stock or echo transcript is dropped before review.",
+        "Only final answers reach the daemon. Typed prompts are never spoken."
+      ]
+    },
+    {
+      "dot": "cyan",
+      "title": "Speech path",
+      "items": [
+        "Only an answer with code or a path goes to the speech rewrite model.",
+        "Cleanup leaves paths, URLs and identifiers alone.",
+        "A near-silence stall retries once, then fails without playing."
+      ]
+    }
+  ]
+}

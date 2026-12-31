@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="960" height="600" viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="architecture-overview-title architecture-overview-desc" id="architecture-overview-root">
+      <title id="architecture-overview-title">How opencode-voice fits together</title>
+      <desc id="architecture-overview-desc">Two plugin shells share one core and daemon client, which call a local daemon over loopback HTTP that owns the speech engines, including a default Phonon STT sidecar, and audio.</desc>
+      <defs>
+      <style>#architecture-overview-root { --color-paper:   #f4f7fb;
+      --color-ink:     #1a2744;
+      --color-muted:   #3d4f72;
+      --color-accent:  #1b4f9c;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Geist', system-ui, sans-serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace; }
+      #architecture-overview-root { font-family: var(--font-sans); color: var(--color-ink); }</style>
+        <marker id="architecture-overview-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#3d4f72"/></marker>
+        <marker id="architecture-overview-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1b4f9c"/></marker>
+        <marker id="architecture-overview-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1b4f9c"/></marker>
+      </defs>
+
+      <rect width="100%" height="100%" fill="#f4f7fb"/>
+
+      <!-- Zones first: the two process boundaries -->
+      <rect x="40" y="96" width="424" height="320" rx="8" fill="#1a2744" stroke="#1a2744" stroke-width="0.8" fill-opacity="0.02" stroke-opacity="0.10"/>
+      <rect x="52" y="100" width="152" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="128" y="109" fill="#4a6285" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.14em">PLUGINS - TYPESCRIPT</text>
+
+      <rect x="488" y="96" width="432" height="320" rx="8" fill="#1a2744" stroke="#1a2744" stroke-width="0.8" fill-opacity="0.02" stroke-opacity="0.10"/>
+      <rect x="500" y="100" width="184" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="592" y="109" fill="#4a6285" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.14em">LOCAL DAEMON - PYTHONW</text>
+
+      <!-- Arrows first, behind boxes -->
+      <line x1="208" y1="228" x2="280" y2="228" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#architecture-overview-arrow)"/>
+      <line x1="352" y1="260" x2="352" y2="304" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#architecture-overview-arrow)"/>
+      <line x1="424" y1="336" x2="496" y2="336" stroke="#1b4f9c" stroke-width="1.2" marker-end="url(#architecture-overview-arrow-link)"/>
+      <line x1="568" y1="304" x2="568" y2="260" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#architecture-overview-arrow)"/>
+
+      <!-- Voice service to engines: right port up to the top row -->
+      <path d="M 640 212 H 664 Q 672 212 672 204 V 192 Q 672 184 680 184 H 704" fill="none" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#architecture-overview-arrow)"/>
+      <!-- Voice service to audio and text: right port down to the bottom row -->
+      <path d="M 640 244 H 664 Q 672 244 672 252 V 304 Q 672 312 680 312 H 704" fill="none" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#architecture-overview-arrow)"/>
+
+      <!-- Arrow labels with paper masks -->
+      <rect x="218" y="208" width="52" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="244" y="217" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">HOST API</text>
+
+      <rect x="362" y="276" width="44" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="384" y="285" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">USES</text>
+
+      <rect x="434" y="316" width="52" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="460" y="325" fill="#1b4f9c" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">LOOPBACK</text>
+
+      <rect x="578" y="270" width="52" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="604" y="279" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">ROUTES</text>
+
+      <!-- Node: shells -->
+      <rect x="64" y="196" width="144" height="64" rx="6" fill="#f4f7fb"/>
+      <rect x="64" y="196" width="144" height="64" rx="6" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <rect x="72" y="204" width="36" height="12" rx="2" fill="none" stroke="#3d4f72" stroke-width="0.8" stroke-opacity="0.40"/>
+      <text x="90" y="213" fill="#3d4f72" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">HOST</text>
+      <text x="136" y="232" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">TUI + Desktop</text>
+      <text x="136" y="248" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">tui.tsx · init.ts</text>
+
+      <!-- Node: shared core (focal) -->
+      <rect x="280" y="196" width="144" height="64" rx="6" fill="#f4f7fb"/>
+      <rect x="280" y="196" width="144" height="64" rx="6" fill="#1b4f9c" stroke="#1b4f9c" stroke-width="1" fill-opacity="0.08"/>
+      <rect x="288" y="204" width="36" height="12" rx="2" fill="none" stroke="#1b4f9c" stroke-width="0.8" stroke-opacity="0.50"/>
+      <text x="306" y="213" fill="#1b4f9c" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">CORE</text>
+      <text x="352" y="232" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Shared core</text>
+      <text x="352" y="248" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">voice_core.ts</text>
+
+      <!-- Node: shared daemon client -->
+      <rect x="280" y="304" width="144" height="64" rx="6" fill="#f4f7fb"/>
+      <rect x="280" y="304" width="144" height="64" rx="6" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <rect x="288" y="312" width="36" height="12" rx="2" fill="none" stroke="#3d4f72" stroke-width="0.8" stroke-opacity="0.40"/>
+      <text x="306" y="321" fill="#3d4f72" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">HTTP</text>
+      <text x="352" y="340" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Daemon client</text>
+      <text x="352" y="356" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">voice_client.ts</text>
+
+      <!-- Node: HTTP API -->
+      <rect x="496" y="304" width="144" height="64" rx="6" fill="#f4f7fb"/>
+      <rect x="496" y="304" width="144" height="64" rx="6" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <rect x="504" y="312" width="36" height="12" rx="2" fill="none" stroke="#3d4f72" stroke-width="0.8" stroke-opacity="0.40"/>
+      <text x="522" y="321" fill="#3d4f72" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">API</text>
+      <text x="568" y="340" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">HTTP API</text>
+      <text x="568" y="356" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">http_api.py</text>
+
+      <!-- Node: voice service -->
+      <rect x="496" y="196" width="144" height="64" rx="6" fill="#f4f7fb"/>
+      <rect x="496" y="196" width="144" height="64" rx="6" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <rect x="504" y="204" width="44" height="12" rx="2" fill="none" stroke="#3d4f72" stroke-width="0.8" stroke-opacity="0.40"/>
+      <text x="526" y="213" fill="#3d4f72" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">OWNER</text>
+      <text x="568" y="232" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Voice service</text>
+      <text x="568" y="248" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">service.py</text>
+
+      <!-- Node: engines -->
+      <rect x="704" y="152" width="192" height="64" rx="6" fill="#f4f7fb"/>
+      <rect x="704" y="152" width="192" height="80" rx="6" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <rect x="712" y="160" width="48" height="12" rx="2" fill="none" stroke="#3d4f72" stroke-width="0.8" stroke-opacity="0.40"/>
+      <text x="736" y="169" fill="#3d4f72" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">ENGINES</text>
+      <text x="800" y="188" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Speech engines</text>
+      <text x="800" y="202" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">STT contract · Phonon TTS</text>
+      <text x="800" y="216" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">default Phonon STT sidecar</text>
+
+      <!-- Node: audio and text -->
+      <rect x="704" y="280" width="192" height="64" rx="6" fill="#f4f7fb"/>
+      <rect x="704" y="280" width="192" height="64" rx="6" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <rect x="712" y="288" width="48" height="12" rx="2" fill="none" stroke="#3d4f72" stroke-width="0.8" stroke-opacity="0.40"/>
+      <text x="736" y="297" fill="#3d4f72" font-size="7" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.08em">AUDIO</text>
+      <text x="800" y="316" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Audio + text guards</text>
+      <text x="800" y="332" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">VAD · cleanup · answers</text>
+
+      <!-- Legend -->
+      <line x1="40" y1="480" x2="920" y2="480" stroke="#1a2744" stroke-width="0.8" stroke-opacity="0.10"/>
+      <text x="40" y="498" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" letter-spacing="0.18em">LEGEND</text>
+
+      <rect x="40" y="514" width="14" height="10" rx="2" fill="#1b4f9c" stroke="#1b4f9c" stroke-width="1" fill-opacity="0.08"/>
+      <text x="60" y="523" fill="#3d4f72" font-size="8.5" font-family="'Geist', system-ui, sans-serif">Shared core, one copy for both shells</text>
+
+      <line x1="340" y1="519" x2="368" y2="519" stroke="#1b4f9c" stroke-width="1.2" marker-end="url(#architecture-overview-arrow-link)"/>
+      <text x="376" y="523" fill="#3d4f72" font-size="8.5" font-family="'Geist', system-ui, sans-serif">Loopback HTTP with proofs</text>
+
+      <rect x="584" y="514" width="14" height="10" rx="2" fill="#1a2744" stroke="#1a2744" stroke-width="0.8" fill-opacity="0.02" stroke-opacity="0.10"/>
+      <text x="604" y="523" fill="#3d4f72" font-size="8.5" font-family="'Geist', system-ui, sans-serif">Process boundary</text>
+
+      <line x1="728" y1="519" x2="756" y2="519" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#architecture-overview-arrow)"/>
+      <text x="764" y="523" fill="#3d4f72" font-size="8.5" font-family="'Geist', system-ui, sans-serif">In-process or sidecar call</text>
+    </svg>

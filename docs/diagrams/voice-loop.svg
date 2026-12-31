@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="960" height="600" viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="voice-loop-title voice-loop-desc" id="voice-loop-root">
+      <title id="voice-loop-title">The voice loop, from speech to answer</title>
+      <desc id="voice-loop-desc">Flowchart of a voice turn: speech is captured, sent or reviewed, the session returns a final answer, and a valid answer is spoken before listening resumes.</desc>
+      <defs>
+      <style>#voice-loop-root { --color-paper:   #f4f7fb;
+      --color-ink:     #1a2744;
+      --color-muted:   #3d4f72;
+      --color-accent:  #1b4f9c;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Geist', system-ui, sans-serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace; }
+      #voice-loop-root { font-family: var(--font-sans); color: var(--color-ink); }</style>
+        <marker id="voice-loop-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#3d4f72"/></marker>
+        <marker id="voice-loop-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1b4f9c"/></marker>
+        <marker id="voice-loop-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#1b4f9c"/></marker>
+      </defs>
+
+      <rect width="100%" height="100%" fill="#f4f7fb"/>
+
+      <!-- Arrows first -->
+      <line x1="480" y1="88" x2="480" y2="112" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#voice-loop-arrow)"/>
+      <line x1="480" y1="160" x2="480" y2="184" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#voice-loop-arrow)"/>
+      <line x1="580" y1="216" x2="680" y2="216" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#voice-loop-arrow)"/>
+      <line x1="480" y1="248" x2="480" y2="288" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#voice-loop-arrow)"/>
+      <path d="M 780 240 V 304 Q 780 312 772 312 H 580" fill="none" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#voice-loop-arrow)"/>
+      <line x1="480" y1="336" x2="480" y2="360" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#voice-loop-arrow)"/>
+      <line x1="480" y1="408" x2="480" y2="432" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#voice-loop-arrow)"/>
+      <line x1="380" y1="464" x2="320" y2="464" stroke="#3d4f72" stroke-width="1.2" marker-end="url(#voice-loop-arrow)"/>
+      <line x1="580" y1="464" x2="680" y2="464" stroke="#1b4f9c" stroke-width="1.4" marker-end="url(#voice-loop-arrow-accent)"/>
+
+      <!-- Arrow labels -->
+      <rect x="618" y="196" width="24" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="630" y="205" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.1em">NO</text>
+
+      <rect x="490" y="260" width="32" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="506" y="269" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.1em">YES</text>
+
+      <rect x="656" y="292" width="40" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="676" y="301" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.1em">SEND</text>
+
+      <rect x="338" y="444" width="24" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="350" y="453" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.1em">NO</text>
+
+      <rect x="614" y="444" width="32" height="12" rx="2" fill="#f4f7fb"/>
+      <text x="630" y="453" fill="#1b4f9c" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.1em">YES</text>
+
+      <!-- Start -->
+      <rect x="380" y="40" width="200" height="48" rx="20" fill="#1a2744" stroke="#1a2744" stroke-width="1" fill-opacity="0.03" stroke-opacity="0.30"/>
+      <text x="480" y="68" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">You speak</text>
+
+      <!-- Step: capture -->
+      <rect x="380" y="112" width="200" height="48" rx="6" fill="#f4f7fb"/>
+      <rect x="380" y="112" width="200" height="48" rx="6" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <text x="480" y="132" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Silence ends capture</text>
+      <text x="480" y="146" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">silenceMs · short replies kept</text>
+
+      <!-- Decision: auto-send -->
+      <polygon points="480,184 580,216 480,248 380,216" fill="#f4f7fb" stroke="#3d4f72" stroke-width="1"/>
+      <text x="480" y="220" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Auto-send on?</text>
+
+      <!-- Step: review -->
+      <rect x="680" y="192" width="200" height="48" rx="6" fill="#f4f7fb"/>
+      <rect x="680" y="192" width="200" height="48" rx="6" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <text x="780" y="212" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Review or edit</text>
+      <text x="780" y="226" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">TUI dialog · Desktop composer</text>
+
+      <!-- Step: send -->
+      <rect x="380" y="288" width="200" height="48" rx="6" fill="#f4f7fb"/>
+      <rect x="380" y="288" width="200" height="48" rx="6" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <text x="480" y="316" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Send to session</text>
+
+      <!-- Step: session -->
+      <rect x="380" y="360" width="200" height="48" rx="6" fill="#f4f7fb"/>
+      <rect x="380" y="360" width="200" height="48" rx="6" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <text x="480" y="380" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Session works</text>
+      <text x="480" y="394" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">events, prompts, final answer</text>
+
+      <!-- Decision: answer to speak -->
+      <polygon points="480,432 580,464 480,496 380,464" fill="#f4f7fb" stroke="#3d4f72" stroke-width="1"/>
+      <text x="480" y="468" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Answer to speak?</text>
+
+      <!-- End: nothing spoken -->
+      <rect x="120" y="440" width="200" height="48" rx="20" fill="#1a2744" stroke="#1a2744" stroke-width="1" fill-opacity="0.03" stroke-opacity="0.30"/>
+      <text x="220" y="462" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Nothing spoken</text>
+      <text x="220" y="476" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">listening resumes</text>
+
+      <!-- End: spoken (focal) -->
+      <rect x="680" y="440" width="200" height="48" rx="20" fill="#1b4f9c" stroke="#1b4f9c" stroke-width="1" fill-opacity="0.08"/>
+      <text x="780" y="462" fill="#1a2744" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Speak, then listen</text>
+      <text x="780" y="476" fill="#3d4f72" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">answer is spoken</text>
+
+      <!-- Legend -->
+      <line x1="40" y1="520" x2="920" y2="520" stroke="#1a2744" stroke-width="0.8" stroke-opacity="0.10"/>
+      <text x="40" y="536" fill="#3d4f72" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" letter-spacing="0.18em">LEGEND - SHAPE CARRIES TYPE</text>
+
+      <rect x="40" y="552" width="24" height="12" rx="6" fill="#1a2744" stroke="#1a2744" stroke-width="1" fill-opacity="0.03" stroke-opacity="0.30"/>
+      <text x="72" y="562" fill="#3d4f72" font-size="8.5" font-family="'Geist', system-ui, sans-serif">Start / outcome (oval)</text>
+
+      <rect x="240" y="552" width="24" height="12" rx="2" fill="#e8eef5" stroke="#3d4f72" stroke-width="1"/>
+      <text x="272" y="562" fill="#3d4f72" font-size="8.5" font-family="'Geist', system-ui, sans-serif">Step (rectangle)</text>
+
+      <polygon points="474,558 486,552 498,558 486,564" fill="#f4f7fb" stroke="#3d4f72" stroke-width="1"/>
+      <text x="510" y="562" fill="#3d4f72" font-size="8.5" font-family="'Geist', system-ui, sans-serif">Decision (diamond)</text>
+
+      <line x1="704" y1="558" x2="732" y2="558" stroke="#1b4f9c" stroke-width="1.4" marker-end="url(#voice-loop-arrow-accent)"/>
+      <text x="740" y="562" fill="#3d4f72" font-size="8.5" font-family="'Geist', system-ui, sans-serif">Answer path</text>
+    </svg>
