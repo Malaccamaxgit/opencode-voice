@@ -13,6 +13,17 @@ VRAM. The installer adds the `phonon` extra and pinned CPU STT assets, including
 as an explicit engine with the `-WithWhisper` installer option and `sttEngine: "whisper"`. Neither engine is a
 fallback for the other. Gradium's Phonon 40m TTS and Fermion Research's Phonon-2.5 STT are separate products.
 
+## Goal and engine choice
+
+The goal is decent local voice support on CPU, with French as the first language. Speech recognition and
+speech synthesis run on an ordinary Windows machine with no GPU and no cloud speech keys.
+
+Phonon-2.5 for speech recognition and Phonon 40m for speech synthesis were selected for both directions after
+benchmarking against the alternatives that were available with French support as of December 2026. Those
+alternatives were similar. The speech recognition evaluation is in
+[docs/STT_VALIDATION.md](docs/STT_VALIDATION.md). The measured speech synthesis numbers and the tradeoffs are
+in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md#why-these-choices).
+
 > **Before you use it**
 >
 > - **Speech can trigger real work.** `autoSend` is on by default, so anything the microphone hears while

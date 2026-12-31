@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>opencode-voice: local voice for opencode</title>
-<meta name="description" content="Local, hands-free voice interface for opencode on the TUI and OpenCode Desktop. Speak a prompt, hear the final answer, and keep talking. Speech stays on this machine.">
+<meta name="description" content="Local, CPU-only, French-first voice interface for opencode on the TUI and OpenCode Desktop. Speak a prompt, hear the final answer, and keep talking. Speech stays on this machine.">
 <meta name="google-site-verification" content="googlebff89d051a4afbcb.html">
 <link rel="canonical" href="https://malaccamaxgit.github.io/opencode-voice/">
 <style>
@@ -60,6 +60,9 @@
   <h1>opencode-voice</h1>
   <p class="lead">Local, hands-free voice interface for opencode on the TUI and OpenCode Desktop. Speak a prompt, hear the
   final answer, and keep talking. Microphone audio and speech stay on this machine.</p>
+  <p>The goal is decent local voice support on CPU, with French as the first language. Phonon-2.5 for speech
+  recognition and Phonon 40m for speech synthesis were selected for both directions after benchmarking against
+  the alternatives available with French support as of December 2026.</p>
 
   <section class="warning" aria-label="Before you use it">
     <h2>Before you use it</h2>
