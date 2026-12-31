@@ -1,8 +1,9 @@
 # opencode-voice
 
-Local, hands-free voice interface for opencode on the TUI and OpenCode Desktop. Speak a prompt, hear the
-final answer, and keep talking. Microphone audio and speech stay on this machine. There are no cloud
-speech keys and no cloud speech calls. Prompts still go to the model configured for the opencode session.
+Local, hands-free voice interface for opencode on the TUI and OpenCode Desktop. The goal is decent local
+voice support on CPU, with French as the first language. Speak a prompt, hear the final answer, and keep
+talking. Microphone audio and speech stay on this machine. There are no cloud speech keys and no cloud
+speech calls. Prompts still go to the model configured for the opencode session.
 
 All speech uses Phonon 40m on CPU with downloaded voices. The default voices are Noémie (French) and
 Easton (English). One selected TTS engine runs at a time. There is no fallback engine.
